@@ -19,6 +19,6 @@
 3. iPhone'da SimLinkX'i Bağlı yazana kadar açın.
 4. Widget için: kadranı basılı tutun, Düzenle'ye dokunun, Komplikasyonlar'a kaydırın ve SimLinkX'i seçin.
 
-Saat yalnızca kendi iPhone'unuzla, Apple'ın şifreli saat bağlantısı üzerinden konuşur. Çalmak için şeffaflık sayfasında anlatılan mühürlü uyandırmayı da alır.
+Saat yalnızca kendi iPhone'unuzla, Apple'ın şifreli saat bağlantısı üzerinden konuşur. Aramalar için şeffaflık sayfasında anlatılan mühürlü sinyalleri de kullanır.
 
 > Saat uygulaması kapalıyken çalma yenidir ve hâlâ test ediliyor. Sizde nasıl çalıştığını bize yazın.

@@ -15,6 +15,7 @@ SimLinkX is a bridge between your two phones. Here is exactly what travels where
 | Apple Watch: status, recent calls, latest messages | From your iPhone to your own paired watch, over Apple's encrypted watch link | No | While the watch app is installed |
 | The iPhone's internet, when you use the Android phone's VPN | Straight to your Android phone, then into your own VPN app | No | Only while you have it on |
 | Wake-up for an incoming call | Our relay → Apple → your iPhone and your Apple Watch | No — sealed with keys that only your own devices have (AES-256-GCM) | Once per incoming call |
+| Your answer or decline on the Apple Watch, and that the call was answered or ended | Your watch ↔ our relay ↔ your phones | No — sealed with the watch's own key; in memory only, for about a minute | While the watch rings |
 | Problem report (logs) | Our server | Yes, but numbers, names, message text, e-mail, addresses and keys are removed on your phone first | Only when you read it and tap Send |
 | Feedback | Our server | Yes (e-mail is optional) | Only when you send it |
 
@@ -65,6 +66,7 @@ def push(b):
 Every internet address in the SimLinkX apps (Android and iPhone):
 
   https://simlinkx.app/api/push       ring the iPhone and Apple Watch (sealed, see above)
+  https://simlinkx.app/api/ring       answer, decline and end of a call for the Apple Watch (sealed, while it rings)
   https://simlinkx.app/api/logs       a problem report, only when you tap Send
   https://simlinkx.app/api/feedback   your feedback, only when you tap Send
   https://simlinkx.app/download/      the Android app's update check and download (sends nothing about you)

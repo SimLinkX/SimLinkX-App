@@ -665,6 +665,11 @@
   "tr": "Kişiler, aramalar ve SMS"
  },
  {
+  "en": "Continue",
+  "fa": "ادامه",
+  "tr": "Devam"
+ },
+ {
   "en": "Copied",
   "fa": "کپی شد",
   "tr": "Kopyalandı"
@@ -2328,6 +2333,11 @@
   "en": "This iPhone's internet goes through the Android phone's VPN.",
   "fa": "اینترنت این آیفون از راه VPN گوشی اندروید می‌رود.",
   "tr": "Bu iPhone'un interneti Android telefonun VPN'inden geçiyor."
+ },
+ {
+  "en": "This iPhone's internet then goes to your own Android phone and through the VPN app you use there. SimLinkX runs no VPN service: we do not see, collect or share this traffic. iOS now asks to add a VPN configuration named SimLinkX.",
+  "fa": "اینترنت این آیفون از گوشی اندروید خودتان و از برنامهٔ VPN همان گوشی عبور می‌کند. SimLinkX سرویس VPN ندارد؛ ما این ترافیک را نمی‌بینیم، جمع نمی‌کنیم و به کسی نمی‌دهیم. حالا iOS برای افزودن پیکربندی VPN با نام SimLinkX اجازه می‌خواهد.",
+  "tr": "Bu iPhone'un interneti kendi Android telefonunuza, oradan da kullandığınız VPN uygulamasına gider. SimLinkX bir VPN hizmeti işletmez: bu trafiği görmeyiz, toplamayız ve paylaşmayız. iOS şimdi SimLinkX adlı bir VPN yapılandırması eklemek için izin ister."
  },
  {
   "en": "This is the Android phone's own block list: it refuses these calls and messages itself, whichever device you use.",

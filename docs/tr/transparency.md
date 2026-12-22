@@ -15,6 +15,7 @@ SimLinkX, kendi iki telefonunuz arasında bir köprüdür. Neyin nereye gittiği
 | Apple Watch: durum, son aramalar, son mesajlar | iPhone'unuzdan kendi eşleşmiş saatinize, Apple'ın şifreli saat bağlantısıyla | Hayır | Saat uygulaması yüklü olduğu sürece |
 | Android telefonun VPN'ini kullanırken iPhone'un interneti | Doğrudan Android telefonunuza, sonra kendi VPN uygulamanıza | Hayır | Yalnızca siz açıkken |
 | Gelen arama için uyandırma | Aktarıcımız → Apple → iPhone'unuz ve Apple Watch'unuz | Hayır — yalnızca kendi cihazlarınızda olan anahtarlarla mühürlenir (AES-256-GCM) | Her gelen aramada bir kez |
+| Apple Watch'taki cevabınız veya reddiniz ve aramanın cevaplandığı ya da bittiği bilgisi | Saatiniz ↔ aktarıcımız ↔ telefonlarınız | Hayır — saatin kendi anahtarıyla mühürlenir; yalnızca bellekte, yaklaşık bir dakika | Saat çalarken |
 | Sorun raporu (kayıtlar) | Sunucumuz | Evet, ama numaralar, adlar, mesaj metni, e-posta, adresler ve anahtarlar önce telefonunuzda silinir | Yalnızca okuyup Gönder'e dokunduğunuzda |
 | Geri bildirim | Sunucumuz | Evet (e-posta isteğe bağlı) | Yalnızca gönderdiğinizde |
 
@@ -65,6 +66,7 @@ def push(b):
 Every internet address in the SimLinkX apps (Android and iPhone):
 
   https://simlinkx.app/api/push       ring the iPhone and Apple Watch (sealed, see above)
+  https://simlinkx.app/api/ring       answer, decline and end of a call for the Apple Watch (sealed, while it rings)
   https://simlinkx.app/api/logs       a problem report, only when you tap Send
   https://simlinkx.app/api/feedback   your feedback, only when you tap Send
   https://simlinkx.app/download/      the Android app's update check and download (sends nothing about you)

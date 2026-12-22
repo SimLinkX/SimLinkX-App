@@ -1395,6 +1395,11 @@
   "tr": "Kapalı"
  },
  {
+  "en": "Debugging is never turned on without you. No account, no analytics.",
+  "fa": "دیباگ هیچ‌وقت بدون اجازهٔ شما روشن نمی‌شود. بدون حساب، بدون آمارگیری.",
+  "tr": "Hata ayıklama sizsiz asla açılmaz. Hesap yok, analiz yok."
+ },
+ {
   "en": "%1$s · linked",
   "fa": "%1$s · وصل",
   "tr": "%1$s · bağlı"

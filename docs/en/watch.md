@@ -19,6 +19,6 @@ Optional. Needs watchOS 10 or later and SimLinkX on the paired iPhone.
 3. Open SimLinkX on the iPhone until it says Connected.
 4. For the widget: hold the watch face, tap Edit, swipe to Complications and choose SimLinkX.
 
-The watch talks only to your own iPhone, over Apple's encrypted watch link. For ringing it also gets the sealed wake-up described in the transparency page.
+The watch talks only to your own iPhone, over Apple's encrypted watch link. For calls it also uses the sealed signals described in the transparency page.
 
 > Ringing with the watch app closed is new and still being tested. Tell us how it works for you.

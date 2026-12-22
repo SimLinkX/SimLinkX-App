@@ -17,6 +17,7 @@
 | اپل واچ: وضعیت، تماس‌های اخیر، آخرین پیام‌ها | از آیفون شما به ساعت جفت‌شدهٔ خودتان، از راه اتصال رمزگذاری‌شدهٔ اپل | نه | تا وقتی اپ ساعت نصب است |
 | اینترنت آیفون، وقتی از VPN گوشی اندروید استفاده می‌کنید | مستقیم به گوشی اندروید شما و بعد به برنامهٔ VPN خودتان | نه | فقط تا وقتی روشنش کرده‌اید |
 | بیدار کردن آیفون برای تماس ورودی | رلهٔ ما ← اپل ← آیفون و اپل واچ شما | نه — با کلیدهایی مهروموم می‌شود که فقط دستگاه‌های خودتان دارند (AES-256-GCM) | یک بار برای هر تماس ورودی |
+| جواب یا رد شما روی اپل واچ، و خبر جواب داده شدن یا پایان تماس | ساعت شما ↔ رلهٔ ما ↔ گوشی‌های شما | نه — با کلید خود ساعت مهروموم می‌شود؛ فقط در حافظه و حدود یک دقیقه | تا وقتی ساعت زنگ می‌خورد |
 | گزارش مشکل (لاگ) | سرور ما | بله، ولی شماره‌ها، نام‌ها، متن پیام، ایمیل، آدرس‌ها و کلیدها قبل از ارسال روی گوشی شما حذف می‌شوند | فقط وقتی آن را بخوانید و «ارسال» را بزنید |
 | نظر و پیشنهاد | سرور ما | بله (ایمیل اختیاری است) | فقط وقتی بفرستید |
 
@@ -77,6 +78,7 @@ def push(b):
 Every internet address in the SimLinkX apps (Android and iPhone):
 
   https://simlinkx.app/api/push       ring the iPhone and Apple Watch (sealed, see above)
+  https://simlinkx.app/api/ring       answer, decline and end of a call for the Apple Watch (sealed, while it rings)
   https://simlinkx.app/api/logs       a problem report, only when you tap Send
   https://simlinkx.app/api/feedback   your feedback, only when you tap Send
   https://simlinkx.app/download/      the Android app's update check and download (sends nothing about you)
