@@ -1,0 +1,52 @@
+name: "Problem · مشکل · Sorun"
+description: "Something does not work"
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Do not post phone numbers, names, messages or log files. Send logs from the app: Settings › Help us improve › Send logs.
+
+        **این صفحه عمومی است.** شماره، نام، پیام یا فایل لاگ نگذارید. لاگ را از داخل برنامه بفرستید.
+
+        **Bu sayfa herkese açıktır.** Numara, ad, mesaj veya günlük dosyası paylaşmayın. Günlükleri uygulamadan gönderin.
+  - type: input
+    id: phone
+    attributes:
+      label: "Android phone · گوشی اندروید · Android telefon"
+      placeholder: "Galaxy A17, Android 17"
+    validations:
+      required: true
+  - type: input
+    id: iphone
+    attributes:
+      label: "iPhone and iOS · آیفون · iPhone"
+      placeholder: "iPhone 16, iOS 27"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "SimLinkX version · نسخه · Sürüm"
+      placeholder: "1.0.6"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened? · چه شد؟ · Ne oldu?"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "How can we see it too? · چطور تکرار می‌شود؟ · Nasıl tekrarlanır?"
+    validations:
+      required: false
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: "Before you send"
+      options:
+        - label: "There are no phone numbers, names, messages or log files in this report · شماره، نام، پیام یا لاگ ننوشته‌ام"
+          required: true

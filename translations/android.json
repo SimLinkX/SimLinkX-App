@@ -1,0 +1,1732 @@
+[
+ {
+  "en": "SimLinkX",
+  "fa": "SimLinkX",
+  "tr": "SimLinkX"
+ },
+ {
+  "en": "SimLinkX phone",
+  "fa": "تلفن SimLinkX",
+  "tr": "SimLinkX Telefon"
+ },
+ {
+  "en": "Link",
+  "fa": "اتصال",
+  "tr": "Bağlantı"
+ },
+ {
+  "en": "Calls",
+  "fa": "تماس‌ها",
+  "tr": "Aramalar"
+ },
+ {
+  "en": "Setup",
+  "fa": "راه‌اندازی",
+  "tr": "Kurulum"
+ },
+ {
+  "en": "Find my phone",
+  "fa": "پیدا کردن گوشی",
+  "tr": "Telefonumu bul"
+ },
+ {
+  "en": "Ringing: find my phone",
+  "fa": "در حال زنگ زدن: پیدا کردن گوشی",
+  "tr": "Çalıyor: telefonumu bul"
+ },
+ {
+  "en": "Unlock the phone or tap Stop",
+  "fa": "قفل گوشی را باز کنید یا توقف را بزنید",
+  "tr": "Telefonun kilidini açın veya Durdur'a dokunun"
+ },
+ {
+  "en": "Stop",
+  "fa": "توقف",
+  "tr": "Durdur"
+ },
+ {
+  "en": "Waiting for iPhone",
+  "fa": "در انتظار آیفون",
+  "tr": "iPhone bekleniyor"
+ },
+ {
+  "en": "Connected to iPhone",
+  "fa": "به آیفون وصل است",
+  "tr": "iPhone'a bağlı"
+ },
+ {
+  "en": "Not paired. Open SimLinkX to pair.",
+  "fa": "جفت نشده است. برای جفت کردن SimLinkX را باز کنید.",
+  "tr": "Eşleştirilmedi. Eşleştirmek için SimLinkX'ı açın."
+ },
+ {
+  "en": "Bluetooth is off",
+  "fa": "بلوتوث خاموش است",
+  "tr": "Bluetooth kapalı"
+ },
+ {
+  "en": "iPhone link",
+  "fa": "اتصال آیفون",
+  "tr": "iPhone bağlantısı"
+ },
+ {
+  "en": "Setup",
+  "fa": "راه‌اندازی",
+  "tr": "Kurulum"
+ },
+ {
+  "en": "Call audio",
+  "fa": "صدای تماس",
+  "tr": "Arama sesi"
+ },
+ {
+  "en": "Connected",
+  "fa": "وصل",
+  "tr": "Bağlı"
+ },
+ {
+  "en": "Advertising, waiting for iPhone",
+  "fa": "در حال اعلام حضور، منتظر آیفون",
+  "tr": "Yayın yapılıyor, iPhone bekleniyor"
+ },
+ {
+  "en": "Not paired",
+  "fa": "جفت نشده",
+  "tr": "Eşleştirilmedi"
+ },
+ {
+  "en": "Bluetooth off",
+  "fa": "بلوتوث خاموش",
+  "tr": "Bluetooth kapalı"
+ },
+ {
+  "en": "Pair iPhone",
+  "fa": "جفت کردن آیفون",
+  "tr": "iPhone'u eşleştir"
+ },
+ {
+  "en": "On the iPhone, open the Camera, point it at this code and tap Open in SimLinkX (or in SimLinkX: Link › Pair with Android phone). Allow Bluetooth when the iPhone asks. The code works once and expires in 5 minutes.",
+  "fa": "روی آیفون دوربین را باز کنید، آن را به سمت این کد بگیرید و «باز کردن در SimLinkX» را بزنید (یا در SimLinkX: پیوند › جفت کردن با گوشی اندروید). وقتی آیفون پرسید بلوتوث را مجاز کنید. کد یک بار کار می‌کند و پس از ۵ دقیقه منقضی می‌شود.",
+  "tr": "iPhone'da Kamera'yı açın, bu koda tutun ve SimLinkX'da Aç'a dokunun (veya SimLinkX'da: Bağlantı › Android telefonla eşleştir). iPhone sorduğunda Bluetooth'a izin verin. Kod bir kez çalışır ve 5 dakikada geçersiz olur."
+ },
+ {
+  "en": "Expires in %1$d s",
+  "fa": "%1$d ثانیه تا انقضا",
+  "tr": "%1$d sn sonra geçersiz"
+ },
+ {
+  "en": "Unpair",
+  "fa": "لغو جفت",
+  "tr": "Eşleştirmeyi kaldır"
+ },
+ {
+  "en": "Do these steps once, top to bottom. Each one says what to do; a step is done when it turns green.",
+  "fa": "این مراحل را یک بار، از بالا به پایین انجام دهید. هر مرحله می‌گوید چه کنید؛ وقتی سبز شد انجام شده است.",
+  "tr": "Bu adımları bir kez, yukarıdan aşağıya yapın. Her adım ne yapılacağını söyler; yeşile döndüğünde tamamdır."
+ },
+ {
+  "en": "%1$d. %2$s",
+  "fa": "%1$d. %2$s",
+  "tr": "%1$d. %2$s"
+ },
+ {
+  "en": "Tap Grant and allow everything SimLinkX asks for: phone, SMS, contacts, call log, nearby devices (Bluetooth) and notifications. SimLinkX passes them on to your iPhone; nothing leaves your devices.",
+  "fa": "«اعطا» را بزنید و هر چه SimLinkX می‌خواهد را مجاز کنید: تلفن، پیامک، مخاطبین، سابقهٔ تماس، دستگاه‌های نزدیک (بلوتوث) و اعلان‌ها. SimLinkX آن‌ها را به آیفون شما می‌رساند؛ چیزی از دستگاه‌هایتان بیرون نمی‌رود.",
+  "tr": "İzin ver'e dokunun ve SimLinkX'ın istediği her şeye izin verin: telefon, SMS, kişiler, arama kaydı, yakındaki cihazlar (Bluetooth) ve bildirimler. SimLinkX bunları iPhone'unuza aktarır; hiçbir şey cihazlarınızdan çıkmaz."
+ },
+ {
+  "en": "Tap Set and choose SimLinkX as the default phone app, so calls can be answered and made from the iPhone.",
+  "fa": "«تنظیم» را بزنید و SimLinkX را برنامهٔ پیش‌فرض تلفن کنید تا بتوان از آیفون تماس گرفت و جواب داد.",
+  "tr": "Ayarla'ya dokunun ve SimLinkX'ı varsayılan telefon uygulaması seçin; böylece aramalar iPhone'dan yanıtlanıp yapılabilir."
+ },
+ {
+  "en": "Tap Set and allow unrestricted battery use, so Android does not stop SimLinkX while the phone sits in a bag.",
+  "fa": "«تنظیم» را بزنید و مصرف باتری بدون محدودیت را مجاز کنید تا اندروید SimLinkX را وقتی گوشی در کیف است متوقف نکند.",
+  "tr": "Ayarla'ya dokunun ve sınırsız pil kullanımına izin verin; böylece telefon çantadayken Android SimLinkX'ı durdurmaz."
+ },
+ {
+  "en": "Next: tap Pair iPhone below and scan the code with the iPhone.",
+  "fa": "بعد: «جفت کردن آیفون» را در پایین بزنید و کد را با آیفون اسکن کنید.",
+  "tr": "Sıradaki adım: iPhone'u eşleştir'e dokunun ve kodu iPhone ile tarayın."
+ },
+ {
+  "en": "iPhone app 1.1 or older? Show the old code",
+  "fa": "برنامهٔ آیفون نسخهٔ ۱.۱ یا قدیمی‌تر؟ کد قدیمی را نشان بده",
+  "tr": "iPhone uygulaması 1.1 veya daha eski mi? Eski kodu göster"
+ },
+ {
+  "en": "Show the new code",
+  "fa": "کد جدید را نشان بده",
+  "tr": "Yeni kodu göster"
+ },
+ {
+  "en": "Code for SimLinkX: in SimLinkX open Link › Pair with Android phone and scan it there (the Camera app cannot open this one).",
+  "fa": "کد برای SimLinkX ۱.۱: در SimLinkX به «پیوند» › «جفت کردن با گوشی اندروید» بروید و همان‌جا اسکن کنید (برنامهٔ دوربین این کد را باز نمی‌کند).",
+  "tr": "SimLinkX için kod: SimLinkX'da Bağlantı › Android telefonla eşleştir'i açın ve orada tarayın (Kamera uygulaması bu kodu açamaz)."
+ },
+ {
+  "en": "Permissions",
+  "fa": "مجوزها",
+  "tr": "İzinler"
+ },
+ {
+  "en": "Default phone app",
+  "fa": "برنامه پیش‌فرض تلفن",
+  "tr": "Varsayılan telefon uygulaması"
+ },
+ {
+  "en": "Unrestricted battery use",
+  "fa": "مصرف باتری بدون محدودیت",
+  "tr": "Sınırsız pil kullanımı"
+ },
+ {
+  "en": "Grant",
+  "fa": "اعطا",
+  "tr": "İzin ver"
+ },
+ {
+  "en": "Set",
+  "fa": "تنظیم",
+  "tr": "Ayarla"
+ },
+ {
+  "en": "Pair",
+  "fa": "جفت کردن",
+  "tr": "Eşleştir"
+ },
+ {
+  "en": "Start",
+  "fa": "شروع",
+  "tr": "Başlat"
+ },
+ {
+  "en": "Enable",
+  "fa": "فعال‌سازی",
+  "tr": "Etkinleştir"
+ },
+ {
+  "en": "Turn off",
+  "fa": "خاموش کردن",
+  "tr": "Kapat"
+ },
+ {
+  "en": "Link log",
+  "fa": "گزارش اتصال",
+  "tr": "Bağlantı günlüğü"
+ },
+ {
+  "en": "No events yet.",
+  "fa": "هنوز رویدادی نیست.",
+  "tr": "Henüz olay yok."
+ },
+ {
+  "en": "Share",
+  "fa": "اشتراک‌گذاری",
+  "tr": "Paylaş"
+ },
+ {
+  "en": "Copy",
+  "fa": "کپی",
+  "tr": "Kopyala"
+ },
+ {
+  "en": "Copied",
+  "fa": "کپی شد",
+  "tr": "Kopyalandı"
+ },
+ {
+  "en": "Done",
+  "fa": "انجام شد",
+  "tr": "Tamam"
+ },
+ {
+  "en": "Needed",
+  "fa": "لازم است",
+  "tr": "Gerekli"
+ },
+ {
+  "en": "No call audio: turn on Wi-Fi on this phone for a moment",
+  "fa": "صدای تماس نیست: Wi-Fi این گوشی را چند لحظه روشن کنید",
+  "tr": "Arama sesi yok: bu telefonda Wi-Fi'ı kısa bir süre açın"
+ },
+ {
+  "en": "Call in progress",
+  "fa": "تماس در جریان است",
+  "tr": "Arama sürüyor"
+ },
+ {
+  "en": "Decline",
+  "fa": "رد کردن",
+  "tr": "Reddet"
+ },
+ {
+  "en": "Answer",
+  "fa": "پاسخ",
+  "tr": "Yanıtla"
+ },
+ {
+  "en": "End call",
+  "fa": "پایان تماس",
+  "tr": "Aramayı bitir"
+ },
+ {
+  "en": "Incoming call",
+  "fa": "تماس ورودی",
+  "tr": "Gelen arama"
+ },
+ {
+  "en": "Calling…",
+  "fa": "در حال تماس…",
+  "tr": "Aranıyor…"
+ },
+ {
+  "en": "On call",
+  "fa": "در تماس",
+  "tr": "Görüşmede"
+ },
+ {
+  "en": "On hold",
+  "fa": "در انتظار",
+  "tr": "Beklemede"
+ },
+ {
+  "en": "Call ended",
+  "fa": "تماس پایان یافت",
+  "tr": "Arama bitti"
+ },
+ {
+  "en": "Answer",
+  "fa": "پاسخ",
+  "tr": "Yanıtla"
+ },
+ {
+  "en": "Decline",
+  "fa": "رد",
+  "tr": "Reddet"
+ },
+ {
+  "en": "End",
+  "fa": "پایان",
+  "tr": "Bitir"
+ },
+ {
+  "en": "Speaker",
+  "fa": "بلندگو",
+  "tr": "Hoparlör"
+ },
+ {
+  "en": "Unknown",
+  "fa": "ناشناس",
+  "tr": "Bilinmiyor"
+ },
+ {
+  "en": "Call",
+  "fa": "تماس",
+  "tr": "Ara"
+ },
+ {
+  "en": "Number",
+  "fa": "شماره",
+  "tr": "Numara"
+ },
+ {
+  "en": "Forget %1$s? It will need to be paired again.",
+  "fa": "%1$s فراموش شود؟ باید دوباره جفت شود.",
+  "tr": "%1$s unutulsun mu? Yeniden eşleştirilmesi gerekecek."
+ },
+ {
+  "en": "Call audio needs Android 11 or later. On this phone, calls are still answered, placed and ended from the iPhone, but their audio stays on this phone.",
+  "fa": "صدای تماس به اندروید ۱۱ یا جدیدتر نیاز دارد. روی این گوشی تماس‌ها همچنان از آیفون پاسخ داده، گرفته و قطع می‌شوند، اما صدایشان روی همین گوشی می‌ماند.",
+  "tr": "Arama sesi için Android 11 veya üstü gerekir. Bu telefonda aramalar yine iPhone'dan yanıtlanır, yapılır ve bitirilir, ancak sesleri bu telefonda kalır."
+ },
+ {
+  "en": "Show this phone's call screen while a call is on the iPhone",
+  "fa": "نمایش صفحهٔ تماس این گوشی وقتی تماس روی آیفون است",
+  "tr": "Arama iPhone'dayken bu telefonun arama ekranını göster"
+ },
+ {
+  "en": "Turn it off so the call pop-up stays away while a call rings or is on the iPhone or another client (the call notification, with Answer and Decline, stays). Calls you answer or dial on this phone still show their screen.",
+  "fa": "آن را خاموش کنید تا وقتی تماس زنگ می‌خورد یا پیش آیفون یا کلاینت دیگری است، پنجرهٔ تماس روی این گوشی باز نشود (اعلان تماس با «پاسخ» و «رد» می‌ماند). تماسی که روی همین گوشی جواب می‌دهید یا می‌گیرید صفحه‌اش را نشان می‌دهد.",
+  "tr": "Arama çalarken veya iPhone'da ya da başka bir istemcideyken arama ekranının açılmaması için kapatın (Yanıtla ve Reddet içeren bildirim kalır). Bu telefonda yanıtladığınız veya yaptığınız aramalar ekranlarını gösterir."
+ },
+ {
+  "en": "Call audio needs Android 13 or later. On this phone, calls are still answered, placed and ended from the iPhone, but their audio stays on this phone.",
+  "fa": "صدای تماس به اندروید ۱۳ یا جدیدتر نیاز دارد. روی این گوشی تماس‌ها همچنان از آیفون پاسخ داده، گرفته و قطع می‌شوند، اما صدایشان روی همین گوشی می‌ماند.",
+  "tr": "Arama sesi için Android 13 veya üstü gerekir. Bu telefonda aramalar yine iPhone'dan yanıtlanır, yapılır ve bitirilir, ancak sesleri bu telefonda kalır."
+ },
+ {
+  "en": "Help",
+  "fa": "راهنما",
+  "tr": "Yardım"
+ },
+ {
+  "en": "Send a problem report",
+  "fa": "ارسال گزارش مشکل",
+  "tr": "Sorun raporu gönder"
+ },
+ {
+  "en": "Preparing the report… This can take up to half a minute.",
+  "fa": "در حال آماده کردن گزارش… ممکن است تا نیم دقیقه طول بکشد.",
+  "tr": "Rapor hazırlanıyor… Bu yarım dakika kadar sürebilir."
+ },
+ {
+  "en": "The report is ready (%1$d KB). Phone numbers, names, message text, e-mail, addresses and keys are removed; please look through it before you post it.",
+  "fa": "گزارش آماده است (%1$d کیلوبایت). شماره‌ها، نام‌ها، متن پیام‌ها، ایمیل، نشانی‌ها و کلیدها حذف شده‌اند؛ لطفاً پیش از ارسال آن را مرور کنید.",
+  "tr": "Rapor hazır (%1$d KB). Telefon numaraları, adlar, mesaj metinleri, e-posta, adresler ve anahtarlar çıkarıldı; göndermeden önce lütfen göz atın."
+ },
+ {
+  "en": "The report could not be made: %1$s",
+  "fa": "گزارش ساخته نشد: %1$s",
+  "tr": "Rapor oluşturulamadı: %1$s"
+ },
+ {
+  "en": "Copied, shortened to %1$d KB for the clipboard. Share sends the whole file.",
+  "fa": "کپی شد، برای کلیپ‌بورد به %1$d کیلوبایت کوتاه شد. «اشتراک‌گذاری» کل فایل را می‌فرستد.",
+  "tr": "Kopyalandı, pano için %1$d KB'a kısaltıldı. Paylaş tüm dosyayı gönderir."
+ },
+ {
+  "en": "Close",
+  "fa": "بستن",
+  "tr": "Kapat"
+ },
+ {
+  "en": "Android did not grant the default phone role. Check Settings › Default apps › Phone app.",
+  "fa": "اندروید نقش برنامهٔ پیش‌فرض تلفن را اعطا نکرد. در تنظیمات، برنامه‌های پیش‌فرض › برنامهٔ تلفن را بررسی کنید.",
+  "tr": "Android varsayılan telefon rolünü vermedi. Ayarlar › Varsayılan uygulamalar › Telefon uygulaması'nı denetleyin."
+ },
+ {
+  "en": "Android reported success, but SimLinkX is not the current default phone app.",
+  "fa": "اندروید موفقیت را گزارش کرد، اما SimLinkX اکنون برنامهٔ پیش‌فرض تلفن نیست.",
+  "tr": "Android başarılı dedi, ancak SimLinkX şu anda varsayılan telefon uygulaması değil."
+ },
+ {
+  "en": "The default phone role is unavailable on this device or profile.",
+  "fa": "نقش برنامهٔ پیش‌فرض تلفن در این دستگاه یا نمایه در دسترس نیست.",
+  "tr": "Varsayılan telefon rolü bu cihazda veya profilde kullanılamıyor."
+ },
+ {
+  "en": "Android could not open the default phone app request. Check Settings › Default apps › Phone app.",
+  "fa": "اندروید نتوانست درخواست برنامهٔ پیش‌فرض تلفن را باز کند. در تنظیمات، برنامه‌های پیش‌فرض › برنامهٔ تلفن را بررسی کنید.",
+  "tr": "Android varsayılan telefon uygulaması isteğini açamadı. Ayarlar › Varsayılan uygulamalar › Telefon uygulaması'nı denetleyin."
+ },
+ {
+  "en": "Check for updates",
+  "fa": "بررسی به‌روزرسانی",
+  "tr": "Güncellemeleri denetle"
+ },
+ {
+  "en": "Update to %1$s",
+  "fa": "به‌روزرسانی به %1$s",
+  "tr": "%1$s sürümüne güncelle"
+ },
+ {
+  "en": "Install the update",
+  "fa": "نصب به‌روزرسانی",
+  "tr": "Güncellemeyi yükle"
+ },
+ {
+  "en": "Check once a day",
+  "fa": "بررسی روزی یک بار",
+  "tr": "Günde bir kez denetle"
+ },
+ {
+  "en": "Stop the daily check",
+  "fa": "توقف بررسی روزانه",
+  "tr": "Günlük denetimi durdur"
+ },
+ {
+  "en": "Checking simlinkx.app for the latest version…",
+  "fa": "در حال بررسی آخرین نسخه در simlinkx.app…",
+  "tr": "simlinkx.app'te son sürüm denetleniyor…"
+ },
+ {
+  "en": "%1$s is the latest version.",
+  "fa": "نسخهٔ %1$s آخرین نسخه است.",
+  "tr": "%1$s en son sürüm."
+ },
+ {
+  "en": "Version %1$s is out (this is %2$s). It comes from simlinkx.app and is checked against the app's signing key before it installs.",
+  "fa": "نسخهٔ %1$s منتشر شده است (نسخهٔ فعلی: %2$s). از simlinkx.app دریافت و پیش از نصب با کلید امضای برنامه بررسی می‌شود.",
+  "tr": "%1$s sürümü çıktı (bu %2$s). simlinkx.app'ten gelir ve yüklenmeden önce uygulamanın imza anahtarıyla denetlenir."
+ },
+ {
+  "en": "SimLinkX %1$s",
+  "fa": "SimLinkX %1$s",
+  "tr": "SimLinkX %1$s"
+ },
+ {
+  "en": "Downloading %1$s… %2$d %%",
+  "fa": "در حال دانلود %1$s… %2$d٪",
+  "tr": "%1$s indiriliyor… %%%2$d"
+ },
+ {
+  "en": "Checking the download…",
+  "fa": "در حال بررسی فایل دانلودشده…",
+  "tr": "İndirme denetleniyor…"
+ },
+ {
+  "en": "Version %1$s is downloaded and checked. Android asks you before it installs.",
+  "fa": "نسخهٔ %1$s دانلود و بررسی شد. اندروید پیش از نصب از شما می‌پرسد.",
+  "tr": "%1$s sürümü indirildi ve denetlendi. Android yüklemeden önce size sorar."
+ },
+ {
+  "en": "Waiting for Android's installer…",
+  "fa": "در انتظار نصب‌کنندهٔ اندروید…",
+  "tr": "Android'in yükleyicisi bekleniyor…"
+ },
+ {
+  "en": "Android asks once whether SimLinkX may install its own updates. Allow it on the next page, come back and tap Install the update again.",
+  "fa": "اندروید یک بار می‌پرسد که آیا SimLinkX اجازه دارد به‌روزرسانی‌های خودش را نصب کند. در صفحهٔ بعد اجازه بدهید، برگردید و دوباره «نصب به‌روزرسانی» را بزنید.",
+  "tr": "Android, SimLinkX'ın kendi güncellemelerini yükleyip yükleyemeyeceğini bir kez sorar. Sonraki sayfada izin verin, geri dönün ve Güncellemeyi yükle'ye yeniden dokunun."
+ },
+ {
+  "en": "Open settings",
+  "fa": "باز کردن تنظیمات",
+  "tr": "Ayarları aç"
+ },
+ {
+  "en": "End the call first: installing restarts the app.",
+  "fa": "اول تماس را تمام کنید: نصب، برنامه را دوباره راه‌اندازی می‌کند.",
+  "tr": "Önce aramayı bitirin: yükleme uygulamayı yeniden başlatır."
+ },
+ {
+  "en": "Could not reach simlinkx.app. Check the internet connection and try again.",
+  "fa": "اتصال به simlinkx.app برقرار نشد. اینترنت را بررسی کنید و دوباره امتحان کنید.",
+  "tr": "simlinkx.app'e ulaşılamadı. İnternet bağlantısını denetleyip yeniden deneyin."
+ },
+ {
+  "en": "No new file for this app yet. Try again later, or download it from simlinkx.app.",
+  "fa": "هنوز فایل جدیدی برای این برنامه نیست. بعداً دوباره امتحان کنید یا از simlinkx.app دانلود کنید.",
+  "tr": "Bu uygulama için henüz yeni dosya yok. Daha sonra deneyin veya simlinkx.app'ten indirin."
+ },
+ {
+  "en": "The download stopped. Try again.",
+  "fa": "دانلود متوقف شد. دوباره امتحان کنید.",
+  "tr": "İndirme durdu. Yeniden deneyin."
+ },
+ {
+  "en": "The download does not match the release's SHA256SUMS and was deleted. Try again.",
+  "fa": "فایل دانلودشده با SHA256SUMS انتشار یکی نیست و پاک شد. دوباره امتحان کنید.",
+  "tr": "İndirilen dosya sürümün SHA256SUMS değeriyle eşleşmiyor ve silindi. Yeniden deneyin."
+ },
+ {
+  "en": "The downloaded file is not a newer version of this app and was deleted.",
+  "fa": "فایل دانلودشده نسخهٔ جدیدتری از این برنامه نیست و پاک شد.",
+  "tr": "İndirilen dosya bu uygulamanın daha yeni bir sürümü değil ve silindi."
+ },
+ {
+  "en": "This copy of the app is signed with a different key than the release (built by hand, or a test build), so it cannot be updated in place. Install the release from simlinkx.app by hand.",
+  "fa": "این نسخه از برنامه با کلیدی غیر از کلید انتشار امضا شده است (دستی ساخته شده یا نسخهٔ آزمایشی است)، پس نمی‌شود آن را از داخل برنامه به‌روز کرد. نسخهٔ منتشرشده را دستی از simlinkx.app نصب کنید.",
+  "tr": "Uygulamanın bu kopyası sürümden farklı bir anahtarla imzalanmış (elle derlenmiş veya bir test derlemesi), bu yüzden yerinde güncellenemez. Sürümü simlinkx.app'dan elle yükleyin."
+ },
+ {
+  "en": "Android did not install the update. Try again, or install it from simlinkx.app.",
+  "fa": "اندروید به‌روزرسانی را نصب نکرد. دوباره امتحان کنید یا از simlinkx.app نصب کنید.",
+  "tr": "Android güncellemeyi yüklemedi. Yeniden deneyin veya simlinkx.app'ten yükleyin."
+ },
+ {
+  "en": "%1$s · %2$s",
+  "fa": "%1$s · %2$s",
+  "tr": "%1$s · %2$s"
+ },
+ {
+  "en": "on %1$s",
+  "fa": "روی %1$s",
+  "tr": "%1$s cihazında"
+ },
+ {
+  "en": "Choose the SIM for this call",
+  "fa": "سیم‌کارت این تماس را انتخاب کنید",
+  "tr": "Bu arama için SIM'i seçin"
+ },
+ {
+  "en": "Hold and answer",
+  "fa": "نگه‌داشتن و پاسخ",
+  "tr": "Beklet ve yanıtla"
+ },
+ {
+  "en": "End and answer",
+  "fa": "قطع و پاسخ",
+  "tr": "Bitir ve yanıtla"
+ },
+ {
+  "en": "Mute",
+  "fa": "بی‌صدا",
+  "tr": "Sessiz"
+ },
+ {
+  "en": "Keypad",
+  "fa": "صفحه‌کلید",
+  "tr": "Tuş takımı"
+ },
+ {
+  "en": "Hide",
+  "fa": "بستن",
+  "tr": "Gizle"
+ },
+ {
+  "en": "Hold",
+  "fa": "نگه‌داشتن",
+  "tr": "Beklet"
+ },
+ {
+  "en": "Resume",
+  "fa": "ادامه",
+  "tr": "Devam ettir"
+ },
+ {
+  "en": "Swap",
+  "fa": "جابه‌جایی",
+  "tr": "Değiştir"
+ },
+ {
+  "en": "Phone",
+  "fa": "گوشی",
+  "tr": "Telefon"
+ },
+ {
+  "en": "Headset",
+  "fa": "هدست",
+  "tr": "Kulaklık"
+ },
+ {
+  "en": "Bluetooth",
+  "fa": "بلوتوث",
+  "tr": "Bluetooth"
+ },
+ {
+  "en": "Missed calls",
+  "fa": "تماس‌های بی‌پاسخ",
+  "tr": "Cevapsız aramalar"
+ },
+ {
+  "en": "Missed call",
+  "fa": "تماس بی‌پاسخ",
+  "tr": "Cevapsız arama"
+ },
+ {
+  "en": "Tap to see your recent calls",
+  "fa": "برای دیدن تماس‌های اخیر بزنید",
+  "tr": "Son aramalarınızı görmek için dokunun"
+ },
+ {
+  "en": "Call back",
+  "fa": "تماس دوباره",
+  "tr": "Geri ara"
+ },
+ {
+  "en": "Keypad and recent calls",
+  "fa": "صفحه‌کلید و تماس‌های اخیر",
+  "tr": "Tuş takımı ve son aramalar"
+ },
+ {
+  "en": "Recent calls",
+  "fa": "تماس‌های اخیر",
+  "tr": "Son aramalar"
+ },
+ {
+  "en": "No calls yet",
+  "fa": "هنوز تماسی نیست",
+  "tr": "Henüz arama yok"
+ },
+ {
+  "en": "Call · %1$s",
+  "fa": "تماس · %1$s",
+  "tr": "Ara · %1$s"
+ },
+ {
+  "en": "Delete",
+  "fa": "پاک کردن",
+  "tr": "Sil"
+ },
+ {
+  "en": "Could not call: %1$s",
+  "fa": "تماس گرفته نشد: %1$s",
+  "tr": "Aranamadı: %1$s"
+ },
+ {
+  "en": "Missed",
+  "fa": "بی‌پاسخ",
+  "tr": "Cevapsız"
+ },
+ {
+  "en": "Incoming",
+  "fa": "ورودی",
+  "tr": "Gelen"
+ },
+ {
+  "en": "Outgoing",
+  "fa": "خروجی",
+  "tr": "Giden"
+ },
+ {
+  "en": "Declined",
+  "fa": "ردشده",
+  "tr": "Reddedildi"
+ },
+ {
+  "en": "Blocked",
+  "fa": "مسدود",
+  "tr": "Engellendi"
+ },
+ {
+  "en": "Call screen on the lock screen",
+  "fa": "صفحهٔ تماس روی صفحهٔ قفل",
+  "tr": "Kilit ekranında arama ekranı"
+ },
+ {
+  "en": "Tap Set and allow full-screen notifications for SimLinkX, so an incoming call opens its call screen while this phone is locked (otherwise it shows only a notification).",
+  "fa": "«تنظیم» را بزنید و اجازهٔ اعلان تمام‌صفحه را به SimLinkX بدهید تا تماس ورودی وقتی این گوشی قفل است صفحهٔ تماس را باز کند (وگرنه فقط یک اعلان نشان داده می‌شود).",
+  "tr": "Ayarla'ya dokunun ve SimLinkX için tam ekran bildirimlere izin verin; böylece bu telefon kilitliyken gelen bir arama, arama ekranını açar (yoksa yalnızca bir bildirim gösterir)."
+ },
+ {
+  "en": "Back",
+  "fa": "بازگشت",
+  "tr": "Geri"
+ },
+ {
+  "en": "Later",
+  "fa": "بعداً",
+  "tr": "Sonra"
+ },
+ {
+  "en": "Optional",
+  "fa": "اختیاری",
+  "tr": "İsteğe bağlı"
+ },
+ {
+  "en": "now",
+  "fa": "الان",
+  "tr": "şimdi"
+ },
+ {
+  "en": "Done",
+  "fa": "تمام",
+  "tr": "Bitti"
+ },
+ {
+  "en": "Allow",
+  "fa": "اجازه دادن",
+  "tr": "İzin ver"
+ },
+ {
+  "en": "Set as default",
+  "fa": "انتخاب به‌عنوان پیش‌فرض",
+  "tr": "Varsayılan yap"
+ },
+ {
+  "en": "Show the pairing code",
+  "fa": "نمایش کد جفت‌سازی",
+  "tr": "Eşleştirme kodunu göster"
+ },
+ {
+  "en": "Step %1$d of %2$d",
+  "fa": "قدم %1$d از %2$d",
+  "tr": "Adım %1$d / %2$d"
+ },
+ {
+  "en": "Allow what SimLinkX needs",
+  "fa": "به SimLinkX اجازه‌های لازم را بدهید",
+  "tr": "SimLinkX'ın ihtiyaç duyduklarına izin verin"
+ },
+ {
+  "en": "Phone, texts, contacts, call log, nearby devices and notifications. SimLinkX passes them to your iPhone and nowhere else.",
+  "fa": "تلفن، پیامک، مخاطبین، تاریخچهٔ تماس، دستگاه‌های نزدیک و اعلان‌ها. SimLinkX آن‌ها را فقط به آیفون شما می‌دهد.",
+  "tr": "Telefon, mesajlar, kişiler, arama kaydı, yakındaki cihazlar ve bildirimler. SimLinkX bunları yalnızca iPhone'unuza aktarır."
+ },
+ {
+  "en": "Make SimLinkX the default phone app",
+  "fa": "SimLinkX را برنامهٔ پیش‌فرض تلفن کنید",
+  "tr": "SimLinkX'ı varsayılan telefon uygulaması yapın"
+ },
+ {
+  "en": "So you can make and answer calls on the iPhone. Your texts stay in your current app.",
+  "fa": "تا بتوانید با آیفون تماس بگیرید و جواب بدهید. پیامک‌ها در برنامهٔ فعلی‌تان می‌مانند.",
+  "tr": "Böylece iPhone'dan arama yapıp yanıtlayabilirsiniz. Mesajlarınız mevcut uygulamanızda kalır."
+ },
+ {
+  "en": "Allow unrestricted battery use",
+  "fa": "مصرف باتری را بدون محدودیت کنید",
+  "tr": "Sınırsız pil kullanımına izin verin"
+ },
+ {
+  "en": "So Android doesn't stop SimLinkX while this phone sits in a bag.",
+  "fa": "تا اندروید SimLinkX را وقتی گوشی در کیف است متوقف نکند.",
+  "tr": "Böylece bu telefon çantadayken Android SimLinkX'ı durdurmaz."
+ },
+ {
+  "en": "Turn on call audio",
+  "fa": "صدای تماس را روشن کنید",
+  "tr": "Arama sesini açın"
+ },
+ {
+  "en": "Once, on Wi-Fi. Tap Start: Developer options opens and SimLinkX shows a notification. Turn on Wireless debugging, tap Pair device with pairing code, and type the 6-digit code into SimLinkX's notification.",
+  "fa": "یک بار و روی وای‌فای. «شروع» را بزنید: گزینه‌های برنامه‌نویس باز می‌شود و SimLinkX یک اعلان نشان می‌دهد. Wireless debugging را روشن کنید، Pair device with pairing code را بزنید و کد شش‌رقمی را در اعلان SimLinkX بنویسید.",
+  "tr": "Bir kez, Wi-Fi'dayken. Başlat'a dokunun: Geliştirici seçenekleri açılır ve SimLinkX bir bildirim gösterir. Kablosuz hata ayıklamayı açın, Eşleştirme kodu ile cihazı eşleştir'e dokunun ve 6 haneli kodu SimLinkX'ın bildirimine yazın."
+ },
+ {
+  "en": "No Developer options? Settings › About phone › Software information: tap Build number 7 times.",
+  "fa": "گزینه‌های برنامه‌نویس را ندارید؟ تنظیمات › درباره گوشی › اطلاعات نرم‌افزار: هفت بار روی Build number بزنید.",
+  "tr": "Geliştirici seçenekleri yok mu? Ayarlar › Telefon hakkında › Yazılım bilgileri: Yapı numarasına 7 kez dokunun."
+ },
+ {
+  "en": "Start",
+  "fa": "شروع",
+  "tr": "Başlat"
+ },
+ {
+  "en": "Pair your iPhone",
+  "fa": "آیفون را جفت کنید",
+  "tr": "iPhone'unuzu eşleştirin"
+ },
+ {
+  "en": "Show a code here and scan it with the iPhone's camera.",
+  "fa": "اینجا یک کد نشان داده می‌شود؛ آن را با دوربین آیفون اسکن کنید.",
+  "tr": "Burada bir kod gösterin ve iPhone'un kamerasıyla tarayın."
+ },
+ {
+  "en": "Setup guide on simlinkx.app",
+  "fa": "راهنمای راه‌اندازی در simlinkx.app",
+  "tr": "simlinkx.app'te kurulum rehberi"
+ },
+ {
+  "en": "Finish setup",
+  "fa": "تمام کردن راه‌اندازی",
+  "tr": "Kurulumu bitir"
+ },
+ {
+  "en": "Ready for calls",
+  "fa": "آمادهٔ تماس",
+  "tr": "Aramalara hazır"
+ },
+ {
+  "en": "iPhone linked",
+  "fa": "آیفون وصل است",
+  "tr": "iPhone bağlı"
+ },
+ {
+  "en": "%1$s · %2$s · encrypted",
+  "fa": "%1$s · %2$s · رمزنگاری‌شده",
+  "tr": "%1$s · %2$s · şifreli"
+ },
+ {
+  "en": "Waiting for the iPhone",
+  "fa": "در انتظار آیفون",
+  "tr": "iPhone bekleniyor"
+ },
+ {
+  "en": "Paired devices connect when they are nearby.",
+  "fa": "دستگاه‌های جفت‌شده وقتی نزدیک باشند وصل می‌شوند.",
+  "tr": "Eşleştirilmiş cihazlar yakındayken bağlanır."
+ },
+ {
+  "en": "Pair your iPhone to start.",
+  "fa": "برای شروع، آیفون را جفت کنید.",
+  "tr": "Başlamak için iPhone'unuzu eşleştirin."
+ },
+ {
+  "en": "Call audio",
+  "fa": "صدای تماس",
+  "tr": "Arama sesi"
+ },
+ {
+  "en": "Working",
+  "fa": "کار می‌کند",
+  "tr": "Çalışıyor"
+ },
+ {
+  "en": "Stopped",
+  "fa": "متوقف",
+  "tr": "Durdu"
+ },
+ {
+  "en": "Not available",
+  "fa": "در دسترس نیست",
+  "tr": "Kullanılamıyor"
+ },
+ {
+  "en": "This phone",
+  "fa": "این گوشی",
+  "tr": "Bu telefon"
+ },
+ {
+  "en": "SIM %1$d",
+  "fa": "سیم %1$d",
+  "tr": "SIM %1$d"
+ },
+ {
+  "en": "No service",
+  "fa": "بدون آنتن",
+  "tr": "Servis yok"
+ },
+ {
+  "en": "Battery",
+  "fa": "باتری",
+  "tr": "Pil"
+ },
+ {
+  "en": "Charging",
+  "fa": "در حال شارژ",
+  "tr": "Şarj oluyor"
+ },
+ {
+  "en": "Not charging",
+  "fa": "شارژ نمی‌شود",
+  "tr": "Şarj olmuyor"
+ },
+ {
+  "en": "Keep this phone charging and near your iPhone.",
+  "fa": "این گوشی را در شارژ و نزدیک آیفون نگه دارید.",
+  "tr": "Bu telefonu şarjda ve iPhone'unuzun yakınında tutun."
+ },
+ {
+  "en": "Kept out of the call",
+  "fa": "بیرون از تماس",
+  "tr": "Aramanın dışında"
+ },
+ {
+  "en": "Kept out of the call (recommended)",
+  "fa": "بیرون از تماس (پیشنهادی)",
+  "tr": "Aramanın dışında (önerilen)"
+ },
+ {
+  "en": "The other side hears only the iPhone.",
+  "fa": "طرف مقابل فقط صدای آیفون را می‌شنود.",
+  "tr": "Karşı taraf yalnızca iPhone'u duyar."
+ },
+ {
+  "en": "Muted",
+  "fa": "بی‌صدا",
+  "tr": "Sessiz"
+ },
+ {
+  "en": "If the first option doesn't work on this phone.",
+  "fa": "اگر گزینهٔ اول روی این گوشی کار نکرد.",
+  "tr": "İlk seçenek bu telefonda çalışmazsa."
+ },
+ {
+  "en": "Left on",
+  "fa": "روشن بماند",
+  "tr": "Açık kalsın"
+ },
+ {
+  "en": "The call may echo.",
+  "fa": "ممکن است صدا اکو شود.",
+  "tr": "Arama yankılanabilir."
+ },
+ {
+  "en": "Version %1$s",
+  "fa": "نسخهٔ %1$s",
+  "tr": "Sürüm %1$s"
+ },
+ {
+  "en": "Tap to check for updates",
+  "fa": "برای بررسی به‌روزرسانی بزنید",
+  "tr": "Güncellemeleri denetlemek için dokunun"
+ },
+ {
+  "en": "Pair your iPhone",
+  "fa": "جفت کردن آیفون",
+  "tr": "iPhone'unuzu eşleştirin"
+ },
+ {
+  "en": "Pair another device",
+  "fa": "جفت کردن دستگاه دیگر",
+  "tr": "Başka bir cihaz eşleştir"
+ },
+ {
+  "en": "SimLinkX %1$s · simlinkx.app",
+  "fa": "SimLinkX %1$s · simlinkx.app",
+  "tr": "SimLinkX %1$s · simlinkx.app"
+ },
+ {
+  "en": "Bluetooth is off",
+  "fa": "بلوتوث خاموش است",
+  "tr": "Bluetooth kapalı"
+ },
+ {
+  "en": "The iPhone can't reach this phone until Bluetooth is on.",
+  "fa": "تا بلوتوث روشن نشود، آیفون به این گوشی دسترسی ندارد.",
+  "tr": "Bluetooth açılana kadar iPhone bu telefona ulaşamaz."
+ },
+ {
+  "en": "Open settings",
+  "fa": "باز کردن تنظیمات",
+  "tr": "Ayarları aç"
+ },
+ {
+  "en": "Calls have no audio right now",
+  "fa": "تماس‌ها الان صدا ندارند",
+  "tr": "Aramalarda şu anda ses yok"
+ },
+ {
+  "en": "Call audio stops when Wi-Fi goes",
+  "fa": "با قطع وای‌فای، صدای تماس قطع می‌شود",
+  "tr": "Wi-Fi gidince arama sesi durur"
+ },
+ {
+  "en": "Unplugging USB stops call audio",
+  "fa": "جدا کردن کابل USB صدای تماس را قطع می‌کند",
+  "tr": "USB kablosunu çıkarmak arama sesini durdurur"
+ },
+ {
+  "en": "No call audio on this phone",
+  "fa": "این گوشی صدای تماس را پشتیبانی نمی‌کند",
+  "tr": "Bu telefonda arama sesi yok"
+ },
+ {
+  "en": "This phone blocks call audio",
+  "fa": "این گوشی جلوی صدای تماس را می‌گیرد",
+  "tr": "Bu telefon arama sesini engelliyor"
+ },
+ {
+  "en": "Pair a device",
+  "fa": "جفت کردن دستگاه",
+  "tr": "Cihaz eşleştir"
+ },
+ {
+  "en": "Scan with the iPhone's camera",
+  "fa": "با دوربین آیفون اسکن کنید",
+  "tr": "iPhone'un kamerasıyla tarayın"
+ },
+ {
+  "en": "Then tap Open in SimLinkX and allow Bluetooth when asked.",
+  "fa": "بعد «باز کردن در SimLinkX» را بزنید و وقتی پرسید، بلوتوث را اجازه دهید.",
+  "tr": "Sonra SimLinkX'te aç'a dokunun ve sorulduğunda Bluetooth'a izin verin."
+ },
+ {
+  "en": "Expires in %1$d:%2$02d",
+  "fa": "%1$d:%2$02d تا انقضا",
+  "tr": "%1$d:%2$02d sonra geçersiz"
+ },
+ {
+  "en": "Code for SimLinkX",
+  "fa": "کد برای SimLinkX نسخهٔ ۱.۱",
+  "tr": "SimLinkX için kod"
+ },
+ {
+  "en": "The code has expired",
+  "fa": "کد منقضی شد",
+  "tr": "Kodun süresi doldu"
+ },
+ {
+  "en": "Each code works once and for 5 minutes.",
+  "fa": "هر کد یک بار و تا ۵ دقیقه کار می‌کند.",
+  "tr": "Her kod bir kez ve 5 dakika boyunca çalışır."
+ },
+ {
+  "en": "Show a new code",
+  "fa": "نمایش کد جدید",
+  "tr": "Yeni kod göster"
+ },
+ {
+  "en": "Paired devices",
+  "fa": "دستگاه‌های جفت‌شده",
+  "tr": "Eşleştirilmiş cihazlar"
+ },
+ {
+  "en": "No paired devices yet. Your first one shows up here after the scan.",
+  "fa": "هنوز دستگاهی جفت نشده. اولین دستگاه بعد از اسکن همین‌جا می‌آید.",
+  "tr": "Henüz eşleştirilmiş cihaz yok. İlki taramadan sonra burada görünür."
+ },
+ {
+  "en": "not nearby",
+  "fa": "در دسترس نیست",
+  "tr": "yakında değil"
+ },
+ {
+  "en": "paired",
+  "fa": "جفت شده",
+  "tr": "eşleştirildi"
+ },
+ {
+  "en": "You're all set",
+  "fa": "همه‌چیز آماده است",
+  "tr": "Her şey hazır"
+ },
+ {
+  "en": "Calls and texts from this phone now reach your iPhone. You can put this phone in a bag.",
+  "fa": "از این به بعد تماس‌ها و پیامک‌های این گوشی روی آیفون می‌آیند. این گوشی را می‌توانید در کیف بگذارید.",
+  "tr": "Bu telefonun aramaları ve mesajları artık iPhone'unuza ulaşıyor. Bu telefonu çantaya koyabilirsiniz."
+ },
+ {
+  "en": "Encryption",
+  "fa": "رمزنگاری",
+  "tr": "Şifreleme"
+ },
+ {
+  "en": "end to end",
+  "fa": "سرتاسری",
+  "tr": "uçtan uca"
+ },
+ {
+  "en": "Settings",
+  "fa": "تنظیمات",
+  "tr": "Ayarlar"
+ },
+ {
+  "en": "Show the call screen on this phone",
+  "fa": "نمایش صفحهٔ تماس روی این گوشی",
+  "tr": "Arama ekranını bu telefonda göster"
+ },
+ {
+  "en": "While a call rings or is on the iPhone. The call notification, with Answer and Decline, stays either way.",
+  "fa": "وقتی تماس زنگ می‌خورد یا روی آیفون است. اعلان تماس، با «پاسخ» و «رد»، در هر حال می‌ماند.",
+  "tr": "Arama çalarken veya iPhone'dayken. Yanıtla ve Reddet içeren arama bildirimi her durumda kalır."
+ },
+ {
+  "en": "Updates",
+  "fa": "به‌روزرسانی",
+  "tr": "Güncellemeler"
+ },
+ {
+  "en": "Check for updates once a day",
+  "fa": "بررسی روزانهٔ به‌روزرسانی",
+  "tr": "Güncellemeleri günde bir kez denetle"
+ },
+ {
+  "en": "Help and diagnostics",
+  "fa": "راهنما و عیب‌یابی",
+  "tr": "Yardım ve tanılama"
+ },
+ {
+  "en": "not set up",
+  "fa": "راه‌اندازی نشده",
+  "tr": "kurulmadı"
+ },
+ {
+  "en": "Pair again",
+  "fa": "جفت کردن دوباره",
+  "tr": "Yeniden eşleştir"
+ },
+ {
+  "en": "Numbers, names and message text are left out",
+  "fa": "شماره‌ها، نام‌ها و متن پیام‌ها حذف می‌شوند",
+  "tr": "Numaralar, adlar ve mesaj metinleri çıkarılır"
+ },
+ {
+  "en": "SimLinkX",
+  "fa": "SimLinkX",
+  "tr": "SimLinkX"
+ },
+ {
+  "en": "SimLinkX website",
+  "fa": "سایت SimLinkX",
+  "tr": "SimLinkX web sitesi"
+ },
+ {
+  "en": "Guides, downloads and help",
+  "fa": "راهنماها، دانلود و پشتیبانی",
+  "tr": "Rehberler, indirmeler ve yardım"
+ },
+ {
+  "en": "Report a problem",
+  "fa": "گزارش مشکل",
+  "tr": "Sorun bildir"
+ },
+ {
+  "en": "Send the problem report from Settings",
+  "fa": "گزارش مشکل را از تنظیمات بفرستید",
+  "tr": "Sorun raporunu Ayarlar'dan gönderin"
+ },
+ {
+  "en": "SimLinkX %1$s",
+  "fa": "SimLinkX %1$s",
+  "tr": "SimLinkX %1$s"
+ },
+ {
+  "en": "Paired devices",
+  "fa": "دستگاه‌های جفت‌شده",
+  "tr": "Eşleştirilmiş cihazlar"
+ },
+ {
+  "en": "Same as the phone",
+  "fa": "مثل گوشی",
+  "tr": "Telefonla aynı"
+ },
+ {
+  "en": "Language",
+  "fa": "زبان",
+  "tr": "Dil"
+ },
+ {
+  "en": "Call from this phone when no client is near",
+  "fa": "تماس از خود این گوشی، وقتی دستگاه دیگری نزدیک نیست",
+  "tr": "Yakında başka cihaz yokken bu telefondan arayın"
+ },
+ {
+  "en": "This phone's own calls may have no audio",
+  "fa": "تماس‌های خود این گوشی ممکن است صدا نداشته باشند",
+  "tr": "Bu telefonun kendi aramalarında ses olmayabilir"
+ },
+ {
+  "en": "Samsung call forwarding",
+  "fa": "انتقال تماس سامسونگ",
+  "tr": "Samsung çağrı yönlendirme"
+ },
+ {
+  "en": "Samsung only, off by default. Turn it on only if the other side can't hear you any other way. SimLinkX turns it off again after each call.",
+  "fa": "فقط سامسونگ، به‌طور پیش‌فرض خاموش. فقط وقتی روشنش کنید که طرف مقابل از هیچ راه دیگری صدای شما را نمی‌شنود. SimLinkX بعد از هر تماس دوباره خاموشش می‌کند.",
+  "tr": "Yalnızca Samsung, varsayılan olarak kapalı. Karşı taraf sizi başka hiçbir yolla duyamıyorsa açın. SimLinkX her aramadan sonra yeniden kapatır."
+ },
+ {
+  "en": "Install fix",
+  "fa": "نصب اصلاح",
+  "tr": "Düzeltmeyi yükle"
+ },
+ {
+  "en": "Installing…",
+  "fa": "در حال نصب…",
+  "tr": "Yükleniyor…"
+ },
+ {
+  "en": "Installed. Restart the phone to finish.",
+  "fa": "نصب شد. برای کامل شدن، گوشی را دوباره راه‌اندازی کنید.",
+  "tr": "Yüklendi. Tamamlamak için telefonu yeniden başlatın."
+ },
+ {
+  "en": "Restart now",
+  "fa": "راه‌اندازی دوباره",
+  "tr": "Şimdi yeniden başlat"
+ },
+ {
+  "en": "Restart the phone now? A call in progress ends.",
+  "fa": "گوشی همین حالا دوباره راه‌اندازی شود؟ تماسی که در جریان است قطع می‌شود.",
+  "tr": "Telefon şimdi yeniden başlatılsın mı? Devam eden bir arama sona erer."
+ },
+ {
+  "en": "Installed but not in effect: %1$s",
+  "fa": "نصب شده ولی اثر ندارد: %1$s",
+  "tr": "Yüklü ama etkin değil: %1$s"
+ },
+ {
+  "en": "Removed: this phone's own audio files are back after a restart.",
+  "fa": "حذف شد: پس از راه‌اندازی دوباره، فایل‌های صدای خود این گوشی برمی‌گردند.",
+  "tr": "Kaldırıldı: bu telefonun kendi ses dosyaları yeniden başlatmadan sonra geri gelir."
+ },
+ {
+  "en": "Remove fix",
+  "fa": "حذف اصلاح",
+  "tr": "Düzeltmeyi kaldır"
+ },
+ {
+  "en": "Could not install it: %1$s",
+  "fa": "نصب نشد: %1$s",
+  "tr": "Yüklenemedi: %1$s"
+ },
+ {
+  "en": "Help us improve",
+  "fa": "به بهتر شدن کمک کنید",
+  "tr": "Geliştirmemize yardım edin"
+ },
+ {
+  "en": "Send feedback",
+  "fa": "ارسال نظر",
+  "tr": "Geri bildirim gönder"
+ },
+ {
+  "en": "Tell us what works and what doesn't",
+  "fa": "بگویید چه چیزی خوب کار می‌کند و چه چیزی نه",
+  "tr": "Neyin iyi çalıştığını, neyin çalışmadığını anlatın"
+ },
+ {
+  "en": "Send logs",
+  "fa": "ارسال لاگ",
+  "tr": "Kayıt gönder"
+ },
+ {
+  "en": "Help SimLinkX work better on this phone model. Numbers, names and messages are removed.",
+  "fa": "کمک کنید SimLinkX روی این مدل گوشی بهتر کار کند. شماره‌ها، نام‌ها و پیام‌ها حذف می‌شوند.",
+  "tr": "SimLinkX'in bu telefon modelinde daha iyi çalışmasına yardım edin. Numaralar, isimler ve mesajlar kaldırılır."
+ },
+ {
+  "en": "Privacy Policy",
+  "fa": "حریم خصوصی",
+  "tr": "Gizlilik Politikası"
+ },
+ {
+  "en": "Terms of Service",
+  "fa": "شرایط استفاده",
+  "tr": "Kullanım Koşulları"
+ },
+ {
+  "en": "Data We Collect",
+  "fa": "داده‌هایی که جمع می‌کنیم",
+  "tr": "Topladığımız Veriler"
+ },
+ {
+  "en": "Crafted with care by",
+  "fa": "ساخته‌شده با دقت توسط",
+  "tr": "Özenle hazırlayan"
+ },
+ {
+  "en": "Send to SimLinkX",
+  "fa": "ارسال به SimLinkX",
+  "tr": "SimLinkX'e gönder"
+ },
+ {
+  "en": "Logs sent. Thank you!",
+  "fa": "لاگ‌ها ارسال شد. ممنون!",
+  "tr": "Kayıtlar gönderildi. Teşekkürler!"
+ },
+ {
+  "en": "Could not send. Check the internet connection and try again.",
+  "fa": "ارسال نشد. اتصال اینترنت را بررسی کنید و دوباره امتحان کنید.",
+  "tr": "Gönderilemedi. İnternet bağlantısını kontrol edip tekrar deneyin."
+ },
+ {
+  "en": "Restart call audio after a reboot",
+  "fa": "راه‌اندازی دوبارهٔ صدای تماس بعد از ری‌استارت",
+  "tr": "Yeniden başlatmadan sonra arama sesini başlat"
+ },
+ {
+  "en": "Appearance",
+  "fa": "ظاهر",
+  "tr": "Görünüm"
+ },
+ {
+  "en": "Same as the phone",
+  "fa": "مثل گوشی",
+  "tr": "Telefonla aynı"
+ },
+ {
+  "en": "Light",
+  "fa": "روشن",
+  "tr": "Açık"
+ },
+ {
+  "en": "Dark",
+  "fa": "تیره",
+  "tr": "Koyu"
+ },
+ {
+  "en": "Let SimLinkX start in the background",
+  "fa": "اجرای SimLinkX در پس‌زمینه",
+  "tr": "SimLinkX arka planda başlasın"
+ },
+ {
+  "en": "Xiaomi, Redmi and POCO phones stop apps on their own. Turn on Autostart for SimLinkX and set its battery saver to No restrictions, so calls still reach the iPhone with the screen off.",
+  "fa": "گوشی‌های شیائومی، ردمی و پوکو خودشان برنامه‌ها را متوقف می‌کنند. «شروع خودکار» SimLinkX را روشن کنید و صرفه‌جویی باتری آن را روی «بدون محدودیت» بگذارید تا با صفحهٔ خاموش هم تماس‌ها به آیفون برسند.",
+  "tr": "Xiaomi, Redmi ve POCO telefonlar uygulamaları kendiliğinden durdurur. SimLinkX için Otomatik başlatmayı açın ve pil tasarrufunu Kısıtlama yok yapın; böylece ekran kapalıyken de aramalar iPhone'a ulaşır."
+ },
+ {
+  "en": "Huawei and Honor phones stop apps on their own. In App launch, set SimLinkX to Manage manually and allow auto-launch, secondary launch and running in the background.",
+  "fa": "گوشی‌های هواوی و آنر خودشان برنامه‌ها را متوقف می‌کنند. در «راه‌اندازی برنامه»، SimLinkX را روی «مدیریت دستی» بگذارید و شروع خودکار، راه‌اندازی ثانویه و اجرا در پس‌زمینه را مجاز کنید.",
+  "tr": "Huawei ve Honor telefonlar uygulamaları kendiliğinden durdurur. Uygulama başlatma bölümünde SimLinkX'i Manuel yönet yapın ve otomatik başlatma, ikincil başlatma ve arka planda çalışmaya izin verin."
+ },
+ {
+  "en": "This phone stops apps on its own. Allow auto-start and background activity for SimLinkX, and set its battery use to Unrestricted.",
+  "fa": "این گوشی خودش برنامه‌ها را متوقف می‌کند. شروع خودکار و فعالیت پس‌زمینهٔ SimLinkX را مجاز کنید و مصرف باتری آن را روی «بدون محدودیت» بگذارید.",
+  "tr": "Bu telefon uygulamaları kendiliğinden durdurur. SimLinkX için otomatik başlatma ve arka plan etkinliğine izin verin, pil kullanımını Kısıtlamasız yapın."
+ },
+ {
+  "en": "Samsung puts unused apps to sleep. In App info › Battery choose Unrestricted, and keep SimLinkX out of Sleeping and Deep sleeping apps.",
+  "fa": "سامسونگ برنامه‌های بی‌استفاده را به خواب می‌برد. در اطلاعات برنامه › باتری، «بدون محدودیت» را انتخاب کنید و SimLinkX را از برنامه‌های خواب و خواب عمیق بیرون نگه دارید.",
+  "tr": "Samsung kullanılmayan uygulamaları uyutur. Uygulama bilgisi › Pil bölümünde Kısıtlamasız seçin ve SimLinkX'i Uyuyan ve Derin uyuyan uygulamaların dışında tutun."
+ },
+ {
+  "en": "SETUP · STEP %1$d OF %2$d",
+  "fa": "راه‌اندازی · مرحلهٔ %1$d از %2$d",
+  "tr": "KURULUM · ADIM %1$d / %2$d"
+ },
+ {
+  "en": "SIMLINKX · SENDER",
+  "fa": "SIMLINKX · فرستنده",
+  "tr": "SIMLINKX · GÖNDEREN"
+ },
+ {
+  "en": "CALL AUDIO",
+  "fa": "صدای تماس",
+  "tr": "ARAMA SESİ"
+ },
+ {
+  "en": "MORE",
+  "fa": "بیشتر",
+  "tr": "DAHA FAZLA"
+ },
+ {
+  "en": "Voice to iPhone",
+  "fa": "صدا به آیفون",
+  "tr": "iPhone'a ses"
+ },
+ {
+  "en": "The other side, over Wi-Fi · Opus",
+  "fa": "صدای طرف مقابل، از وای‌فای · Opus",
+  "tr": "Karşı taraf, Wi-Fi üzerinden · Opus"
+ },
+ {
+  "en": "Voice to the caller",
+  "fa": "صدا به طرف مقابل",
+  "tr": "Arayana ses"
+ },
+ {
+  "en": "Silent and dark here",
+  "fa": "بی‌صدا و صفحه خاموش",
+  "tr": "Burada sessiz ve karanlık"
+ },
+ {
+  "en": "Ready",
+  "fa": "آماده",
+  "tr": "Hazır"
+ },
+ {
+  "en": "Not ready",
+  "fa": "آماده نیست",
+  "tr": "Hazır değil"
+ },
+ {
+  "en": "Running",
+  "fa": "فعال",
+  "tr": "Çalışıyor"
+ },
+ {
+  "en": "Stopped",
+  "fa": "متوقف",
+  "tr": "Durdu"
+ },
+ {
+  "en": "On",
+  "fa": "روشن",
+  "tr": "Açık"
+ },
+ {
+  "en": "Off",
+  "fa": "خاموش",
+  "tr": "Kapalı"
+ },
+ {
+  "en": "%1$s · linked",
+  "fa": "%1$s · وصل",
+  "tr": "%1$s · bağlı"
+ },
+ {
+  "en": "Bluetooth keeps the link awake",
+  "fa": "بلوتوث اتصال را بیدار نگه می‌دارد",
+  "tr": "Bluetooth bağlantıyı uyanık tutar"
+ },
+ {
+  "en": "Waiting for the iPhone",
+  "fa": "در انتظار آیفون",
+  "tr": "iPhone bekleniyor"
+ },
+ {
+  "en": "Open SimLinkX on the iPhone, nearby",
+  "fa": "SimLinkX را روی آیفون نزدیک باز کنید",
+  "tr": "Yakındaki iPhone'da SimLinkX'i açın"
+ },
+ {
+  "en": "Pair",
+  "fa": "جفت‌سازی",
+  "tr": "Eşle"
+ },
+ {
+  "en": "App",
+  "fa": "برنامه",
+  "tr": "Uygulama"
+ },
+ {
+  "en": "Calls on this phone",
+  "fa": "تماس‌ها روی این گوشی",
+  "tr": "Bu telefondaki aramalar"
+ },
+ {
+  "en": "Privacy and legal",
+  "fa": "حریم خصوصی و قوانین",
+  "tr": "Gizlilik ve yasal"
+ },
+ {
+  "en": "Language and appearance",
+  "fa": "زبان و ظاهر",
+  "tr": "Dil ve görünüm"
+ },
+ {
+  "en": "The app changes language at once. Persian reads right to left.",
+  "fa": "زبان برنامه همان لحظه عوض می‌شود. فارسی راست‌به‌چپ است.",
+  "tr": "Uygulama dili hemen değişir. Farsça sağdan sola okunur."
+ },
+ {
+  "en": "How to pair",
+  "fa": "نحوهٔ جفت‌سازی",
+  "tr": "Nasıl eşlenir"
+ },
+ {
+  "en": "Open SimLinkX on your iPhone and allow what it asks.",
+  "fa": "SimLinkX را روی آیفون باز کنید و دسترسی‌هایی که می‌خواهد را بدهید.",
+  "tr": "iPhone'unuzda SimLinkX'i açın ve istediği izinleri verin."
+ },
+ {
+  "en": "On the pairing step, point the iPhone camera at this code.",
+  "fa": "در مرحلهٔ جفت‌سازی، دوربین آیفون را روی همین کد بگیرید.",
+  "tr": "Eşleme adımında iPhone kamerasını bu koda tutun."
+ },
+ {
+  "en": "Keep both phones close until both say Connected.",
+  "fa": "دو گوشی را نزدیک هم نگه دارید تا هر دو «وصل شد» را نشان دهند.",
+  "tr": "İkisi de Bağlandı diyene kadar telefonları yakın tutun."
+ },
+ {
+  "en": "Clear texts read on the iPhone",
+  "fa": "پاک کردن پیامک‌های خوانده‌شده در آیفون",
+  "tr": "iPhone'da okunan mesajları temizle"
+ },
+ {
+  "en": "On: a text you read on the iPhone leaves this phone's notifications too",
+  "fa": "روشن: پیامکی که در آیفون می‌خوانید از اعلان‌های این گوشی هم پاک می‌شود",
+  "tr": "Açık: iPhone'da okuduğunuz mesaj bu telefonun bildirimlerinden de kalkar"
+ },
+ {
+  "en": "Off: tap to allow SimLinkX in Notification access",
+  "fa": "خاموش: بزنید و در «دسترسی به اعلان‌ها» به SimLinkX اجازه بدهید",
+  "tr": "Kapalı: Bildirim erişiminde SimLinkX'e izin vermek için dokunun"
+ },
+ {
+  "en": "Android needs your permission for this (Notification access). SimLinkX only dismisses the messaging app's notifications of a conversation you read on the iPhone; it reads and keeps nothing.",
+  "fa": "اندروید برای این کار اجازهٔ شما را می‌خواهد (دسترسی به اعلان‌ها). SimLinkX فقط اعلان برنامهٔ پیامک را برای گفت‌وگویی که در آیفون خواندید پاک می‌کند؛ چیزی نمی‌خواند و نگه نمی‌دارد.",
+  "tr": "Android bunun için izninizi ister (Bildirim erişimi). SimLinkX yalnızca iPhone'da okuduğunuz sohbetin mesajlaşma bildirimini kaldırır; hiçbir şey okumaz veya saklamaz."
+ },
+ {
+  "en": "Privacy, at no cost.",
+  "fa": "حریم خصوصی، بدون هزینه.",
+  "tr": "Gizlilik, bedelsiz."
+ },
+ {
+  "en": "What SimLinkX does with your permissions",
+  "fa": "SimLinkX با دسترسی‌ها چه می‌کند",
+  "tr": "SimLinkX izinlerinizle ne yapar"
+ },
+ {
+  "en": "SimLinkX syncs this phone's texts and calls to the one iPhone you pair with it. To do that it asks for:\n\n• SMS (read, receive, send): to show your texts on the iPhone as they arrive, show earlier conversations, and send the replies you write on the iPhone from this phone's SIM.\n\n• Call log: to show your recent calls on the iPhone and mark missed calls.\n\n• Phone (calls, answer, phone state and numbers): to ring incoming calls on the iPhone, answer or end them from the iPhone, place the calls you start there, and show each SIM's name and signal.\n\n• Contacts: to show names and photos on the iPhone, and save contacts you add there.\n\n• Nearby devices (Bluetooth): to connect to your iPhone.\n\n• Notifications: to tell you when the link to the iPhone is down.\n\nThis data goes only to your paired iPhone, end-to-end encrypted, directly between the two phones over Bluetooth or your Wi-Fi. It is never uploaded to our server, sold or shared. You can unpair or remove any permission at any time in Android's settings.",
+  "fa": "SimLinkX پیامک‌ها و تماس‌های این گوشی را با همان آیفونی که با آن جفت می‌کنید همگام می‌کند. برای این کار این دسترسی‌ها را می‌خواهد:\n\n• پیامک (خواندن، دریافت، ارسال): برای نمایش پیامک‌ها روی آیفون همان لحظه که می‌رسند، نمایش گفت‌وگوهای قبلی، و فرستادن جواب‌هایی که روی آیفون می‌نویسید از سیم‌کارت همین گوشی.\n\n• تاریخچهٔ تماس: برای نمایش تماس‌های اخیر روی آیفون و علامت زدن تماس‌های بی‌پاسخ.\n\n• تلفن (تماس، جواب دادن، وضعیت و شمارهٔ تلفن): برای زنگ خوردن تماس‌های ورودی روی آیفون، جواب دادن یا قطع کردن از روی آیفون، برقراری تماس‌هایی که آنجا می‌گیرید، و نمایش اسم و آنتن هر سیم‌کارت.\n\n• مخاطبین: برای نمایش اسم و عکس روی آیفون، و ذخیرهٔ مخاطبی که آنجا اضافه می‌کنید.\n\n• دستگاه‌های نزدیک (بلوتوث): برای اتصال به آیفون شما.\n\n• اعلان‌ها: برای اینکه وقتی اتصال به آیفون قطع شد خبردار شوید.\n\nاین داده‌ها فقط به آیفون جفت‌شدهٔ شما می‌روند؛ رمزگذاری‌شده از دو سر و مستقیم بین دو گوشی، از راه بلوتوث یا وای‌فای شما. هرگز به سرور ما آپلود، فروخته یا با کسی به اشتراک گذاشته نمی‌شوند. هر وقت بخواهید می‌توانید جفت‌سازی را لغو کنید یا هر دسترسی را از تنظیمات اندروید بردارید.",
+  "tr": "SimLinkX bu telefonun mesajlarını ve aramalarını eşlediğiniz tek iPhone ile eşitler. Bunun için şunları ister:\n\n• SMS (okuma, alma, gönderme): mesajlarınızı geldikleri anda iPhone'da göstermek, önceki sohbetleri göstermek ve iPhone'da yazdığınız yanıtları bu telefonun SIM'inden göndermek için.\n\n• Arama kaydı: son aramalarınızı iPhone'da göstermek ve cevapsız aramaları işaretlemek için.\n\n• Telefon (arama, yanıtlama, telefon durumu ve numaraları): gelen aramaları iPhone'da çaldırmak, iPhone'dan yanıtlamak veya kapatmak, orada başlattığınız aramaları yapmak ve her SIM'in adını ve sinyalini göstermek için.\n\n• Kişiler: iPhone'da ad ve fotoğrafları göstermek ve orada eklediğiniz kişileri kaydetmek için.\n\n• Yakındaki cihazlar (Bluetooth): iPhone'unuza bağlanmak için.\n\n• Bildirimler: iPhone bağlantısı koptuğunda size haber vermek için.\n\nBu veriler yalnızca eşlenmiş iPhone'unuza, uçtan uca şifreli olarak, Bluetooth veya Wi-Fi üzerinden doğrudan iki telefon arasında gider. Sunucumuza asla yüklenmez, satılmaz veya paylaşılmaz. Eşlemeyi veya herhangi bir izni Android ayarlarından istediğiniz zaman kaldırabilirsiniz."
+ },
+ {
+  "en": "Agree and continue",
+  "fa": "موافقم، ادامه",
+  "tr": "Kabul et ve devam et"
+ },
+ {
+  "en": "Not now",
+  "fa": "فعلاً نه",
+  "tr": "Şimdi değil"
+ },
+ {
+  "en": "Privacy policy",
+  "fa": "حریم خصوصی",
+  "tr": "Gizlilik politikası"
+ },
+ {
+  "en": "Made with ❤️ by %1$s",
+  "fa": "ساخته‌شده با ❤️ توسط %1$s",
+  "tr": "%1$s tarafından ❤️ ile yapıldı"
+ },
+ {
+  "en": "Ali Alipour",
+  "fa": "علی عالی‌پور",
+  "tr": "Ali Alipour"
+ },
+ {
+  "en": "Official SimLinkX website",
+  "fa": "وب‌سایت رسمی SimLinkX",
+  "tr": "Resmi SimLinkX web sitesi"
+ },
+ {
+  "en": "SimLinkX on Telegram",
+  "fa": "کانال تلگرام SimLinkX",
+  "tr": "Telegram'da SimLinkX"
+ },
+ {
+  "en": "New versions, changes and tips, first.",
+  "fa": "نسخه‌های جدید، تغییرات و نکته‌ها را زودتر از همه ببینید.",
+  "tr": "Yeni sürümler, değişiklikler ve ipuçları, ilk önce."
+ },
+ {
+  "en": "Photos & files",
+  "fa": "عکس و فایل",
+  "tr": "Fotoğraf ve dosyalar"
+ },
+ {
+  "en": "Over Wi-Fi, not Bluetooth",
+  "fa": "با وای‌فای، نه بلوتوث",
+  "tr": "Bluetooth değil, Wi-Fi ile"
+ },
+ {
+  "en": "This phone is on Wi-Fi",
+  "fa": "این گوشی به وای‌فای وصل است",
+  "tr": "Bu telefon Wi-Fi'da"
+ },
+ {
+  "en": "Turn on Wi-Fi or the hotspot",
+  "fa": "وای‌فای یا هات‌اسپات را روشن کنید",
+  "tr": "Wi-Fi'ı veya hotspot'u açın"
+ },
+ {
+  "en": "Files go directly and encrypted between your two phones over the Wi-Fi they share. Calls stay on and keep working during a transfer.",
+  "fa": "فایل‌ها مستقیم و رمزگذاری‌شده از راه وای‌فای مشترک بین دو گوشی شما جابه‌جا می‌شوند. تماس‌ها در طول انتقال برقرار می‌مانند.",
+  "tr": "Dosyalar, iki telefonunuzun paylaştığı Wi-Fi üzerinden doğrudan ve şifreli gider. Aktarım sırasında aramalar sürer."
+ },
+ {
+  "en": "Send photos and videos to the iPhone",
+  "fa": "فرستادن عکس و ویدیو به آیفون",
+  "tr": "iPhone'a fotoğraf ve video gönder"
+ },
+ {
+  "en": "Send files to the iPhone",
+  "fa": "فرستادن فایل به آیفون",
+  "tr": "iPhone'a dosya gönder"
+ },
+ {
+  "en": "On the iPhone, open SimLinkX › Settings › Photos & files to receive them. What the iPhone sends you is saved in Gallery › Pictures/SimLinkX and in Download/SimLinkX.",
+  "fa": "در آیفون، SimLinkX › تنظیمات › عکس و فایل را باز کنید تا دریافت شوند. آنچه آیفون می‌فرستد در گالری › Pictures/SimLinkX و در Download/SimLinkX ذخیره می‌شود.",
+  "tr": "Almak için iPhone'da SimLinkX › Ayarlar › Fotoğraf ve dosyalar'ı açın. iPhone'un gönderdikleri Galeri › Pictures/SimLinkX ve Download/SimLinkX'e kaydedilir."
+ },
+ {
+  "en": "Connect the iPhone first (both phones on the same Wi-Fi).",
+  "fa": "اول آیفون را وصل کنید (هر دو گوشی روی یک وای‌فای).",
+  "tr": "Önce iPhone'u bağlayın (iki telefon aynı Wi-Fi'da)."
+ },
+ {
+  "en": "%1$d sent to the iPhone. Open SimLinkX there to receive them.",
+  "fa": "%1$d مورد به آیفون فرستاده شد. برای دریافت، SimLinkX را آنجا باز کنید.",
+  "tr": "%1$d öğe iPhone'a gönderildi. Almak için orada SimLinkX'i açın."
+ },
+ {
+  "en": "Nothing to send.",
+  "fa": "چیزی برای فرستادن نیست.",
+  "tr": "Gönderilecek bir şey yok."
+ },
+ {
+  "en": "Send to iPhone",
+  "fa": "فرستادن به آیفون",
+  "tr": "iPhone'a gönder"
+ },
+ {
+  "en": "SimLinkX Transparency",
+  "fa": "شفافیت SimLinkX",
+  "tr": "SimLinkX Şeffaflığı"
+ },
+ {
+  "en": "New version available. Tap to download.",
+  "fa": "نسخهٔ جدید آماده است. برای دانلود لمس کنید.",
+  "tr": "Yeni sürüm hazır. İndirmek için dokunun."
+ },
+ {
+  "en": "Enable notifications for update alerts",
+  "fa": "فعال کردن اعلان‌ها برای دریافت خبر به‌روزرسانی",
+  "tr": "Güncelleme bildirimlerini etkinleştir"
+ },
+ {
+  "en": "VPN guide",
+  "fa": "راهنمای VPN",
+  "tr": "VPN kılavuzu"
+ },
+ {
+  "en": "Turn the VPN on, on the Android phone",
+  "fa": "VPN را روی گوشی اندروید روشن کنید",
+  "tr": "Android telefonda VPN'i açın"
+ },
+ {
+  "en": "Use the VPN app you already have there. SimLinkX has no VPN of its own.",
+  "fa": "از همان برنامهٔ VPN که آنجا دارید استفاده کنید. SimLinkX خودش VPN ندارد.",
+  "tr": "Orada zaten kullandığınız VPN uygulamasını kullanın. SimLinkX'in kendi VPN'i yoktur."
+ },
+ {
+  "en": "Join the Android phone",
+  "fa": "به گوشی اندروید وصل شوید",
+  "tr": "Android telefona bağlanın"
+ },
+ {
+  "en": "On this iPhone: Settings › Wi-Fi, choose the Android phone's hotspot. The same home Wi-Fi works too.",
+  "fa": "در آیفون: تنظیمات › Wi-Fi، هات‌اسپات گوشی اندروید را انتخاب کنید. وای‌فای مشترک خانه هم کار می‌کند.",
+  "tr": "iPhone'da: Ayarlar › Wi-Fi, Android telefonun hotspot'unu seçin. Aynı ev Wi-Fi'si de olur."
+ },
+ {
+  "en": "Turn the switch on",
+  "fa": "کلید را روشن کنید",
+  "tr": "Anahtarı açın"
+ },
+ {
+  "en": "SimLinkX › Settings › Connection & hotspot: Use the Android phone's VPN.",
+  "fa": "SimLinkX › تنظیمات › اتصال و هات‌اسپات: استفاده از VPN گوشی اندروید.",
+  "tr": "SimLinkX › Ayarlar › Bağlantı ve hotspot: Android telefonun VPN'ini kullan."
+ },
+ {
+  "en": "Allow it once",
+  "fa": "یک بار اجازه بدهید",
+  "tr": "Bir kez izin verin"
+ },
+ {
+  "en": "iOS asks to add a VPN configuration named SimLinkX. Choose Allow and enter the iPhone's passcode.",
+  "fa": "iOS می‌پرسد پیکربندی VPN به نام SimLinkX اضافه شود یا نه. Allow را بزنید و رمز آیفون را وارد کنید.",
+  "tr": "iOS, SimLinkX adlı bir VPN yapılandırması eklemek ister. İzin Ver'i seçip iPhone parolasını girin."
+ },
+ {
+  "en": "Check it",
+  "fa": "بررسی کنید",
+  "tr": "Kontrol edin"
+ },
+ {
+  "en": "The green line says the internet goes through the Android phone's VPN. A page that shows your IP address shows the VPN's.",
+  "fa": "خط سبز می‌گوید اینترنت از راه VPN گوشی اندروید می‌رود. صفحه‌ای که IP شما را نشان می‌دهد، IP همان VPN را نشان می‌دهد.",
+  "tr": "Yeşil satır, internetin Android telefonun VPN'inden geçtiğini söyler. IP adresinizi gösteren bir sayfa VPN'inkini gösterir."
+ },
+ {
+  "en": "The VPN dropped",
+  "fa": "VPN قطع شد",
+  "tr": "VPN kesildi"
+ },
+ {
+  "en": "The internet on this iPhone stops, on purpose: nothing goes around the VPN. Turn the VPN on again on the Android phone and it continues by itself.",
+  "fa": "اینترنت آیفون عمداً می‌ایستد تا چیزی بدون VPN رد نشود. VPN را دوباره روی گوشی اندروید روشن کنید؛ خودش ادامه می‌دهد.",
+  "tr": "iPhone'daki internet bilerek durur: hiçbir şey VPN'siz çıkmaz. VPN'i Android telefonda yeniden açın, kendiliğinden devam eder."
+ },
+ {
+  "en": "It does not connect",
+  "fa": "وصل نمی‌شود",
+  "tr": "Bağlanmıyor"
+ },
+ {
+  "en": "Be on the Android phone's hotspot or on the same Wi-Fi, and see that SimLinkX is connected. Some guest networks keep devices apart: use the hotspot there.",
+  "fa": "به هات‌اسپات گوشی اندروید یا همان وای‌فای وصل باشید و ببینید SimLinkX وصل است. بعضی وای‌فای‌های مهمان دستگاه‌ها را از هم جدا می‌کنند؛ آنجا از هات‌اسپات استفاده کنید.",
+  "tr": "Android telefonun hotspot'unda veya aynı Wi-Fi'de olun ve SimLinkX'in bağlı olduğunu görün. Bazı misafir ağları cihazları ayırır: orada hotspot kullanın."
+ },
+ {
+  "en": "If something is wrong",
+  "fa": "اگر مشکلی بود",
+  "tr": "Bir sorun varsa"
+ },
+ {
+  "en": "Share this phone's VPN with the iPhone",
+  "fa": "اشتراک VPN این گوشی با آیفون",
+  "tr": "Bu telefonun VPN'ini iPhone ile paylaş"
+ },
+ {
+  "en": "The iPhone's internet goes through the VPN that runs on this phone, encrypted between your two phones. Turn it on from the iPhone. SimLinkX has no VPN of its own.",
+  "fa": "اینترنت آیفون از VPN روشن روی همین گوشی رد می‌شود و بین دو گوشی شما رمز شده است. از روی آیفون روشنش کنید. SimLinkX خودش VPN ندارد.",
+  "tr": "iPhone'un interneti bu telefonda çalışan VPN'den, iki telefonunuz arasında şifreli olarak geçer. iPhone'dan açın. SimLinkX'in kendi VPN'i yoktur."
+ },
+ {
+  "en": "VPN is on and covers SimLinkX",
+  "fa": "VPN روشن است و SimLinkX را پوشش می‌دهد",
+  "tr": "VPN açık ve SimLinkX'i kapsıyor"
+ },
+ {
+  "en": "VPN is off on this phone",
+  "fa": "VPN روی این گوشی خاموش است",
+  "tr": "Bu telefonda VPN kapalı"
+ },
+ {
+  "en": "The VPN app leaves SimLinkX out: add it to that app's list",
+  "fa": "برنامهٔ VPN، SimLinkX را کنار گذاشته: آن را به فهرستش اضافه کنید",
+  "tr": "VPN uygulaması SimLinkX'i dışarıda bırakıyor: listesine ekleyin"
+ },
+ {
+  "en": "An iPhone is using it now",
+  "fa": "آیفون همین حالا از آن استفاده می‌کند",
+  "tr": "iPhone şu anda kullanıyor"
+ },
+ {
+  "en": "VPN for the iPhone",
+  "fa": "VPN برای آیفون",
+  "tr": "iPhone için VPN"
+ }
+]

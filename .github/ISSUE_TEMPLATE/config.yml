@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Private message · پیام خصوصی · Özel mesaj"
+    url: https://simlinkx.app/
+    about: "Write to support@simlinkx.app or use the feedback form on the site"
+  - name: "Telegram"
+    url: https://t.me/simlinkx
+    about: "News and versions"

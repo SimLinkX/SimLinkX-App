@@ -1,0 +1,25 @@
+name: "Suggestion · پیشنهاد · Öneri"
+description: "A new feature, a design change or a better translation"
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Do not post phone numbers, names, messages or log files. Send logs from the app: Settings › Help us improve › Send logs.
+
+        **این صفحه عمومی است.** شماره، نام، پیام یا فایل لاگ نگذارید. لاگ را از داخل برنامه بفرستید.
+
+        **Bu sayfa herkese açıktır.** Numara, ad, mesaj veya günlük dosyası paylaşmayın. Günlükleri uygulamadan gönderin.
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Your idea · پیشنهاد شما · Öneriniz"
+    validations:
+      required: true
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: "Before you send"
+      options:
+        - label: "There are no phone numbers, names, messages or log files in this report · شماره، نام، پیام یا لاگ ننوشته‌ام"
+          required: true

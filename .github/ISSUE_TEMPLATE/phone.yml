@@ -1,0 +1,43 @@
+name: "My phone · گوشی من · Telefonum"
+description: "How SimLinkX works on your Android model"
+labels: [phone]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Do not post phone numbers, names, messages or log files. Send logs from the app: Settings › Help us improve › Send logs.
+
+        **این صفحه عمومی است.** شماره، نام، پیام یا فایل لاگ نگذارید. لاگ را از داخل برنامه بفرستید.
+
+        **Bu sayfa herkese açıktır.** Numara, ad, mesaj veya günlük dosyası paylaşmayın. Günlükleri uygulamadan gönderin.
+  - type: input
+    id: model
+    attributes:
+      label: "Android phone and version · مدل و نسخهٔ اندروید · Model ve sürüm"
+      placeholder: "Galaxy A54, Android 16"
+    validations:
+      required: true
+  - type: dropdown
+    id: sound
+    attributes:
+      label: "Call sound · صدای تماس · Arama sesi"
+      options:
+        - "Both sides hear · هر دو طرف می‌شنوند"
+        - "I hear them, they do not hear me · فقط من می‌شنوم"
+        - "They hear me, I do not hear them · فقط آن‌ها می‌شنوند"
+        - "No sound · صدا نیست"
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: "Anything else · توضیح · Diğer"
+    validations:
+      required: false
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: "Before you send"
+      options:
+        - label: "There are no phone numbers, names, messages or log files in this report · شماره، نام، پیام یا لاگ ننوشته‌ام"
+          required: true
