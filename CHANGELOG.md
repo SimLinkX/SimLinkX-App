@@ -1,40 +1,220 @@
 # What changed
 
-## 1.0.7 (2026-12-22)
+[English](#english) · [فارسی](#فارسی) · [Türkçe](#türkçe) · [The same with moving pictures](https://simlinkx.app/changes/)
 
-On the site for Android now. On iPhone and Apple Watch, 1.0.7 is being tested, and 1.0.6 is waiting for Apple's beta review.
+## English
 
-- **Answer and decline from the wrist.** Your answer or decline now takes its own fast, sealed way to the iPhone, also with the watch app closed. The watch stops ringing when the caller hangs up. New, and still being tested.
-- **Your Android VPN on the iPhone.** The iPhone can use the VPN that already runs on your Android phone, over the hotspot or the same Wi-Fi. If that VPN stops, the iPhone's internet stops too, so nothing goes around it.
-- **Widgets for your watch face.** Signal of both SIMs, the Android battery, missed calls and unread texts on the Apple Watch face.
-- **Steadier calls.** Bluetooth takes a call over within about a second when Wi-Fi goes silent, and delay that builds up while someone talks is taken out again.
-- **Carrier codes, dialed like the phone does.** Balance and package codes such as *123# are now dialed the way the phone's own dialer does it, with the carrier's menus.
-- **The Dynamic Island comes back.** The SIM and battery display returns by itself when you open the app.
+### 1.0.8
 
-Older versions: see [Telegram](https://t.me/simlinkx).
+On the site for Android now. On iPhone and Apple Watch, 1.0.8 is being tested, and 1.0.6 is waiting for Apple's beta review.
 
-## نسخهٔ 1.0.7
+- **Health check.** One tap checks everything your calls and texts need, on both phones and without making a call. Each problem has its fix beside it.
+- **Real sound test.** In a call with a friend, two numbers show whether you really hear each other. If your voice does not arrive, SimLinkX tries another way. New, and still being tested.
+- **Texts, on your terms.** Write now and send later: the Android phone sends it on time, even with the iPhone away. You can also decline a call with a ready-made text.
+- **In Control Center.** Dial, open your messages or ring your Android phone from Control Center or the Lock Screen. Needs iOS 18 or later.
+- **Finds its way back.** If Bluetooth is out of range, the iPhone now reaches the Android phone straight over the hotspot or shared Wi-Fi.
+- **Battery, up to date.** The Dynamic Island and Lock Screen follow the Android battery while it charges, and the iPhone warns you once when it runs low.
+
+### 1.0.7 (2026-12-22)
+
+- **Answer and decline from the wrist.** Your answer or decline takes its own fast, sealed way to the iPhone, also with the watch app closed.
+- **Less delay while you talk.** Delay that builds up during a call is taken out again, even in the middle of speech.
+- **VPN explained first.** Before the first use, the app says where the iPhone's internet goes.
+- **Watch ring notes are sealed.** They are encrypted with the watch's own key, so we cannot open them.
+
+### 1.0.6 (2026-12-22)
+
+- **Your Android VPN on the iPhone.** The iPhone can use the VPN that already runs on your Android phone, over the hotspot or the same Wi-Fi.
+- **Watch face widgets.** Signal of both SIMs, Android battery, missed calls and unread texts.
+- **Steadier calls.** Less delay over the hotspot, and Bluetooth takes over faster when Wi-Fi goes silent.
+- **Carrier codes.** Balance and package codes are dialed the way the phone's own dialer does it.
+- **Dynamic Island returns by itself.** The display comes back when you open the app.
+- **A public page on GitHub.** Downloads, guides in three languages, problems and ideas.
+
+### 1.0.5 (2026-12-22)
+
+- **Smoother call sound.** Android's Wi-Fi stays awake during a call, and very short gaps are filled softly instead of going silent.
+- **Changing links without a gap.** The new link is ready before the old one closes, when you open or leave the iPhone app.
+- **The watch rings by itself.** It shows its own call screen for an incoming call. This began as a test.
+- **Live log counters.** The site shows how many logs arrived and how many were read.
+
+### 1.0.4 (2026-12-22)
+
+- **Calls reach the watch.** Incoming calls tap your wrist, even with the watch screen off.
+- **Call card on the watch.** The caller's name and the call time on the watch app's first page.
+- **Lighter sound processing.** Fewer tiny dropouts, and a smoother start.
+- **Quicker reconnection.** The iPhone finds the Android phone sooner after iOS restarts the app.
+- **Safer sound test.** It explains what will happen before it runs during a call.
+
+### 1.0.3 (2026-12-21)
+
+- **Bluetooth helps Wi-Fi recover.** When the Wi-Fi link drops, Bluetooth helps bring the iPhone back.
+- **The iPhone checks the link.** It looks again each time you return to the app.
+- **Watch diagnostics.** Test the vibration and the link to the iPhone, and read the report before you send it.
+
+### 1.0.2 (2026-12-21)
+
+- **Updates inside the app.** Check and download new Android versions in Settings. You confirm each installation.
+- **Daily check, if you want it.** One notification for each new version.
+- **Clearer texts.** Texts and notifications improved in English, Persian and Turkish.
+
+### 1.0.1 (2026-12-21)
+
+- **Better Wi-Fi recovery.** The link comes back more reliably.
+- **Transparency in the app.** Read how your data is handled from the privacy section.
+- **New contact from the keypad.** Save a number you typed, also to the iPhone's own contacts if you like.
+- **Calls on the watch.** An incoming call shows while the watch app is open.
+
+### 1.0.0 (2026-12-20)
+
+- **The first version.** Calls and texts of the Android phone's SIM, on the iPhone.
+- **Both SIMs.** Choose the line for each call and text.
+- **Pair with one scan.** The two phones talk to each other directly, encrypted.
+- **Dynamic Island and Lock Screen.** Signal of both SIMs and the Android battery at a glance.
+- **Three languages.** English, Persian and Turkish, in light and dark.
+
+## فارسی
 
 <div dir="rtl">
 
-‏نسخهٔ اندروید همین حالا روی سایت است. روی آیفون و اپل واچ، 1.0.7 در حال آزمایش است و 1.0.6 در صف بررسی اپل برای تست عمومی.
+### ‏1.0.8
 
-- **‏جواب و رد تماس از روی مچ.** جواب یا رد شما حالا از یک مسیر سریع و مهروموم‌شده به آیفون می‌رسد، حتی با اپ بستهٔ ساعت. وقتی تماس‌گیرنده قطع کند، زنگ ساعت هم قطع می‌شود. تازه است و هنوز آزمایش می‌شود.
-- **‏VPN اندروید، روی آیفون.** آیفون می‌تواند از VPN روشن روی گوشی اندرویدتان استفاده کند؛ از راه هات‌اسپات یا وای‌فای مشترک. اگر آن VPN قطع شود، اینترنت آیفون هم قطع می‌شود تا چیزی بیرون از آن نرود.
-- **‏ویجت برای صفحهٔ ساعت.** آنتن هر دو سیم‌کارت، باتری اندروید، تماس‌های بی‌پاسخ و پیامک‌های نخوانده روی صفحهٔ اپل واچ.
-- **‏تماس پایدارتر.** اگر وای‌فای ساکت شود، بلوتوث در حدود یک ثانیه تماس را ادامه می‌دهد. تأخیر اضافه‌ای که وسط صحبت جمع می‌شود هم دوباره کم می‌شود.
-- **‏کدهای اپراتور، مثل خود گوشی.** کدهای موجودی و بسته، مثل ‎*123#‎، حالا مثل شماره‌گیر خود گوشی گرفته می‌شوند؛ همراه با منوهای اپراتور.
-- **‏جزیرهٔ پویا خودش برمی‌گردد.** نمایش سیم‌کارت و باتری با باز کردن اپ دوباره ظاهر می‌شود.
+‏نسخهٔ اندروید همین حالا روی سایت است. روی آیفون و اپل واچ، 1.0.8 در حال آزمایش است و 1.0.6 در صف بررسی اپل برای تست عمومی.
+
+- **‏بررسی سلامت.** با یک لمس، هرچه تماس و پیامک لازم دارد روی هر دو گوشی بررسی می‌شود؛ بدون گرفتن تماس. راه‌حل هر مشکل هم کنار خودش است.
+- **‏آزمون واقعی صدا.** وسط تماس با یک دوست، دو عدد نشان می‌دهد که واقعاً صدای هم را می‌شنوید یا نه. اگر صدایتان نرسد، SimLinkX روش دیگری را امتحان می‌کند. تازه است و هنوز آزمایش می‌شود.
+- **‏پیامک، هر وقت خواستید.** الان بنویسید و بعداً بفرستید؛ گوشی اندروید سر وقت می‌فرستد، حتی اگر آیفون دور باشد. تماس را هم می‌توانید با یک پیامک آماده رد کنید.
+- **‏در کنترل‌سنتر.** از کنترل‌سنتر یا صفحهٔ قفل شماره بگیرید، پیام‌ها را باز کنید یا گوشی اندروید را به صدا درآورید. به iOS 18 یا جدیدتر نیاز دارد.
+- **‏خودش دوباره وصل می‌شود.** اگر بلوتوث دور باشد، آیفون حالا مستقیم از راه هات‌اسپات یا وای‌فای مشترک به گوشی اندروید می‌رسد.
+- **‏باتری، به‌روز.** داینامیک آیلند و صفحهٔ قفل هنگام شارژ با باتری اندروید جلو می‌روند و آیفون یک بار دربارهٔ باتری کم خبر می‌دهد.
+
+### ‏1.0.7 (2026-12-22)
+
+- **‏جواب و رد تماس از روی اپل واچ.** جواب یا رد شما از یک مسیر سریع و مهروموم‌شده به آیفون می‌رسد، حتی با اپ بستهٔ ساعت.
+- **‏تأخیر کمتر وسط صحبت.** تأخیری که در طول تماس جمع می‌شود، حتی وسط صحبت دوباره کم می‌شود.
+- **‏توضیح VPN پیش از استفاده.** پیش از اولین استفاده، اپ می‌گوید اینترنت آیفون از کجا رد می‌شود.
+- **‏پیام‌های زنگ ساعت مهروموم شدند.** با کلید خود ساعت رمز می‌شوند و ما نمی‌توانیم بازشان کنیم.
+
+### ‏1.0.6 (2026-12-22)
+
+- **‏VPN اندروید، روی آیفون.** آیفون می‌تواند از VPN روشن روی گوشی اندرویدتان استفاده کند؛ از راه هات‌اسپات یا وای‌فای مشترک.
+- **‏ویجت صفحهٔ ساعت.** آنتن هر دو سیم‌کارت، باتری اندروید، تماس‌های بی‌پاسخ و پیامک‌های نخوانده.
+- **‏تماس پایدارتر.** تأخیر کمتر روی هات‌اسپات و ادامهٔ سریع‌تر تماس با بلوتوث وقتی وای‌فای ساکت می‌شود.
+- **‏کدهای اپراتور.** کدهای موجودی و بسته مثل شماره‌گیر خود گوشی گرفته می‌شوند.
+- **‏Dynamic Island خودش برمی‌گردد.** نمایش آن با باز کردن اپ دوباره ظاهر می‌شود.
+- **‏صفحهٔ عمومی در گیت‌هاب.** دانلود، راهنمای سه‌زبانه، ثبت مشکل و پیشنهاد.
+
+### ‏1.0.5 (2026-12-22)
+
+- **‏صدای پیوسته‌تر.** وای‌فای اندروید در طول تماس بیدار می‌ماند و وقفه‌های خیلی کوتاه به‌جای سکوت، نرم پر می‌شوند.
+- **‏جابه‌جایی بدون قطعی.** با باز یا بسته کردن اپ آیفون، اول ارتباط تازه آماده می‌شود و بعد قبلی بسته می‌شود.
+- **‏زنگ مستقل ساعت.** ساعت برای تماس ورودی صفحهٔ تماس خودش را نشان می‌دهد. این بخش آزمایشی شروع شد.
+- **‏شمارندهٔ زندهٔ لاگ‌ها.** سایت نشان می‌دهد چند لاگ رسیده و چندتا خوانده شده است.
+
+### ‏1.0.4 (2026-12-22)
+
+- **‏تماس روی ساعت.** تماس ورودی حتی با صفحهٔ خاموش، با لرزش ساعت خبر می‌دهد.
+- **‏کارت تماس روی ساعت.** نام طرف مقابل و زمان مکالمه در صفحهٔ اول اپ ساعت.
+- **‏پردازش سبک‌تر صدا.** قطعی‌های ریز کمتر و شروع روان‌تر.
+- **‏اتصال دوبارهٔ سریع‌تر.** وقتی iOS اپ را دوباره راه می‌اندازد، آیفون زودتر به اندروید می‌رسد.
+- **‏آزمون صدای امن‌تر.** وسط تماس، پیش از شروع توضیح می‌دهد چه می‌شود.
+
+### ‏1.0.3 (2026-12-21)
+
+- **‏کمک بلوتوث به برگشت وای‌فای.** وقتی ارتباط وای‌فای قطع شود، بلوتوث به برگشتن آیفون کمک می‌کند.
+- **‏بررسی ارتباط در آیفون.** با هر بار برگشت به اپ، وضعیت اتصال دوباره بررسی می‌شود.
+- **‏عیب‌یابی ساعت.** لرزش و ارتباط با آیفون را آزمایش کنید و گزارش را پیش از ارسال بخوانید.
+
+### ‏1.0.2 (2026-12-21)
+
+- **‏به‌روزرسانی از داخل اپ.** نسخهٔ تازهٔ اندروید را در تنظیمات ببینید و دانلود کنید. نصب با تأیید خودتان است.
+- **‏بررسی روزانه، اگر بخواهید.** برای هر نسخهٔ تازه فقط یک اعلان.
+- **‏متن‌های روشن‌تر.** متن‌ها و اعلان‌ها در فارسی، انگلیسی و ترکی بهتر شدند.
+
+### ‏1.0.1 (2026-12-21)
+
+- **‏برگشت بهتر وای‌فای.** ارتباط مطمئن‌تر برمی‌گردد.
+- **‏شفافیت داخل اپ.** از بخش حریم خصوصی بخوانید با اطلاعات شما چه می‌شود.
+- **‏مخاطب تازه از شماره‌گیر.** شماره‌ای را که گرفته‌اید ذخیره کنید؛ اگر خواستید در مخاطبین خود آیفون هم.
+- **‏تماس روی ساعت.** وقتی اپ ساعت باز باشد، تماس ورودی نمایش داده می‌شود.
+
+### ‏1.0.0 (2026-12-20)
+
+- **‏نسخهٔ اول.** تماس‌ها و پیامک‌های سیم‌کارت گوشی اندروید، روی آیفون.
+- **‏هر دو سیم‌کارت.** برای هر تماس و پیامک، خط را انتخاب کنید.
+- **‏جفت شدن با یک اسکن.** دو گوشی مستقیم و رمزشده با هم حرف می‌زنند.
+- **‏Dynamic Island و صفحهٔ قفل.** آنتن هر دو سیم‌کارت و باتری اندروید در یک نگاه.
+- **‏سه زبان.** فارسی، انگلیسی و ترکی، در حالت روشن و تاریک.
 
 </div>
 
-## 1.0.7 (Türkçe)
+## Türkçe
 
-Android sürümü şimdi sitede. iPhone ve Apple Watch'ta 1.0.7 test ediliyor, 1.0.6 Apple'ın beta incelemesini bekliyor.
+### 1.0.8
 
-- **Bilekten cevapla ve reddet.** Cevabınız veya reddiniz artık saat uygulaması kapalıyken de iPhone'a kendi hızlı ve mühürlü yolundan ulaşır. Arayan kapatınca saat de susar. Yenidir, hâlâ test ediliyor.
-- **Android VPN'iniz iPhone'da.** iPhone, Android telefonunuzda zaten çalışan VPN'i hotspot veya aynı Wi-Fi üzerinden kullanabilir. O VPN durursa iPhone'un interneti de durur; hiçbir şey dışından geçmez.
-- **Saat kadranı için widget'lar.** İki SIM'in sinyali, Android pili, cevapsız aramalar ve okunmamış mesajlar Apple Watch kadranında.
-- **Daha kararlı aramalar.** Wi-Fi sessizleşirse Bluetooth aramayı yaklaşık bir saniyede devralır; konuşma sırasında biriken gecikme de yeniden azaltılır.
-- **Operatör kodları, telefonun kendisi gibi.** *123# gibi bakiye ve paket kodları artık telefonun kendi çeviricisi gibi aranır, operatör menüleriyle birlikte.
-- **Dynamic Island geri geliyor.** Uygulamayı açtığınızda SIM ve pil göstergesi kendiliğinden döner.
+Android sürümü şimdi sitede. iPhone ve Apple Watch'ta 1.0.8 test ediliyor, 1.0.6 Apple'ın beta incelemesini bekliyor.
+
+- **Sağlık kontrolü.** Tek dokunuşla, arama ve mesajların ihtiyaç duyduğu her şey iki telefonda da arama yapmadan kontrol edilir. Her sorunun çözümü yanındadır.
+- **Gerçek ses testi.** Bir arkadaşınızla görüşürken iki sayı, birbirinizi gerçekten duyup duymadığınızı gösterir. Sesiniz ulaşmazsa SimLinkX başka bir yol dener. Yenidir, hâlâ test ediliyor.
+- **Mesajlar istediğiniz zaman.** Şimdi yazın, sonra gönderin: iPhone uzakta olsa bile Android telefon zamanında gönderir. Bir aramayı hazır mesajla da reddedebilirsiniz.
+- **Denetim Merkezi'nde.** Denetim Merkezi'nden veya Kilit Ekranı'ndan arayın, mesajları açın ya da Android telefonunuzu çaldırın. iOS 18 veya üzeri gerekir.
+- **Kendiliğinden geri bağlanır.** Bluetooth menzil dışındaysa iPhone artık Android telefona doğrudan hotspot veya ortak Wi-Fi üzerinden ulaşır.
+- **Pil bilgisi güncel.** Dynamic Island ve Kilit Ekranı, şarj sırasında Android pilini takip eder; pil azalınca iPhone bir kez uyarır.
+
+### 1.0.7 (2026-12-22)
+
+- **Bilekten cevapla ve reddet.** Cevabınız veya reddiniz, saat uygulaması kapalıyken de iPhone'a hızlı ve mühürlü bir yoldan ulaşır.
+- **Konuşurken daha az gecikme.** Arama sırasında biriken gecikme, konuşmanın ortasında bile azaltılır.
+- **Önce VPN açıklaması.** İlk kullanımdan önce uygulama, iPhone internetinin nereden geçtiğini söyler.
+- **Saatin çalma bildirimleri mühürlü.** Saatin kendi anahtarıyla şifrelenir; biz açamayız.
+
+### 1.0.6 (2026-12-22)
+
+- **Android VPN'iniz iPhone'da.** iPhone, Android telefonunuzda çalışan VPN'i hotspot veya aynı Wi-Fi üzerinden kullanabilir.
+- **Saat kadranı widget'ları.** İki SIM'in sinyali, Android pili, cevapsız aramalar ve okunmamış mesajlar.
+- **Daha kararlı aramalar.** Hotspot'ta daha az gecikme; Wi-Fi sessizleşince Bluetooth daha hızlı devralır.
+- **Operatör kodları.** Bakiye ve paket kodları telefonun kendi tuş takımından aranır.
+- **Dynamic Island kendiliğinden döner.** Uygulamayı açtığınızda gösterge geri gelir.
+- **GitHub'da herkese açık sayfa.** İndirmeler, üç dilde rehberler, sorunlar ve fikirler.
+
+### 1.0.5 (2026-12-22)
+
+- **Daha akıcı arama sesi.** Android'in Wi-Fi'si arama boyunca uyanık kalır; çok kısa boşluklar sessizlik yerine yumuşakça doldurulur.
+- **Kesintisiz bağlantı geçişi.** iPhone uygulamasını açıp kapattığınızda eskisi kapanmadan yeni bağlantı hazır olur.
+- **Saat kendi başına çalar.** Gelen arama için kendi arama ekranını gösterir. Deneme olarak başladı.
+- **Canlı günlük sayaçları.** Site kaç günlük geldiğini ve kaçının okunduğunu gösterir.
+
+### 1.0.4 (2026-12-22)
+
+- **Aramalar saate ulaşır.** Saat ekranı kapalıyken bile gelen aramalar bileğinize dokunur.
+- **Saatte arama kartı.** Arayanın adı ve süre, saat uygulamasının ilk sayfasında.
+- **Daha hafif ses işleme.** Daha az küçük kesinti ve daha akıcı başlangıç.
+- **Daha hızlı yeniden bağlanma.** iOS uygulamayı yeniden başlatınca iPhone, Android'i daha çabuk bulur.
+- **Daha güvenli ses testi.** Arama sırasında çalışmadan önce ne olacağını açıklar.
+
+### 1.0.3 (2026-12-21)
+
+- **Bluetooth, Wi-Fi'nin dönmesine yardım eder.** Wi-Fi bağlantısı kopunca iPhone'u geri getirmeye Bluetooth yardım eder.
+- **iPhone bağlantıyı kontrol eder.** Uygulamaya her dönüşünüzde yeniden bakar.
+- **Saat tanılama.** Titreşimi ve iPhone bağlantısını deneyin, raporu göndermeden önce okuyun.
+
+### 1.0.2 (2026-12-21)
+
+- **Uygulama içinden güncelleme.** Yeni Android sürümlerini Ayarlar'da görün ve indirin. Her kurulumu siz onaylarsınız.
+- **İsterseniz günlük kontrol.** Her yeni sürüm için tek bildirim.
+- **Daha açık metinler.** İngilizce, Farsça ve Türkçe metinler ve bildirimler iyileştirildi.
+
+### 1.0.1 (2026-12-21)
+
+- **Daha iyi Wi-Fi kurtarma.** Bağlantı daha güvenilir şekilde geri gelir.
+- **Uygulamada şeffaflık.** Verilerinizin nasıl işlendiğini gizlilik bölümünden okuyun.
+- **Tuş takımından yeni kişi.** Yazdığınız numarayı kaydedin; isterseniz iPhone'un kendi kişilerine de.
+- **Saatte aramalar.** Saat uygulaması açıkken gelen arama görünür.
+
+### 1.0.0 (2026-12-20)
+
+- **İlk sürüm.** Android telefonun SIM'indeki aramalar ve mesajlar iPhone'da.
+- **İki SIM.** Her arama ve mesaj için hattı seçin.
+- **Tek taramayla eşleştirme.** İki telefon doğrudan ve şifreli konuşur.
+- **Dynamic Island ve Kilit Ekranı.** İki SIM'in sinyali ve Android pili tek bakışta.
+- **Üç dil.** İngilizce, Farsça ve Türkçe; açık ve koyu görünümde.

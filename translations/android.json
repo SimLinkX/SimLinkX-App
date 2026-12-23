@@ -1733,5 +1733,145 @@
   "en": "VPN for the iPhone",
   "fa": "VPN برای آیفون",
   "tr": "iPhone için VPN"
+ },
+ {
+  "en": "Health check",
+  "fa": "بررسی سلامت",
+  "tr": "Sağlık kontrolü"
+ },
+ {
+  "en": "Everything is ready",
+  "fa": "همه‌چیز آماده است",
+  "tr": "Her şey hazır"
+ },
+ {
+  "en": "OK",
+  "fa": "درست",
+  "tr": "Tamam"
+ },
+ {
+  "en": "Check",
+  "fa": "بررسی شود",
+  "tr": "Kontrol et"
+ },
+ {
+  "en": "Fix",
+  "fa": "رفع",
+  "tr": "Düzelt"
+ },
+ {
+  "en": "Check again",
+  "fa": "بررسی دوباره",
+  "tr": "Yeniden kontrol et"
+ },
+ {
+  "en": "iPhone connected",
+  "fa": "آیفون وصل است",
+  "tr": "iPhone bağlı"
+ },
+ {
+  "en": "Open SimLinkX on the iPhone. Turn on Bluetooth on both phones, or put both on the same Wi-Fi or hotspot.",
+  "fa": "SimLinkX را در آیفون باز کنید. بلوتوث هر دو گوشی را روشن کنید یا هر دو را به یک وای‌فای یا هات‌اسپات وصل کنید.",
+  "tr": "iPhone'da SimLinkX'i açın. İki telefonda da Bluetooth'u açın ya da ikisini aynı Wi-Fi'ye veya erişim noktasına bağlayın."
+ },
+ {
+  "en": "SIM has service",
+  "fa": "سیم‌کارت آنتن دارد",
+  "tr": "SIM kart çekiyor"
+ },
+ {
+  "en": "No SIM has network right now.",
+  "fa": "الان هیچ سیم‌کارتی آنتن ندارد.",
+  "tr": "Şu anda hiçbir SIM kartta şebeke yok."
+ },
+ {
+  "en": "SimLinkX is the phone app",
+  "fa": "SimLinkX برنامهٔ پیش‌فرض تلفن است",
+  "tr": "SimLinkX varsayılan telefon uygulaması"
+ },
+ {
+  "en": "Without it this screen lights up and the phone rings on its own.",
+  "fa": "بدون آن، صفحهٔ این گوشی روشن می‌شود و خود گوشی هم زنگ می‌خورد.",
+  "tr": "Bu olmadan bu ekran açılır ve telefon kendi başına çalar."
+ },
+ {
+  "en": "Permissions",
+  "fa": "دسترسی‌ها",
+  "tr": "İzinler"
+ },
+ {
+  "en": "Calls, texts or contacts are not fully allowed.",
+  "fa": "دسترسی تماس‌ها، پیامک‌ها یا مخاطبین کامل نیست.",
+  "tr": "Aramalar, mesajlar veya kişiler için izinler eksik."
+ },
+ {
+  "en": "Works in the background",
+  "fa": "کار در پس‌زمینه",
+  "tr": "Arka planda çalışır"
+ },
+ {
+  "en": "Battery saving can stop SimLinkX while the screen is off.",
+  "fa": "صرفه‌جویی باتری ممکن است SimLinkX را با خاموش شدن صفحه متوقف کند.",
+  "tr": "Pil tasarrufu, ekran kapalıyken SimLinkX'i durdurabilir."
+ },
+ {
+  "en": "Notifications",
+  "fa": "اعلان‌ها",
+  "tr": "Bildirimler"
+ },
+ {
+  "en": "SimLinkX cannot show calls and problems here.",
+  "fa": "SimLinkX نمی‌تواند تماس‌ها و مشکلات را اینجا نشان بدهد.",
+  "tr": "SimLinkX burada aramaları ve sorunları gösteremez."
+ },
+ {
+  "en": "Battery level",
+  "fa": "شارژ باتری",
+  "tr": "Pil düzeyi"
+ },
+ {
+  "en": "It is low. Without this phone, calls and texts do not reach the iPhone.",
+  "fa": "شارژ کم است. اگر این گوشی خاموش شود، تماس و پیامک به آیفون نمی‌رسد.",
+  "tr": "Pil az. Bu telefon kapanırsa aramalar ve mesajlar iPhone'a ulaşmaz."
+ },
+ {
+  "en": "No call is made and no setting is changed by itself. The iPhone has the same page, and a real sound test with a second person: Settings › Health check.",
+  "fa": "تماسی گرفته نمی‌شود و هیچ تنظیمی خودبه‌خود عوض نمی‌شود. آیفون هم همین صفحه را دارد، همراه با آزمون واقعی صدا با یک نفر دیگر: تنظیمات › بررسی سلامت.",
+  "tr": "Arama yapılmaz ve hiçbir ayar kendiliğinden değişmez. iPhone'da aynı sayfa ve ikinci bir kişiyle gerçek ses testi var: Ayarlar › Sağlık kontrolü."
+ },
+ {
+  "en": "SimLinkX on GitHub",
+  "fa": "SimLinkX در گیت‌هاب",
+  "tr": "GitHub'da SimLinkX"
+ },
+ {
+  "en": "Give the project a star",
+  "fa": "به پروژه ستاره بدهید",
+  "tr": "Projeye yıldız verin"
+ },
+ {
+  "en": "What's new",
+  "fa": "تغییرات نسخه‌ها",
+  "tr": "Yenilikler"
+ },
+ {
+  "en": "Privacy code",
+  "fa": "کدهای حریم خصوصی",
+  "tr": "Gizlilik kodu"
+ },
+ {
+  "en": "The parts that handle your data, open to read",
+  "fa": "بخش‌هایی که با اطلاعات شما کار می‌کنند، برای مطالعهٔ همه",
+  "tr": "Verilerinizi işleyen bölümler, herkese açık"
+ },
+ {
+  "en": "Report a problem on GitHub",
+  "fa": "گزارش مشکل در گیت‌هاب",
+  "tr": "GitHub'da sorun bildir"
+ },
+ {
+  "en": "GitHub is public: do not write phone numbers, names or message text there.",
+  "fa": "گیت‌هاب عمومی است؛ شماره، نام یا متن پیام در آن ننویسید.",
+  "tr": "GitHub herkese açıktır: oraya telefon numarası, ad veya mesaj metni yazmayın."
  }
 ]

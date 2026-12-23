@@ -1,5 +1,10 @@
 [
  {
+  "en": "%1$@ is at %2$d%%. Without it, calls and texts do not reach this iPhone.",
+  "fa": "شارژ %1$@ به %2$d%% رسیده است. اگر خاموش شود، تماس و پیامک به این آیفون نمی‌رسد.",
+  "tr": "%1$@ pili %2$d%% düzeyinde. Kapanırsa aramalar ve mesajlar bu iPhone'a ulaşmaz."
+ },
+ {
   "en": "%@ · through your Android phone.",
   "fa": "%@ · از طریق گوشی اندرویدی شما.",
   "tr": "%@ · Android telefonunuz üzerinden."
@@ -48,6 +53,11 @@
   "en": "3. Paste this URL and tap Save:",
   "fa": "۳. این نشانی را بچسبانید و ذخیره را بزنید:",
   "tr": "3. Bu URL'yi yapıştırın ve Kaydet'e dokunun:"
+ },
+ {
+  "en": "A different way of sending your voice worked. It is kept for the next calls.",
+  "fa": "روش دیگری برای رساندن صدای شما جواب داد و برای تماس‌های بعدی هم می‌ماند.",
+  "tr": "Sesinizi göndermenin başka bir yolu işe yaradı. Sonraki aramalar için saklandı."
  },
  {
   "en": "A new message starts on this SIM. A conversation starts on the SIM its other side last wrote to, so a reply goes out on the SIM the text came in on, or on the SIM you chose in that conversation. Phone's default: the Android phone's default for texts.",
@@ -170,6 +180,16 @@
   "tr": "Android isteği reddetti (telefon izni)."
  },
  {
+  "en": "Android may run SimLinkX in the background",
+  "fa": "کار SimLinkX در پس‌زمینهٔ اندروید",
+  "tr": "SimLinkX Android'de arka planda çalışabilir"
+ },
+ {
+  "en": "Android phone battery is low",
+  "fa": "باتری گوشی اندروید کم است",
+  "tr": "Android telefonun pili az"
+ },
+ {
   "en": "Android phone silent",
   "fa": "گوشی اندروید بی‌صدا",
   "tr": "Android telefon sessizde"
@@ -178,6 +198,11 @@
   "en": "Android phone stays silent",
   "fa": "گوشی اندروید بی‌صدا می‌ماند",
   "tr": "Android telefon sessiz kalır"
+ },
+ {
+  "en": "Android phone's battery",
+  "fa": "باتری گوشی اندروید",
+  "tr": "Android telefonun pili"
  },
  {
   "en": "Android screen stays off",
@@ -265,6 +290,11 @@
   "tr": "Pil simgesi"
  },
  {
+  "en": "Battery saving can stop SimLinkX while the screen is off.",
+  "fa": "صرفه‌جویی باتری ممکن است SimLinkX را با خاموش شدن صفحه متوقف کند.",
+  "tr": "Pil tasarrufu, ekran kapalıyken SimLinkX'i durdurabilir."
+ },
+ {
   "en": "Be on the Android phone's hotspot or on the same Wi-Fi, and see that SimLinkX is connected. Some guest networks keep devices apart: use the hotspot there.",
   "fa": "به هات‌اسپات گوشی اندروید یا همان وای‌فای وصل باشید و ببینید SimLinkX وصل است. بعضی وای‌فای‌های مهمان دستگاه‌ها را از هم جدا می‌کنند؛ آنجا از هات‌اسپات استفاده کنید.",
   "tr": "Android telefonun hotspot'unda veya aynı Wi-Fi'de olun ve SimLinkX'in bağlı olduğunu görün. Bazı misafir ağları cihazları ayırır: orada hotspot kullanın."
@@ -315,6 +345,11 @@
   "tr": "İki SIM de iPhone'da çalar. Sizin ve karşı tarafın sesi Bluetooth ile değil Wi-Fi ile gider."
  },
  {
+  "en": "Both directions work.",
+  "fa": "صدا در هر دو جهت می‌رسد.",
+  "tr": "İki yön de çalışıyor."
+ },
+ {
   "en": "Both phones must be on the same Wi-Fi (or the iPhone on the Android phone's hotspot).",
   "fa": "هر دو گوشی باید روی یک وای‌فای باشند (یا آیفون روی هات‌اسپات اندروید).",
   "tr": "İki telefon da aynı Wi-Fi'da olmalı (veya iPhone, Android'in hotspot'unda)."
@@ -350,6 +385,11 @@
   "tr": "%@ aransın mı?"
  },
  {
+  "en": "Call a friend, or your other phone, and answer or place the call on this iPhone.",
+  "fa": "با یک دوست یا گوشی دیگرتان تماس بگیرید و تماس را روی همین آیفون داشته باشید.",
+  "tr": "Bir arkadaşınızı veya diğer telefonunuzu arayın; aramayı bu iPhone'da yapın ya da yanıtlayın."
+ },
+ {
   "en": "Call audio",
   "fa": "صدای تماس",
   "tr": "Arama sesi"
@@ -378,6 +418,16 @@
   "en": "Call audio: ready",
   "fa": "صدای تماس: آماده",
   "tr": "Görüşme sesi: hazır"
+ },
+ {
+  "en": "Call declined",
+  "fa": "تماس رد شد",
+  "tr": "Arama reddedildi"
+ },
+ {
+  "en": "Call declined. Hold to send a text.",
+  "fa": "تماس رد شد. برای فرستادن پیامک نگه دارید.",
+  "tr": "Arama reddedildi. Mesaj göndermek için basılı tutun."
  },
  {
   "en": "Call dropped: the Android phone had almost no signal",
@@ -438,6 +488,11 @@
   "en": "Calls ring here and your voice reaches the other side only with these. Nothing is shared with anyone.",
   "fa": "تماس‌ها فقط با این دسترسی‌ها اینجا زنگ می‌خورند و صدای شما به طرف مقابل می‌رسد. چیزی با کسی به اشتراک گذاشته نمی‌شود.",
   "tr": "Aramalar yalnızca bu izinlerle burada çalar ve sesiniz karşıya ulaşır. Hiçbir şey kimseyle paylaşılmaz."
+ },
+ {
+  "en": "Calls, texts or contacts are not fully allowed.",
+  "fa": "دسترسی تماس‌ها، پیامک‌ها یا مخاطبین کامل نیست.",
+  "tr": "Aramalar, mesajlar veya kişiler için izinler eksik."
  },
  {
   "en": "Calls, texts, contacts and call history of that phone will come to this iPhone over Bluetooth.",
@@ -503,6 +558,16 @@
   "en": "Changes show at once in the Dynamic Island and on the Lock Screen.",
   "fa": "تغییرات همان لحظه در جزیرهٔ پویا و صفحهٔ قفل دیده می‌شوند.",
   "tr": "Değişiklikler Dynamic Island'da ve kilit ekranında hemen görünür."
+ },
+ {
+  "en": "Check",
+  "fa": "بررسی",
+  "tr": "Kontrol et"
+ },
+ {
+  "en": "Check again",
+  "fa": "بررسی دوباره",
+  "tr": "Yeniden kontrol et"
  },
  {
   "en": "Check it",
@@ -580,6 +645,11 @@
   "tr": "Renkli sinyal"
  },
  {
+  "en": "Come back to this page and tap Start.",
+  "fa": "به همین صفحه برگردید و «شروع» را بزنید.",
+  "tr": "Bu sayfaya dönün ve Başlat'a dokunun."
+ },
+ {
   "en": "Compact",
   "fa": "فشرده",
   "tr": "Kompakt"
@@ -638,6 +708,11 @@
   "en": "Connection & hotspot",
   "fa": "اتصال و هات‌اسپات",
   "tr": "Bağlantı ve erişim noktası"
+ },
+ {
+  "en": "Connection to the Android phone",
+  "fa": "ارتباط با گوشی اندروید",
+  "tr": "Android telefonla bağlantı"
  },
  {
   "en": "Contact not saved",
@@ -765,6 +840,11 @@
   "tr": "Reddet"
  },
  {
+  "en": "Decline with a text",
+  "fa": "رد تماس با پیامک",
+  "tr": "Mesajla reddet"
+ },
+ {
   "en": "Default",
   "fa": "پیش‌فرض",
   "tr": "Varsayılan"
@@ -823,6 +903,11 @@
   "en": "Details",
   "fa": "جزئیات",
   "tr": "Ayrıntılar"
+ },
+ {
+  "en": "Dial with SimLinkX",
+  "fa": "شماره‌گیری با SimLinkX",
+  "tr": "SimLinkX ile ara"
  },
  {
   "en": "Done",
@@ -885,6 +970,16 @@
   "tr": "Bunun yerine kodu girin"
  },
  {
+  "en": "Every way of sending it was tried. The earlier setting is back. Please send a problem report, so this can be fixed for your phone model.",
+  "fa": "همهٔ روش‌ها امتحان شد و تنظیم قبلی برگشت. لطفاً گزارش مشکل بفرستید تا برای مدل گوشی شما درست شود.",
+  "tr": "Tüm yollar denendi ve önceki ayar geri yüklendi. Telefon modeliniz için düzeltilebilmesi adına lütfen sorun raporu gönderin."
+ },
+ {
+  "en": "Everything is ready",
+  "fa": "همه‌چیز آماده است",
+  "tr": "Her şey hazır"
+ },
+ {
   "en": "Everything received is also kept in Files › On My iPhone › SimLinkX › Received. Photos you send arrive in the Android phone's gallery (Pictures/SimLinkX), other files in Download/SimLinkX.",
   "fa": "همهٔ دریافتی‌ها در Files › On My iPhone › SimLinkX › Received هم نگه داشته می‌شوند. عکس‌هایی که می‌فرستید در گالری اندروید (Pictures/SimLinkX) و بقیهٔ فایل‌ها در Download/SimLinkX قرار می‌گیرند.",
   "tr": "Alınan her şey ayrıca Dosyalar › iPhone'umda › SimLinkX › Received içinde tutulur. Gönderdiğiniz fotoğraflar Android galerisine (Pictures/SimLinkX), diğer dosyalar Download/SimLinkX'e gider."
@@ -925,6 +1020,16 @@
   "tr": "Android telefonunuzu bulur ve bağlantıyı korur."
  },
  {
+  "en": "Fix",
+  "fa": "رفع",
+  "tr": "Düzelt"
+ },
+ {
+  "en": "Fix it on the Android phone: SimLinkX › Health check.",
+  "fa": "در گوشی اندروید درستش کنید: SimLinkX › بررسی سلامت.",
+  "tr": "Android telefonda düzeltin: SimLinkX › Sağlık kontrolü."
+ },
+ {
   "en": "For about 10 seconds the call's audio moves to the Android phone and the other person hears a short test tone. Then it comes back to this iPhone.",
   "fa": "حدود ۱۰ ثانیه صدای تماس به گوشی اندروید می‌رود و طرف مقابل یک بوق کوتاه آزمایشی می‌شنود. بعد صدا به همین آیفون برمی‌گردد.",
   "tr": "Yaklaşık 10 saniye boyunca görüşmenin sesi Android telefona geçer ve karşı taraf kısa bir test sesi duyar. Sonra ses bu iPhone'a geri döner."
@@ -950,9 +1055,29 @@
   "tr": "Tam"
  },
  {
+  "en": "GitHub",
+  "fa": "گیت‌هاب",
+  "tr": "GitHub"
+ },
+ {
+  "en": "GitHub is public: do not write phone numbers, names or message text there.",
+  "fa": "گیت‌هاب عمومی است؛ شماره، نام یا متن پیام در آن ننویسید.",
+  "tr": "GitHub herkese açıktır: oraya telefon numarası, ad veya mesaj metni yazmayın."
+ },
+ {
   "en": "Give the hotspot that address, once",
   "fa": "نشانی را یک بار به هات‌اسپات بدهید",
   "tr": "Adresi hotspot'a bir kez verin"
+ },
+ {
+  "en": "Give the project a star",
+  "fa": "به پروژه ستاره بدهید",
+  "tr": "Projeye yıldız verin"
+ },
+ {
+  "en": "Health check",
+  "fa": "بررسی سلامت",
+  "tr": "Sağlık kontrolü"
  },
  {
   "en": "Help us improve",
@@ -1005,9 +1130,24 @@
   "tr": "Nasıl eşlenir"
  },
  {
+  "en": "I can't talk now. I'll call you back.",
+  "fa": "الان نمی‌توانم صحبت کنم. خودم تماس می‌گیرم.",
+  "tr": "Şu an konuşamıyorum. Seni sonra ararım."
+ },
+ {
+  "en": "I don't hear them",
+  "fa": "من صدای او را نمی‌شنوم",
+  "tr": "Ben onu duymuyorum"
+ },
+ {
   "en": "I heard the caller on this device",
   "fa": "صدای طرف مقابل را روی این دستگاه شنیدم",
   "tr": "Arayanı bu cihazda duydum"
+ },
+ {
+  "en": "I'm in a meeting.",
+  "fa": "در جلسه هستم.",
+  "tr": "Toplantıdayım."
  },
  {
   "en": "If something is wrong",
@@ -1038,6 +1178,11 @@
   "en": "Importing %lld of %lld…",
   "fa": "در حال وارد کردن %lld از %lld…",
   "tr": "%lld / %lld içe aktarılıyor…"
+ },
+ {
+  "en": "In 1 hour",
+  "fa": "یک ساعت دیگر",
+  "tr": "1 saat sonra"
  },
  {
   "en": "In SimLinkX on Android, tap Pair iPhone. The QR code is available for five minutes.",
@@ -1073,6 +1218,16 @@
   "en": "It does not connect",
   "fa": "وصل نمی‌شود",
   "tr": "Bağlanmıyor"
+ },
+ {
+  "en": "It is low. Without it, calls and texts do not reach this iPhone.",
+  "fa": "شارژ کم است. اگر خاموش شود، تماس و پیامک به این آیفون نمی‌رسد.",
+  "tr": "Pil az. Kapanırsa aramalar ve mesajlar bu iPhone'a ulaşmaz."
+ },
+ {
+  "en": "It is not running, so calls would have no sound here. If Start does not help, set up Wireless debugging again on the Android phone.",
+  "fa": "این سرویس روشن نیست و تماس‌ها اینجا صدا ندارند. اگر «شروع» کمکی نکرد، اشکال‌زدایی بی‌سیم را در گوشی اندروید دوباره راه بیندازید.",
+  "tr": "Çalışmıyor; aramalar burada sessiz kalır. Başlat işe yaramazsa Android telefonda Kablosuz hata ayıklamayı yeniden kurun."
  },
  {
   "en": "Join the Android phone",
@@ -1158,6 +1313,11 @@
   "en": "Looking for the Android phone. Internet is paused here until it is back; turn this switch off to go on without the VPN.",
   "fa": "در جست‌وجوی گوشی اندروید. اینترنت اینجا تا برگشتن آن متوقف است؛ برای ادامه بدون VPN، این کلید را خاموش کنید.",
   "tr": "Android telefon aranıyor. Geri gelene kadar internet burada duraklatıldı; VPN'siz devam etmek için bu anahtarı kapatın."
+ },
+ {
+  "en": "Low Android battery alert",
+  "fa": "هشدار باتری کم اندروید",
+  "tr": "Android pili az uyarısı"
  },
  {
   "en": "Made with ❤️ by %@",
@@ -1250,6 +1410,11 @@
   "tr": "Adlar, telefon numaraları ve e-posta adresleri Android telefona kaydedilir."
  },
  {
+  "en": "Needs attention: %lld",
+  "fa": "نیاز به بررسی: %lld",
+  "tr": "İlgi bekliyor: %lld"
+ },
+ {
   "en": "Network",
   "fa": "شبکه",
   "tr": "Ağ"
@@ -1315,6 +1480,11 @@
   "tr": "Arama sesi yok: Android telefonda Wi-Fi'ı kısa bir süre açın."
  },
  {
+  "en": "No call is made and no setting is changed by itself. The Android phone has the same page: SimLinkX › Health check.",
+  "fa": "تماسی گرفته نمی‌شود و هیچ تنظیمی خودبه‌خود عوض نمی‌شود. گوشی اندروید هم همین صفحه را دارد: SimLinkX › بررسی سلامت.",
+  "tr": "Arama yapılmaz ve hiçbir ayar kendiliğinden değişmez. Android telefonda da aynı sayfa var: SimLinkX › Sağlık kontrolü."
+ },
+ {
   "en": "No carrier menu is open (it may have timed out)",
   "fa": "منوی اپراتور باز نیست؛ شاید زمانش تمام شده باشد.",
   "tr": "Açık operatör menüsü yok (süresi dolmuş olabilir)."
@@ -1355,6 +1525,11 @@
   "tr": "Sonuç yok"
  },
  {
+  "en": "No scheduled texts. Write a text and tap the clock next to Send.",
+  "fa": "پیامک زمان‌بندی‌شده‌ای نیست. یک پیامک بنویسید و ساعت کنار دکمهٔ ارسال را بزنید.",
+  "tr": "Zamanlanmış mesaj yok. Bir mesaj yazıp Gönder'in yanındaki saate dokunun."
+ },
+ {
   "en": "No service",
   "fa": "بدون آنتن",
   "tr": "Servis yok"
@@ -1390,6 +1565,11 @@
   "tr": "Her uygulama onu kullanmaz"
  },
  {
+  "en": "Not everything could be checked",
+  "fa": "همهٔ موارد بررسی نشد",
+  "tr": "Her şey kontrol edilemedi"
+ },
+ {
   "en": "Not muted by the phone",
   "fa": "گوشی آن را قطع نمی‌کند",
   "tr": "Telefon tarafından susturulmuyor"
@@ -1415,14 +1595,49 @@
   "tr": "Kaydedilmeyen: %lld"
  },
  {
+  "en": "Not sent: the Android phone was off at that time. Tap to set a new time.",
+  "fa": "فرستاده نشد: گوشی اندروید آن موقع خاموش بود. برای زمان تازه بزنید.",
+  "tr": "Gönderilmedi: Android telefon o sırada kapalıydı. Yeni saat için dokunun."
+ },
+ {
+  "en": "Not sent: the network refused it. Tap to set a new time.",
+  "fa": "فرستاده نشد: شبکه آن را قبول نکرد. برای زمان تازه بزنید.",
+  "tr": "Gönderilmedi: şebeke reddetti. Yeni saat için dokunun."
+ },
+ {
   "en": "Not set",
   "fa": "تنظیم نشده",
   "tr": "Ayarlanmadı"
  },
  {
+  "en": "Not the same numbers. Play them again and try once more.",
+  "fa": "عددها یکی نبود. دوباره پخش کنید و یک بار دیگر امتحان کنید.",
+  "tr": "Sayılar aynı değil. Yeniden çalıp bir daha deneyin."
+ },
+ {
+  "en": "Nothing was changed.",
+  "fa": "چیزی عوض نشد.",
+  "tr": "Hiçbir şey değişmedi."
+ },
+ {
   "en": "Notifications",
   "fa": "اعلان‌ها",
   "tr": "Bildirimler"
+ },
+ {
+  "en": "Notifications on Android",
+  "fa": "اعلان‌های اندروید",
+  "tr": "Android bildirimleri"
+ },
+ {
+  "en": "Notifications on this iPhone",
+  "fa": "اعلان‌های این آیفون",
+  "tr": "Bu iPhone'daki bildirimler"
+ },
+ {
+  "en": "Now ask them to say the two new numbers aloud. Type what you hear.",
+  "fa": "حالا از او بخواهید دو عدد تازه را بلند بگوید. هرچه شنیدید بنویسید.",
+  "tr": "Şimdi iki yeni sayıyı yüksek sesle söylemesini isteyin. Duyduğunuzu yazın."
  },
  {
   "en": "Numbers in other apps",
@@ -1440,6 +1655,11 @@
   "tr": "Aramalarda kapalı"
  },
  {
+  "en": "Offer a text after I decline",
+  "fa": "پیشنهاد پیامک بعد از رد تماس",
+  "tr": "Reddettikten sonra mesaj öner"
+ },
+ {
   "en": "Official SimLinkX website",
   "fa": "وب‌سایت رسمی SimLinkX",
   "tr": "Resmi SimLinkX web sitesi"
@@ -1453,6 +1673,11 @@
   "en": "On %@",
   "fa": "روی %@",
   "tr": "%@ cihazında"
+ },
+ {
+  "en": "On SimLinkX's own call screen, tap Message to decline with one of these. After declining on the Lock Screen or the watch, a silent notification offers them. They are sent from the SIM that rang; your carrier may charge for texts.",
+  "fa": "در صفحهٔ تماس خود SimLinkX روی «پیام» بزنید تا تماس با یکی از این متن‌ها رد شود. بعد از رد تماس در صفحهٔ قفل یا ساعت، یک اعلان بی‌صدا همین متن‌ها را پیشنهاد می‌دهد. پیامک از همان سیم‌کارتی می‌رود که زنگ خورده و ممکن است اپراتور هزینهٔ پیامک بگیرد.",
+  "tr": "SimLinkX'in kendi arama ekranında Mesaj'a dokunup bunlardan biriyle reddedin. Kilit Ekranı'nda veya saatte reddettiğinizde sessiz bir bildirim bunları önerir. Mesaj, çalan SIM karttan gönderilir; operatörünüz ücret alabilir."
  },
  {
   "en": "On hold",
@@ -1493,6 +1718,11 @@
   "en": "Open Settings to allow it",
   "fa": "برای اجازه دادن، تنظیمات را باز کنید",
   "tr": "İzin vermek için Ayarlar'ı açın"
+ },
+ {
+  "en": "Open SimLinkX",
+  "fa": "باز کردن SimLinkX",
+  "tr": "SimLinkX'i aç"
  },
  {
   "en": "Open SimLinkX on the Android phone and check that Bluetooth is enabled on both devices.",
@@ -1575,6 +1805,11 @@
   "tr": "Eşleştirme kodunu yapıştır"
  },
  {
+  "en": "Permissions on Android",
+  "fa": "دسترسی‌های اندروید",
+  "tr": "Android izinleri"
+ },
+ {
   "en": "Phone",
   "fa": "گوشی",
   "tr": "Telefon"
@@ -1610,9 +1845,24 @@
   "tr": "Resimli kılavuz"
  },
  {
+  "en": "Play the numbers again",
+  "fa": "پخش دوبارهٔ عددها",
+  "tr": "Sayıları yeniden çal"
+ },
+ {
+  "en": "Please send me a text.",
+  "fa": "لطفاً پیامک بدهید.",
+  "tr": "Lütfen mesaj at."
+ },
+ {
   "en": "Point this camera at the code. Both phones say Connected in a moment.",
   "fa": "این دوربین را روی کد بگیرید. چند لحظه بعد هر دو گوشی «وصل شد» را نشان می‌دهند.",
   "tr": "Bu kamerayı koda tutun. Birkaç saniye içinde iki telefon da Bağlandı der."
+ },
+ {
+  "en": "Preparing the numbers…",
+  "fa": "در حال آماده کردن عددها…",
+  "tr": "Sayılar hazırlanıyor…"
  },
  {
   "en": "Preview",
@@ -1630,6 +1880,11 @@
   "tr": "Gizlilik Politikası"
  },
  {
+  "en": "Privacy code",
+  "fa": "کدهای حریم خصوصی",
+  "tr": "Gizlilik kodu"
+ },
+ {
   "en": "Privacy, at no cost.",
   "fa": "حریم خصوصی، بدون هزینه.",
   "tr": "Gizlilik, bedelsiz."
@@ -1638,6 +1893,11 @@
   "en": "Problem report",
   "fa": "گزارش مشکل",
   "tr": "Sorun raporu"
+ },
+ {
+  "en": "Proves that you and the other person really hear each other through SimLinkX.",
+  "fa": "نشان می‌دهد که شما و طرف مقابل از راه SimLinkX واقعاً صدای هم را می‌شنوید.",
+  "tr": "SimLinkX üzerinden karşınızdakiyle birbirinizi gerçekten duyduğunuzu gösterir."
  },
  {
   "en": "Reaches the other side",
@@ -1678,6 +1938,11 @@
   "en": "Ready",
   "fa": "آماده",
   "tr": "Hazır"
+ },
+ {
+  "en": "Real sound test",
+  "fa": "آزمون واقعی صدا",
+  "tr": "Gerçek ses testi"
  },
  {
   "en": "Receive",
@@ -1725,6 +1990,11 @@
   "tr": "Rapor"
  },
  {
+  "en": "Report a problem on GitHub",
+  "fa": "گزارش مشکل در گیت‌هاب",
+  "tr": "GitHub'da sorun bildir"
+ },
+ {
   "en": "Reset to default",
   "fa": "بازگشت به پیش‌فرض",
   "tr": "Varsayılana dön"
@@ -1738,6 +2008,11 @@
   "en": "Ring",
   "fa": "زنگ‌دار",
   "tr": "Çal"
+ },
+ {
+  "en": "Ring my Android phone",
+  "fa": "زنگ زدن گوشی اندروید من",
+  "tr": "Android telefonumu çaldır"
  },
  {
   "en": "Ring on Apple Watch",
@@ -1785,6 +2060,11 @@
   "tr": "Mesajlar için SIM"
  },
  {
+  "en": "SIM has service",
+  "fa": "سیم‌کارت آنتن دارد",
+  "tr": "SIM kart çekiyor"
+ },
+ {
   "en": "SIM numbers",
   "fa": "شمارهٔ سیم‌کارت",
   "tr": "SIM numaraları"
@@ -1828,6 +2108,26 @@
   "en": "Scans the pairing code on the Android phone.",
   "fa": "کد جفت‌سازی روی گوشی اندروید را اسکن می‌کند.",
   "tr": "Android telefondaki eşleştirme kodunu tarar."
+ },
+ {
+  "en": "Schedule",
+  "fa": "زمان‌بندی",
+  "tr": "Zamanla"
+ },
+ {
+  "en": "Scheduled text not sent",
+  "fa": "پیامک زمان‌بندی‌شده فرستاده نشد",
+  "tr": "Zamanlanmış mesaj gönderilmedi"
+ },
+ {
+  "en": "Scheduled texts",
+  "fa": "پیامک‌های زمان‌بندی‌شده",
+  "tr": "Zamanlanmış mesajlar"
+ },
+ {
+  "en": "Scheduled texts: %lld",
+  "fa": "پیامک‌های زمان‌بندی‌شده: %lld",
+  "tr": "Zamanlanmış mesajlar: %lld"
  },
  {
   "en": "Search contacts",
@@ -1898,6 +2198,11 @@
   "en": "Send files",
   "fa": "فرستادن فایل",
   "tr": "Dosya gönder"
+ },
+ {
+  "en": "Send later",
+  "fa": "ارسال در زمان دیگر",
+  "tr": "Daha sonra gönder"
  },
  {
   "en": "Send logs",
@@ -2030,9 +2335,29 @@
   "tr": "SimLinkX Şeffaflığı"
  },
  {
+  "en": "SimLinkX cannot show calls and problems there.",
+  "fa": "SimLinkX نمی‌تواند تماس‌ها و مشکلات را آنجا نشان بدهد.",
+  "tr": "SimLinkX orada aramaları ve sorunları gösteremez."
+ },
+ {
+  "en": "SimLinkX is the Android phone app",
+  "fa": "SimLinkX برنامهٔ تلفن اندروید است",
+  "tr": "SimLinkX, Android'in telefon uygulaması"
+ },
+ {
   "en": "SimLinkX keeps the link in the background and when the screen is locked. Swiping SimLinkX away in the app switcher stops it until you open it again: iOS does not relaunch a force-quit app for Bluetooth.",
   "fa": "SimLinkX در پس‌زمینه و هنگام قفل بودن صفحه هم وصل می‌ماند. اگر SimLinkX را در فهرست برنامه‌ها با کشیدن ببندید، تا باز کردن دوباره متوقف می‌شود: iOS برنامه‌ای را که به‌اجبار بسته شده برای بلوتوث دوباره اجرا نمی‌کند.",
   "tr": "SimLinkX bağlantıyı arka planda ve ekran kilitliyken sürdürür. SimLinkX'ı uygulama değiştiricide kaydırarak kapatmak, onu yeniden açana kadar durdurur: iOS, zorla kapatılan bir uygulamayı Bluetooth için yeniden başlatmaz."
+ },
+ {
+  "en": "SimLinkX messages",
+  "fa": "پیام‌های SimLinkX",
+  "tr": "SimLinkX mesajları"
+ },
+ {
+  "en": "SimLinkX on GitHub",
+  "fa": "SimLinkX در گیت‌هاب",
+  "tr": "GitHub'da SimLinkX"
  },
  {
   "en": "SimLinkX on Telegram",
@@ -2070,6 +2395,16 @@
   "tr": "Hoparlör"
  },
  {
+  "en": "Start",
+  "fa": "شروع",
+  "tr": "Başlat"
+ },
+ {
+  "en": "Start is ready once a call is connected on this iPhone.",
+  "fa": "وقتی تماسی روی این آیفون وصل باشد، دکمهٔ شروع فعال می‌شود.",
+  "tr": "Bu iPhone'da bir arama bağlanınca Başlat etkinleşir."
+ },
+ {
   "en": "Starting camera…",
   "fa": "در حال آماده‌سازی دوربین…",
   "tr": "Kamera başlatılıyor…"
@@ -2088,6 +2423,11 @@
   "en": "Stop",
   "fa": "توقف",
   "tr": "Durdur"
+ },
+ {
+  "en": "Stop the test",
+  "fa": "پایان آزمون",
+  "tr": "Testi durdur"
  },
  {
   "en": "Stopped",
@@ -2113,6 +2453,11 @@
   "en": "Tap Pair iPhone there: a QR code appears.",
   "fa": "آنجا «جفت‌سازی آیفون» را بزنید تا کد QR نمایش داده شود.",
   "tr": "Orada iPhone'u eşle'ye dokunun: bir QR kod görünür."
+ },
+ {
+  "en": "Tell them: you will hear two numbers. Press them on your keypad, or say them aloud.",
+  "fa": "به او بگویید: دو عدد می‌شنوی؛ آن‌ها را روی صفحه‌کلید بزن یا بلند بگو.",
+  "tr": "Ona söyleyin: İki sayı duyacaksın. Tuşlara bas ya da yüksek sesle söyle."
  },
  {
   "en": "Terms of Service",
@@ -2165,9 +2510,19 @@
   "tr": "Android telefon dosya kanalını açamadı."
  },
  {
+  "en": "The Android phone did not accept the scheduled text.",
+  "fa": "گوشی اندروید پیامک زمان‌بندی‌شده را قبول نکرد.",
+  "tr": "Android telefon zamanlanmış mesajı kabul etmedi."
+ },
+ {
   "en": "The Android phone did not answer.",
   "fa": "گوشی اندرویدی پاسخی نداد.",
   "tr": "Android telefon yanıt vermedi."
+ },
+ {
+  "en": "The Android phone is not connected, so it cannot ring.",
+  "fa": "گوشی اندروید وصل نیست و نمی‌تواند زنگ بخورد.",
+  "tr": "Android telefon bağlı değil, bu yüzden çaldırılamıyor."
  },
  {
   "en": "The Android phone is not connected.",
@@ -2193,6 +2548,16 @@
   "en": "The Android phone is not reachable on this Wi-Fi.",
   "fa": "گوشی اندروید روی این وای‌فای در دسترس نیست.",
   "tr": "Android telefona bu Wi-Fi'dan ulaşılamıyor."
+ },
+ {
+  "en": "The Android phone sends it at this time, even when this iPhone is away. If the Android phone is off then, it is not sent late: you see it here as not sent.",
+  "fa": "گوشی اندروید سر همین زمان می‌فرستد، حتی اگر این آیفون دور باشد. اگر گوشی اندروید آن موقع خاموش باشد، دیرتر فرستاده نمی‌شود و اینجا «فرستاده نشد» را می‌بینید.",
+  "tr": "Bu iPhone uzakta olsa bile Android telefon mesajı bu saatte gönderir. O sırada kapalıysa mesaj geç gönderilmez; burada gönderilmedi olarak görünür."
+ },
+ {
+  "en": "The Android phone's SIM has no network right now.",
+  "fa": "سیم‌کارت گوشی اندروید الان آنتن ندارد.",
+  "tr": "Android telefonun SIM kartında şu anda şebeke yok."
  },
  {
   "en": "The VPN app on the Android phone leaves SimLinkX out. Add SimLinkX to its list of apps, then it works.",
@@ -2255,6 +2620,11 @@
   "tr": "Operatör kodu arka planda reddetti. Android telefonda Kablosuz hata ayıklamayı açıp yeniden gönderin: SimLinkX kodu telefonun kendisi gibi arar."
  },
  {
+  "en": "The connection dropped before the Android phone confirmed the scheduled text. Check the list.",
+  "fa": "ارتباط پیش از تأیید پیامک زمان‌بندی‌شده قطع شد. فهرست را نگاه کنید.",
+  "tr": "Android telefon zamanlanmış mesajı onaylamadan bağlantı koptu. Listeyi kontrol edin."
+ },
+ {
   "en": "The connection stays on until you turn it off. Turn the switch off to use another Wi-Fi without the VPN.",
   "fa": "این اتصال تا وقتی خاموشش نکنید روشن می‌ماند. برای استفاده از وای‌فای دیگر بدون VPN، کلید را خاموش کنید.",
   "tr": "Bağlantı siz kapatana kadar açık kalır. Başka bir Wi-Fi'yi VPN'siz kullanmak için anahtarı kapatın."
@@ -2295,6 +2665,11 @@
   "tr": "Şebekede bu kod için hizmet yok."
  },
  {
+  "en": "The numbers could not be prepared.",
+  "fa": "عددها آماده نشدند.",
+  "tr": "Sayılar hazırlanamadı."
+ },
+ {
   "en": "The other side ended the call",
   "fa": "طرف مقابل تماس را قطع کرد",
   "tr": "Aramayı karşı taraf bitirdi"
@@ -2305,9 +2680,24 @@
   "tr": "Karşı taraf → iPhone"
  },
  {
+  "en": "The parts that handle your data, open to read",
+  "fa": "بخش‌هایی که با اطلاعات شما کار می‌کنند، برای مطالعهٔ همه",
+  "tr": "Verilerinizi işleyen bölümler, herkese açık"
+ },
+ {
   "en": "The screen stays off and the phone stays silent when SimLinkX is the Android phone's default phone app.",
   "fa": "وقتی SimLinkX برنامهٔ پیش‌فرض تلفن اندروید باشد، صفحه خاموش و گوشی بی‌صدا می‌ماند.",
   "tr": "SimLinkX Android telefonun varsayılan telefon uygulaması olduğunda ekran kapalı, telefon sessiz kalır."
+ },
+ {
+  "en": "The test was stopped.",
+  "fa": "آزمون متوقف شد.",
+  "tr": "Test durduruldu."
+ },
+ {
+  "en": "Their voice does not reach you.",
+  "fa": "صدای او به شما نمی‌رسد.",
+  "tr": "Onun sesi size ulaşmıyor."
  },
  {
   "en": "These conversations will be deleted from your Android phone and all your devices.",
@@ -2320,6 +2710,26 @@
   "tr": "Bu mesajlar Android telefonunuzdan ve tüm cihazlarınızdan silinecek."
  },
  {
+  "en": "They hear nothing",
+  "fa": "او چیزی نمی‌شنود",
+  "tr": "Hiçbir şey duymuyor"
+ },
+ {
+  "en": "They hear the two numbers now…",
+  "fa": "الان دو عدد برای او پخش می‌شود…",
+  "tr": "Şu anda iki sayıyı duyuyor…"
+ },
+ {
+  "en": "They press the two numbers, or say them aloud. If they say them, type what you hear.",
+  "fa": "او دو عدد را می‌زند یا بلند می‌گوید. اگر گفت، هرچه شنیدید بنویسید.",
+  "tr": "İki sayıyı tuşlar ya da yüksek sesle söyler. Söylerse duyduğunuzu yazın."
+ },
+ {
+  "en": "This Android version gives apps no call sound: it needs Android 11 or later.",
+  "fa": "این نسخهٔ اندروید صدای تماس را در اختیار برنامه‌ها نمی‌گذارد؛ اندروید ۱۱ یا بالاتر لازم است.",
+  "tr": "Bu Android sürümü uygulamalara arama sesi vermiyor: Android 11 veya üstü gerekir."
+ },
+ {
   "en": "This conversation will be deleted from your Android phone and all your devices.",
   "fa": "این گفتگو از گوشی اندروید و همهٔ دستگاه‌هایتان حذف می‌شود.",
   "tr": "Bu konuşma Android telefonunuzdan ve tüm cihazlarınızdan silinecek."
@@ -2328,6 +2738,11 @@
   "en": "This device rang while locked",
   "fa": "این دستگاه در حالت قفل زنگ خورد",
   "tr": "Bu cihaz kilitliyken çaldı"
+ },
+ {
+  "en": "This evening",
+  "fa": "امشب",
+  "tr": "Bu akşam"
  },
  {
   "en": "This iPhone's internet goes through the Android phone's VPN.",
@@ -2360,6 +2775,11 @@
   "tr": "Bu, geçerli eşleştirmenin yerini alır ve eşitlenen verileri bu iPhone'dan siler."
  },
  {
+  "en": "Time",
+  "fa": "زمان",
+  "tr": "Saat"
+ },
+ {
   "en": "Tinted",
   "fa": "رنگی",
   "tr": "Renkli"
@@ -2375,6 +2795,11 @@
   "tr": "Bugün"
  },
  {
+  "en": "Tomorrow morning",
+  "fa": "فردا صبح",
+  "tr": "Yarın sabah"
+ },
+ {
   "en": "Touch to return to call",
   "fa": "برای بازگشت به تماس لمس کنید",
   "tr": "Aramaya dönmek için dokunun"
@@ -2385,6 +2810,16 @@
   "tr": "Aktarımlar"
  },
  {
+  "en": "Try again in a moment. Nothing was changed.",
+  "fa": "کمی بعد دوباره امتحان کنید. چیزی عوض نشد.",
+  "tr": "Biraz sonra yeniden deneyin. Hiçbir şey değişmedi."
+ },
+ {
+  "en": "Trying another way to send your voice…",
+  "fa": "روش دیگری برای رساندن صدای شما امتحان می‌شود…",
+  "tr": "Sesinizi göndermenin başka bir yolu deneniyor…"
+ },
+ {
   "en": "Turn on Bluetooth in Control Center.",
   "fa": "بلوتوث را از مرکز کنترل روشن کنید.",
   "tr": "Bluetooth'u Denetim Merkezi'nden açın."
@@ -2393,6 +2828,11 @@
   "en": "Turn on Bluetooth in Settings on this device before pairing.",
   "fa": "پیش از جفت‌سازی، بلوتوث را در تنظیمات این دستگاه روشن کنید.",
   "tr": "Eşleştirmeden önce bu cihazda Ayarlar'dan Bluetooth'u açın."
+ },
+ {
+  "en": "Turn on Bluetooth on both phones and keep them near, or put both on the same Wi-Fi or hotspot.",
+  "fa": "بلوتوث هر دو گوشی را روشن کنید و نزدیک هم نگه دارید، یا هر دو را به یک وای‌فای یا هات‌اسپات وصل کنید.",
+  "tr": "İki telefonda da Bluetooth'u açıp yakın tutun ya da ikisini aynı Wi-Fi'ye veya erişim noktasına bağlayın."
  },
  {
   "en": "Turn on Share VPN and copy the address",
@@ -2423,6 +2863,16 @@
   "en": "Turn the switch on",
   "fa": "کلید را روشن کنید",
   "tr": "Anahtarı açın"
+ },
+ {
+  "en": "Turn the volume up and check the speaker or headset first. Then run Health check, and send a problem report if it stays silent.",
+  "fa": "اول صدا را زیاد کنید و بلندگو یا هدست را ببینید. بعد «بررسی سلامت» را بزنید و اگر باز صدایی نبود، گزارش مشکل بفرستید.",
+  "tr": "Önce sesi açın ve hoparlörü ya da kulaklığı kontrol edin. Sonra Sağlık kontrolü'nü çalıştırın; ses yine yoksa sorun raporu gönderin."
+ },
+ {
+  "en": "Two numbers",
+  "fa": "دو عدد",
+  "tr": "İki sayı"
  },
  {
   "en": "Two-way",
@@ -2458,6 +2908,11 @@
   "en": "Unread",
   "fa": "خوانده‌نشده",
   "tr": "Okunmamış"
+ },
+ {
+  "en": "Update SimLinkX on the Android phone to use this test.",
+  "fa": "برای این آزمون، SimLinkX را در گوشی اندروید به‌روز کنید.",
+  "tr": "Bu test için Android telefondaki SimLinkX'i güncelleyin."
  },
  {
   "en": "Use it on this iPhone",
@@ -2510,6 +2965,11 @@
   "tr": "SIM telefonundan arama kurulumu bekleniyor."
  },
  {
+  "en": "Waiting for the Android phone…",
+  "fa": "در انتظار گوشی اندروید…",
+  "tr": "Android telefon bekleniyor…"
+ },
+ {
   "en": "Waiting for the carrier…",
   "fa": "در انتظار پاسخ اپراتور…",
   "tr": "Operatör bekleniyor…"
@@ -2535,6 +2995,11 @@
   "tr": "Ne iyi çalışıyor, ne çalışmıyor?"
  },
  {
+  "en": "What's new",
+  "fa": "تغییرات نسخه‌ها",
+  "tr": "Yenilikler"
+ },
+ {
   "en": "When you answer on iPhone",
   "fa": "وقتی روی آیفون جواب می‌دهید",
   "tr": "iPhone'da yanıtladığınızda"
@@ -2543,6 +3008,11 @@
   "en": "Which SIM",
   "fa": "کدام سیم‌کارت",
   "tr": "Hangi SIM"
+ },
+ {
+  "en": "While the numbers play, the other person does not hear you for a few seconds. Only do this in a call where they agreed. Nothing is recorded or sent anywhere.",
+  "fa": "هنگام پخش عددها، طرف مقابل چند ثانیه صدای شما را نمی‌شنود. این آزمون را فقط با رضایت او انجام دهید. هیچ صدایی ضبط یا جایی فرستاده نمی‌شود.",
+  "tr": "Sayılar çalarken karşınızdaki sizi birkaç saniye duymaz. Bunu yalnızca onun kabul ettiği bir aramada yapın. Hiçbir şey kaydedilmez veya bir yere gönderilmez."
  },
  {
   "en": "Wi-Fi",
@@ -2575,6 +3045,21 @@
   "tr": "Kablosuz hata ayıklama"
  },
  {
+  "en": "Without it the Android screen lights up and the phone rings on its own.",
+  "fa": "بدون آن، صفحهٔ اندروید روشن می‌شود و خود گوشی هم زنگ می‌خورد.",
+  "tr": "Bu olmadan Android ekranı açılır ve telefon kendi başına çalar."
+ },
+ {
+  "en": "Without it the other person hears nothing.",
+  "fa": "بدون آن، طرف مقابل چیزی نمی‌شنود.",
+  "tr": "Bu olmadan karşınızdaki hiçbir şey duymaz."
+ },
+ {
+  "en": "Without them you do not see new texts and missed calls.",
+  "fa": "بدون آن‌ها پیامک‌های تازه و تماس‌های بی‌پاسخ را نمی‌بینید.",
+  "tr": "Bunlar olmadan yeni mesajları ve cevapsız aramaları görmezsiniz."
+ },
+ {
   "en": "Work",
   "fa": "محل کار",
   "tr": "İş"
@@ -2583,6 +3068,11 @@
   "en": "Works on your home Wi-Fi or on the Android phone's own hotspot.",
   "fa": "با وای‌فای خانه یا هات‌اسپات خود گوشی اندروید کار می‌کند.",
   "tr": "Ev Wi-Fi'nizde veya Android telefonun kendi erişim noktasında çalışır."
+ },
+ {
+  "en": "Write a text",
+  "fa": "نوشتن پیامک",
+  "tr": "Mesaj yaz"
  },
  {
   "en": "Yes",
@@ -2638,6 +3128,16 @@
   "en": "Your results",
   "fa": "نتیجهٔ آزمایش شما",
   "tr": "Sonuçlarınız"
+ },
+ {
+  "en": "Your side works: they pressed the right keys.",
+  "fa": "صدای شما می‌رسد: عددها را درست زد.",
+  "tr": "Sizin sesiniz ulaşıyor: doğru tuşlara bastı."
+ },
+ {
+  "en": "Your voice does not reach them.",
+  "fa": "صدای شما به او نمی‌رسد.",
+  "tr": "Sesiniz ona ulaşmıyor."
  },
  {
   "en": "Your voice in the call",
