@@ -4,13 +4,22 @@
 
 ## English
 
-### 1.0.8
+### 1.0.9
 
-On the site for Android now. On iPhone and Apple Watch, 1.0.8 is being tested, and 1.0.6 is waiting for Apple's beta review.
+On the site for Android now. On iPhone and Apple Watch, 1.0.9 comes through TestFlight once Apple has reviewed it.
 
-- **Sooner, from the first word.** SimLinkX now opens the call's sound the moment you answer, so the other person's first words reach you sooner. New, and still being tested.
+- **Works with Bluetooth off.** On the Android phone's hotspot or the same Wi-Fi, the iPhone now connects even when its Bluetooth is switched off.
+- **The call stays on your watch.** After you answer on the Apple Watch, the caller, the call time and a red End button stay on its screen until the call is over. New, and still being tested.
+- **Rings sooner, stops sooner.** The Android phone announces a call earlier, so the iPhone and the watch can start ringing sooner. The watch also goes quiet faster once you answer.
+- **Decline with a text, in plain sight.** Decline a call and SimLinkX offers your ready-made texts right away. One tap sends one to the caller.
+- **Android tells you why.** If call sound has stopped, the home screen says why and how to start it. Before an update it warns you when Wi-Fi is missing.
+- **Help tune your phone.** Find your phone among hundreds of models on this site, and send us its logs with a guide that shows every step.
+
+### 1.0.8 (2026-12-23)
+
+- **Sooner, from the first word.** SimLinkX now opens the call's sound the moment you answer, so the other person's first words reach you sooner.
 - **Health check.** One tap checks everything your calls and texts need, on both phones and without making a call. Each problem has its fix beside it.
-- **Real sound test.** In a call with a friend, two numbers show whether you really hear each other. If your voice does not arrive, SimLinkX tries another way. New, and still being tested.
+- **Real sound test.** In a call with a friend, two numbers show whether you really hear each other. If your voice does not arrive, SimLinkX tries another way.
 - **Texts, on your terms.** Write now and send later: the Android phone sends it on time, even with the iPhone away. You can also decline a call with a ready-made text.
 - **In Control Center.** Dial, open your messages or ring your Android phone from Control Center or the Lock Screen. Needs iOS 18 or later.
 - **Finds its way back.** If Bluetooth is out of range, the iPhone now reaches the Android phone straight over the hotspot or shared Wi-Fi.
@@ -79,13 +88,22 @@ On the site for Android now. On iPhone and Apple Watch, 1.0.8 is being tested, a
 
 <div dir="rtl">
 
-### ‏1.0.8
+### ‏1.0.9
 
-‏نسخهٔ اندروید همین حالا روی سایت است. روی آیفون و اپل واچ، 1.0.8 در حال آزمایش است و 1.0.6 در صف بررسی اپل برای تست عمومی.
+‏نسخهٔ اندروید همین حالا روی سایت است. نسخهٔ آیفون و اپل واچ بعد از بررسی اپل از راه TestFlight می‌رسد.
 
-- **‏صدا، زودتر و از اولین کلمه.** SimLinkX حالا از همان لحظه‌ای که جواب می‌دهید صدای تماس را باز می‌کند تا اولین حرف‌های طرف مقابل زودتر برسد. تازه است و هنوز آزمایش می‌شود.
+- **‏حتی با بلوتوث خاموش.** روی هات‌اسپات گوشی اندروید یا وای‌فای مشترک، آیفون حالا حتی وقتی بلوتوثش خاموش است وصل می‌شود.
+- **‏تماس روی ساعت می‌ماند.** وقتی با اپل واچ جواب می‌دهید، نام تماس‌گیرنده، زمان مکالمه و دکمهٔ قرمز قطع تا آخر تماس روی صفحهٔ ساعت می‌ماند. تازه است و هنوز آزمایش می‌شود.
+- **‏زنگ زودتر، سکوت سریع‌تر.** گوشی اندروید تماس را زودتر خبر می‌دهد تا آیفون و ساعت زودتر زنگ بخورند. بعد از جواب دادن هم ساعت سریع‌تر ساکت می‌شود.
+- **‏رد تماس با پیام، جلوی چشم.** تماس را رد کنید تا SimLinkX همان لحظه پیام‌های آماده‌تان را نشان دهد. با یک لمس برای تماس‌گیرنده فرستاده می‌شود.
+- **‏اندروید دلیلش را می‌گوید.** اگر صدای تماس متوقف شده باشد، صفحهٔ اول می‌گوید چرا و چطور شروعش کنید. پیش از آپدیت هم اگر وای‌فای نباشد خبر می‌دهد.
+- **‏گوشی‌تان را بهینه کنیم.** گوشی خود را بین صدها مدل در همین سایت پیدا کنید و لاگش را با راهنمای تصویری قدم به قدم بفرستید.
+
+### ‏1.0.8 (2026-12-23)
+
+- **‏صدا، زودتر و از اولین کلمه.** SimLinkX حالا از همان لحظه‌ای که جواب می‌دهید صدای تماس را باز می‌کند تا اولین حرف‌های طرف مقابل زودتر برسد.
 - **‏بررسی سلامت.** با یک لمس، هرچه تماس و پیامک لازم دارد روی هر دو گوشی بررسی می‌شود؛ بدون گرفتن تماس. راه‌حل هر مشکل هم کنار خودش است.
-- **‏آزمون واقعی صدا.** وسط تماس با یک دوست، دو عدد نشان می‌دهد که واقعاً صدای هم را می‌شنوید یا نه. اگر صدایتان نرسد، SimLinkX روش دیگری را امتحان می‌کند. تازه است و هنوز آزمایش می‌شود.
+- **‏آزمون واقعی صدا.** وسط تماس با یک دوست، دو عدد نشان می‌دهد که واقعاً صدای هم را می‌شنوید یا نه. اگر صدایتان نرسد، SimLinkX روش دیگری را امتحان می‌کند.
 - **‏پیامک، هر وقت خواستید.** الان بنویسید و بعداً بفرستید؛ گوشی اندروید سر وقت می‌فرستد، حتی اگر آیفون دور باشد. تماس را هم می‌توانید با یک پیامک آماده رد کنید.
 - **‏در کنترل‌سنتر.** از کنترل‌سنتر یا صفحهٔ قفل شماره بگیرید، پیام‌ها را باز کنید یا گوشی اندروید را به صدا درآورید. به iOS 18 یا جدیدتر نیاز دارد.
 - **‏خودش دوباره وصل می‌شود.** اگر بلوتوث دور باشد، آیفون حالا مستقیم از راه هات‌اسپات یا وای‌فای مشترک به گوشی اندروید می‌رسد.
@@ -154,13 +172,22 @@ On the site for Android now. On iPhone and Apple Watch, 1.0.8 is being tested, a
 
 ## Türkçe
 
-### 1.0.8
+### 1.0.9
 
-Android sürümü şimdi sitede. iPhone ve Apple Watch'ta 1.0.8 test ediliyor, 1.0.6 Apple'ın beta incelemesini bekliyor.
+Android sürümü şimdi sitede. iPhone ve Apple Watch sürümü, Apple incelemesinden sonra TestFlight ile gelir.
 
-- **İlk kelimeden itibaren, daha çabuk.** SimLinkX artık yanıtladığınız anda arama sesini açar; karşı tarafın ilk sözleri size daha çabuk ulaşır. Yenidir, hâlâ test ediliyor.
+- **Bluetooth kapalıyken de çalışır.** Android telefonun erişim noktasında veya ortak Wi-Fi'de iPhone, Bluetooth'u kapalı olsa bile artık bağlanır.
+- **Arama saatinizde kalır.** Apple Watch'ta yanıtladıktan sonra arayan, süre ve kırmızı Bitir düğmesi arama bitene kadar ekranda kalır. Yenidir, hâlâ test ediliyor.
+- **Daha erken çalar, daha çabuk susar.** Android telefon aramayı daha erken bildirir; iPhone ve saat daha erken çalmaya başlayabilir. Yanıtladığınızda saat de daha çabuk susar.
+- **Mesajla reddetmek artık göz önünde.** Aramayı reddedin, SimLinkX hazır mesajlarınızı hemen sunsun. Tek dokunuşla arayana gider.
+- **Android nedenini söyler.** Arama sesi durduysa ana ekran nedenini ve nasıl başlatılacağını söyler. Güncellemeden önce Wi-Fi yoksa sizi uyarır.
+- **Telefonunuzu iyileştirelim.** Bu sitede yüzlerce model arasından telefonunuzu bulun ve her adımı gösteren rehberle kayıtlarını gönderin.
+
+### 1.0.8 (2026-12-23)
+
+- **İlk kelimeden itibaren, daha çabuk.** SimLinkX artık yanıtladığınız anda arama sesini açar; karşı tarafın ilk sözleri size daha çabuk ulaşır.
 - **Sağlık kontrolü.** Tek dokunuşla, arama ve mesajların ihtiyaç duyduğu her şey iki telefonda da arama yapmadan kontrol edilir. Her sorunun çözümü yanındadır.
-- **Gerçek ses testi.** Bir arkadaşınızla görüşürken iki sayı, birbirinizi gerçekten duyup duymadığınızı gösterir. Sesiniz ulaşmazsa SimLinkX başka bir yol dener. Yenidir, hâlâ test ediliyor.
+- **Gerçek ses testi.** Bir arkadaşınızla görüşürken iki sayı, birbirinizi gerçekten duyup duymadığınızı gösterir. Sesiniz ulaşmazsa SimLinkX başka bir yol dener.
 - **Mesajlar istediğiniz zaman.** Şimdi yazın, sonra gönderin: iPhone uzakta olsa bile Android telefon zamanında gönderir. Bir aramayı hazır mesajla da reddedebilirsiniz.
 - **Denetim Merkezi'nde.** Denetim Merkezi'nden veya Kilit Ekranı'ndan arayın, mesajları açın ya da Android telefonunuzu çaldırın. iOS 18 veya üzeri gerekir.
 - **Kendiliğinden geri bağlanır.** Bluetooth menzil dışındaysa iPhone artık Android telefona doğrudan hotspot veya ortak Wi-Fi üzerinden ulaşır.

@@ -4,7 +4,7 @@
 
 <img src="../images/film/vpn-tr.svg" alt="iPhone trafiği Android telefonun VPN'inden geçer, VPN durunca durur" width="640">
 
-> İki telefonda da SimLinkX 1.0.6 gerekir. iPhone 1.0.6 sürümü Apple'ın beta incelemesini bekliyor.
+> İki telefonda da SimLinkX 1.0.6 gerekir.
 
 ### 1. Android telefonda VPN'i açın
 

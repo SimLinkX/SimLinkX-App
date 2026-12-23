@@ -4,6 +4,8 @@
 
 <img src="../images/film/answer-en.svg" alt="Tapping Answer on the watch connects the call on the iPhone" width="640">
 
+<img src="../images/film/wkeep-en.svg" alt="A call answered on the Apple Watch keeps its time and a red End button on the watch" width="640">
+
 Optional. Needs watchOS 10 or later and SimLinkX on the paired iPhone.
 
 - **Calls on the wrist.** The watch can ring for calls to your Android number. Answer or decline there; you talk on the iPhone or its headphones.
@@ -27,4 +29,4 @@ Optional. Needs watchOS 10 or later and SimLinkX on the paired iPhone.
 
 The watch talks only to your own iPhone, over Apple's encrypted watch link. For calls it also uses the sealed signals described in the transparency page.
 
-> Ringing with the watch app closed is new and still being tested. Tell us how it works for you.
+> The call screen that stays on the watch until the call is over is new in 1.0.9 and still being tested. Tell us how it works for you.

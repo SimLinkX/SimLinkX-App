@@ -4,6 +4,8 @@
 
 <img src="../images/film/answer-tr.svg" alt="Saatte Yanıtla'ya dokununca arama iPhone'da bağlanır" width="640">
 
+<img src="../images/film/wkeep-tr.svg" alt="Apple Watch'ta yanıtlanan arama, süreyi ve kırmızı Bitir düğmesini saatte tutar" width="640">
+
 İsteğe bağlıdır. watchOS 10 veya üzeri ve eşleştirilmiş iPhone'da SimLinkX gerekir.
 
 - **Bilekte aramalar.** Saat, Android numaranıza gelen aramalarda çalabilir. Orada cevaplayın veya reddedin; iPhone'dan ya da kulaklığından konuşursunuz.
@@ -27,4 +29,4 @@
 
 Saat yalnızca kendi iPhone'unuzla, Apple'ın şifreli saat bağlantısı üzerinden konuşur. Aramalar için şeffaflık sayfasında anlatılan mühürlü sinyalleri de kullanır.
 
-> Saat uygulaması kapalıyken çalma yenidir ve hâlâ test ediliyor. Sizde nasıl çalıştığını bize yazın.
+> Arama ekranının arama bitene kadar saatte kalması 1.0.9 ile yenidir ve hâlâ test ediliyor. Sizde nasıl çalıştığını bize yazın.

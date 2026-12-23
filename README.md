@@ -6,55 +6,43 @@
 
 Calls and texts of the SIM in your Android phone ring and arrive on your iPhone. The two phones talk to each other directly, encrypted, over the hotspot, your Wi-Fi or Bluetooth. No root, no account, no ads, no trackers.
 
-## New in 1.0.8
+## New in 1.0.9
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/quick-en.svg" alt="Answer is tapped on the iPhone and the caller's voice arrives right away" width="100%">
-<h3>Sooner, from the first word</h3>
-SimLinkX now opens the call's sound the moment you answer, so the other person's first words reach you sooner. New, and still being tested.
+<img src="docs/images/film/back-en.svg" alt="Bluetooth is out of range and the iPhone reaches the Android phone over Wi-Fi" width="100%">
+<h3>Works with Bluetooth off</h3>
+On the Android phone's hotspot or the same Wi-Fi, the iPhone now connects even when its Bluetooth is switched off.
 </td>
+<td width="50%" valign="top">
+<img src="docs/images/film/wkeep-en.svg" alt="A call answered on the Apple Watch keeps its time and a red End button on the watch" width="100%">
+<h3>The call stays on your watch</h3>
+After you answer on the Apple Watch, the caller, the call time and a red End button stay on its screen until the call is over. New, and still being tested.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/answer-en.svg" alt="Tapping Answer on the watch connects the call on the iPhone" width="100%">
+<h3>Rings sooner, stops sooner</h3>
+The Android phone announces a call earlier, so the iPhone and the watch can start ringing sooner. The watch also goes quiet faster once you answer.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/decl-en.svg" alt="A call is declined and a ready-made text is sent to the caller" width="100%">
+<h3>Decline with a text, in plain sight</h3>
+Decline a call and SimLinkX offers your ready-made texts right away. One tap sends one to the caller.
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="docs/images/film/health-en.svg" alt="The health check ticks off each part, one is fixed with a tap, and everything is ready" width="100%">
-<h3>Health check</h3>
-One tap checks everything your calls and texts need, on both phones and without making a call. Each problem has its fix beside it.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="docs/images/film/sound-en.svg" alt="The iPhone says two numbers, the other person presses them, and the iPhone confirms the voice arrives" width="100%">
-<h3>Real sound test</h3>
-In a call with a friend, two numbers show whether you really hear each other. If your voice does not arrive, SimLinkX tries another way. New, and still being tested.
+<h3>Android tells you why</h3>
+If call sound has stopped, the home screen says why and how to start it. Before an update it warns you when Wi-Fi is missing.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/later-en.svg" alt="A text is set for tomorrow and the Android phone sends it on time" width="100%">
-<h3>Texts, on your terms</h3>
-Write now and send later: the Android phone sends it on time, even with the iPhone away. You can also decline a call with a ready-made text.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="docs/images/film/control-en.svg" alt="A SimLinkX button in Control Center opens the keypad" width="100%">
-<h3>In Control Center</h3>
-Dial, open your messages or ring your Android phone from Control Center or the Lock Screen. Needs iOS 18 or later.
-</td>
-<td width="50%" valign="top">
-<img src="docs/images/film/back-en.svg" alt="Bluetooth is out of range and the iPhone reaches the Android phone over Wi-Fi" width="100%">
-<h3>Finds its way back</h3>
-If Bluetooth is out of range, the iPhone now reaches the Android phone straight over the hotspot or shared Wi-Fi.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="docs/images/film/island-en.svg" alt="The Dynamic Island opens and shows both SIMs and the Android battery" width="100%">
-<h3>Battery, up to date</h3>
-The Dynamic Island and Lock Screen follow the Android battery while it charges, and the iPhone warns you once when it runs low.
-</td>
-<td width="50%" valign="top">
-<img src="docs/images/film/dial-en.svg" alt="The Android call screen switches between the keypad and recent calls sorted by day" width="100%">
-<h3>A new call screen on Android</h3>
-The keypad and recent calls each have their own page. Calls are sorted by day, and repeated ones share one line.
+<img src="docs/images/film/la2-en.svg" alt="Tap Send logs: Scroll to Help us improve and tap Send logs. The report is ready in up to half a minute." width="100%">
+<h3>Help tune your phone</h3>
+Find your phone among hundreds of models on this site, and send us its logs with a guide that shows every step.
 </td>
 </tr>
 </table>
@@ -90,6 +78,7 @@ Dial *123# and answer the carrier's menu on the iPhone.
 | VPN on the iPhone | [Open](docs/en/vpn.md) | [باز کردن](docs/fa/vpn.md) | [Aç](docs/tr/vpn.md) |
 | Apple Watch | [Open](docs/en/watch.md) | [باز کردن](docs/fa/watch.md) | [Aç](docs/tr/watch.md) |
 | Transparency | [Open](docs/en/transparency.md) | [باز کردن](docs/fa/transparency.md) | [Aç](docs/tr/transparency.md) |
+| Send logs, step by step | [Open](docs/en/logs.md) | [باز کردن](docs/fa/logs.md) | [Aç](docs/tr/logs.md) |
 | Questions | [Open](docs/en/faq.md) | [باز کردن](docs/fa/faq.md) | [Aç](docs/tr/faq.md) |
 
 [Tested phones](COMPATIBILITY.md) · [What changed](CHANGELOG.md) · [Translations](translations/) · [Security](SECURITY.md) · [How your data is handled](docs/en/transparency.md)
@@ -199,7 +188,36 @@ Nothing else. No analytics, no ads, no crash reporters, no third-party SDKs.
 
 ## Help us make it better
 
-Call sound works differently on every Android model. If yours has a problem, send a log from the app (Settings › Help us improve › Send logs) and [tell us about your phone](https://github.com/SimLinkX/SimLinkX-App/issues/new/choose). **Issues are public: never post phone numbers, names, messages or log files here.**
+Call sound works differently on every Android model. [Find your phone among 444 models](https://simlinkx.app/#find-phone), use SimLinkX for a while and send its log:
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/la1-en.svg" alt="Open Settings: Open SimLinkX on the Android phone and tap the gear at the top." width="100%">
+<h3>1. Open Settings</h3>
+Open SimLinkX on the Android phone and tap the gear at the top.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/la2-en.svg" alt="Tap Send logs: Scroll to Help us improve and tap Send logs. The report is ready in up to half a minute." width="100%">
+<h3>2. Tap Send logs</h3>
+Scroll to Help us improve and tap Send logs. The report is ready in up to half a minute.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/la3-en.svg" alt="Look it over: Numbers, names and message text are already removed. Read as much as you like." width="100%">
+<h3>3. Look it over</h3>
+Numbers, names and message text are already removed. Read as much as you like.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/la4-en.svg" alt="Tap Send to SimLinkX: That is all. When it has arrived you see “Logs sent. Thank you!”" width="100%">
+<h3>4. Tap Send to SimLinkX</h3>
+That is all. When it has arrived you see “Logs sent. Thank you!”
+</td>
+</tr>
+</table>
+
+The same for the iPhone, in three languages: [English](docs/en/logs.md) · [فارسی](docs/fa/logs.md) · [Türkçe](docs/tr/logs.md). You can also [tell us about your phone](https://github.com/SimLinkX/SimLinkX-App/issues/new/choose). **Issues are public: never post phone numbers, names, messages or log files here.**
 
 ## About this repository
 

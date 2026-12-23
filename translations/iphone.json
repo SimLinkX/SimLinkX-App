@@ -90,6 +90,11 @@
   "tr": "Favorilere Ekle"
  },
  {
+  "en": "After you answer on the watch, its call screen stays up with the name, the time, mute and End. You still talk on your iPhone. Turn this off if the sound moves away from your iPhone.",
+  "fa": "بعد از جواب دادن با ساعت، صفحهٔ تماس با نام، زمان، بی‌صدا و پایان روی آن می‌ماند. صحبت همچنان روی آیفون است. اگر صدا از آیفون جابه‌جا شد، این گزینه را خاموش کنید.",
+  "tr": "Saatte yanıtladıktan sonra arama ekranı ad, süre, sessize alma ve Bitir ile açık kalır. Konuşma yine iPhone'unuzdadır. Ses iPhone'unuzdan ayrılırsa bunu kapatın."
+ },
+ {
   "en": "Airplane mode",
   "fa": "حالت هواپیما",
   "tr": "Uçak modu"
@@ -425,9 +430,9 @@
   "tr": "Arama reddedildi"
  },
  {
-  "en": "Call declined. Hold to send a text.",
-  "fa": "تماس رد شد. برای فرستادن پیامک نگه دارید.",
-  "tr": "Arama reddedildi. Mesaj göndermek için basılı tutun."
+  "en": "Call declined. Tap here to send a text.",
+  "fa": "تماس رد شد. برای فرستادن پیامک اینجا بزنید.",
+  "tr": "Arama reddedildi. Mesaj göndermek için buraya dokunun."
  },
  {
   "en": "Call dropped: the Android phone had almost no signal",
@@ -1240,6 +1245,11 @@
   "tr": "İki telefonu da yakında tutun. Kodu burada tarayın veya bu iPhone'un Kamera'sını ona tutup SimLinkX'da Aç'a dokunun. Kodu tarayıcıdan elle de girebilirsiniz."
  },
  {
+  "en": "Keep the call on the watch",
+  "fa": "ماندن تماس روی ساعت",
+  "tr": "Aramayı saatte tut"
+ },
+ {
   "en": "Kept on the Android phone and shared by all your devices.",
   "fa": "روی گوشی اندروید نگه داشته می‌شود و در همهٔ دستگاه‌هایتان یکسان است.",
   "tr": "Android telefonda tutulur ve tüm cihazlarınızca paylaşılır."
@@ -1675,9 +1685,9 @@
   "tr": "%@ cihazında"
  },
  {
-  "en": "On SimLinkX's own call screen, tap Message to decline with one of these. After declining on the Lock Screen or the watch, a silent notification offers them. They are sent from the SIM that rang; your carrier may charge for texts.",
-  "fa": "در صفحهٔ تماس خود SimLinkX روی «پیام» بزنید تا تماس با یکی از این متن‌ها رد شود. بعد از رد تماس در صفحهٔ قفل یا ساعت، یک اعلان بی‌صدا همین متن‌ها را پیشنهاد می‌دهد. پیامک از همان سیم‌کارتی می‌رود که زنگ خورده و ممکن است اپراتور هزینهٔ پیامک بگیرد.",
-  "tr": "SimLinkX'in kendi arama ekranında Mesaj'a dokunup bunlardan biriyle reddedin. Kilit Ekranı'nda veya saatte reddettiğinizde sessiz bir bildirim bunları önerir. Mesaj, çalan SIM karttan gönderilir; operatörünüz ücret alabilir."
+  "en": "On SimLinkX's own call screen, tap Message to decline with one of these. After declining on the Lock Screen or the watch, a notification offers them: tap it. (Apple allows no extra button on the ringing screen itself.) They are sent from the SIM that rang; your carrier may charge for texts.",
+  "fa": "در صفحهٔ تماس خود SimLinkX روی «پیام» بزنید تا تماس با یکی از این متن‌ها رد شود. بعد از رد تماس روی صفحهٔ قفل یا ساعت، یک اعلان همین متن‌ها را پیشنهاد می‌دهد: روی آن بزنید. (اپل اجازهٔ دکمهٔ اضافه روی خود صفحهٔ زنگ را نمی‌دهد.) متن از همان سیم‌کارتی که زنگ خورده فرستاده می‌شود و ممکن است هزینهٔ پیامک داشته باشد.",
+  "tr": "SimLinkX'in kendi arama ekranında, bunlardan biriyle reddetmek için Mesaj'a dokunun. Kilit ekranında veya saatte reddettikten sonra bir bildirim bunları önerir: ona dokunun. (Apple, çalma ekranının kendisinde ek bir düğmeye izin vermez.) Mesaj, çalan SIM'den gönderilir; operatörünüz ücret alabilir."
  },
  {
   "en": "On hold",
@@ -2183,6 +2193,11 @@
   "en": "Send a problem report",
   "fa": "ارسال گزارش مشکل",
   "tr": "Sorun raporu gönder"
+ },
+ {
+  "en": "Send a text to the caller you declined",
+  "fa": "به کسی که تماسش را رد کردید پیامک بفرستید",
+  "tr": "Reddettiğiniz arayana mesaj gönderin"
  },
  {
   "en": "Send as a text message?",
