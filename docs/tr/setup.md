@@ -2,6 +2,8 @@
 
 # SimLinkX kurulumu
 
+<img src="../images/film/pair-tr.svg" alt="iPhone, Android'deki kodu tarar ve iki telefon eşleşir" width="640">
+
 ## Gerekenler
 
 - SIM kartın takılı olduğu Android telefon, Android 8 veya üzeri

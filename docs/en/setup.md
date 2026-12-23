@@ -2,6 +2,8 @@
 
 # Set up SimLinkX
 
+<img src="../images/film/pair-en.svg" alt="The iPhone scans the code on the Android phone and the two are paired" width="640">
+
 ## What you need
 
 - An Android phone with the SIM, Android 8 or later

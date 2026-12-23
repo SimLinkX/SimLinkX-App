@@ -8,12 +8,14 @@
 
 On the site for Android now. On iPhone and Apple Watch, 1.0.8 is being tested, and 1.0.6 is waiting for Apple's beta review.
 
+- **Sooner, from the first word.** SimLinkX now opens the call's sound the moment you answer, so the other person's first words reach you sooner. New, and still being tested.
 - **Health check.** One tap checks everything your calls and texts need, on both phones and without making a call. Each problem has its fix beside it.
 - **Real sound test.** In a call with a friend, two numbers show whether you really hear each other. If your voice does not arrive, SimLinkX tries another way. New, and still being tested.
 - **Texts, on your terms.** Write now and send later: the Android phone sends it on time, even with the iPhone away. You can also decline a call with a ready-made text.
 - **In Control Center.** Dial, open your messages or ring your Android phone from Control Center or the Lock Screen. Needs iOS 18 or later.
 - **Finds its way back.** If Bluetooth is out of range, the iPhone now reaches the Android phone straight over the hotspot or shared Wi-Fi.
 - **Battery, up to date.** The Dynamic Island and Lock Screen follow the Android battery while it charges, and the iPhone warns you once when it runs low.
+- **A new call screen on Android.** The keypad and recent calls each have their own page. Calls are sorted by day, and repeated ones share one line.
 
 ### 1.0.7 (2026-12-22)
 
@@ -81,12 +83,14 @@ On the site for Android now. On iPhone and Apple Watch, 1.0.8 is being tested, a
 
 ‏نسخهٔ اندروید همین حالا روی سایت است. روی آیفون و اپل واچ، 1.0.8 در حال آزمایش است و 1.0.6 در صف بررسی اپل برای تست عمومی.
 
+- **‏صدا، زودتر و از اولین کلمه.** SimLinkX حالا از همان لحظه‌ای که جواب می‌دهید صدای تماس را باز می‌کند تا اولین حرف‌های طرف مقابل زودتر برسد. تازه است و هنوز آزمایش می‌شود.
 - **‏بررسی سلامت.** با یک لمس، هرچه تماس و پیامک لازم دارد روی هر دو گوشی بررسی می‌شود؛ بدون گرفتن تماس. راه‌حل هر مشکل هم کنار خودش است.
 - **‏آزمون واقعی صدا.** وسط تماس با یک دوست، دو عدد نشان می‌دهد که واقعاً صدای هم را می‌شنوید یا نه. اگر صدایتان نرسد، SimLinkX روش دیگری را امتحان می‌کند. تازه است و هنوز آزمایش می‌شود.
 - **‏پیامک، هر وقت خواستید.** الان بنویسید و بعداً بفرستید؛ گوشی اندروید سر وقت می‌فرستد، حتی اگر آیفون دور باشد. تماس را هم می‌توانید با یک پیامک آماده رد کنید.
 - **‏در کنترل‌سنتر.** از کنترل‌سنتر یا صفحهٔ قفل شماره بگیرید، پیام‌ها را باز کنید یا گوشی اندروید را به صدا درآورید. به iOS 18 یا جدیدتر نیاز دارد.
 - **‏خودش دوباره وصل می‌شود.** اگر بلوتوث دور باشد، آیفون حالا مستقیم از راه هات‌اسپات یا وای‌فای مشترک به گوشی اندروید می‌رسد.
 - **‏باتری، به‌روز.** داینامیک آیلند و صفحهٔ قفل هنگام شارژ با باتری اندروید جلو می‌روند و آیفون یک بار دربارهٔ باتری کم خبر می‌دهد.
+- **‏صفحهٔ تماس تازهٔ اندروید.** صفحه‌کلید و تماس‌های اخیر هرکدام صفحهٔ خودشان را دارند. تماس‌ها بر اساس روز دسته می‌شوند و تماس‌های پشت‌سرهم یک نفر در یک ردیف می‌آیند.
 
 ### ‏1.0.7 (2026-12-22)
 
@@ -154,12 +158,14 @@ On the site for Android now. On iPhone and Apple Watch, 1.0.8 is being tested, a
 
 Android sürümü şimdi sitede. iPhone ve Apple Watch'ta 1.0.8 test ediliyor, 1.0.6 Apple'ın beta incelemesini bekliyor.
 
+- **İlk kelimeden itibaren, daha çabuk.** SimLinkX artık yanıtladığınız anda arama sesini açar; karşı tarafın ilk sözleri size daha çabuk ulaşır. Yenidir, hâlâ test ediliyor.
 - **Sağlık kontrolü.** Tek dokunuşla, arama ve mesajların ihtiyaç duyduğu her şey iki telefonda da arama yapmadan kontrol edilir. Her sorunun çözümü yanındadır.
 - **Gerçek ses testi.** Bir arkadaşınızla görüşürken iki sayı, birbirinizi gerçekten duyup duymadığınızı gösterir. Sesiniz ulaşmazsa SimLinkX başka bir yol dener. Yenidir, hâlâ test ediliyor.
 - **Mesajlar istediğiniz zaman.** Şimdi yazın, sonra gönderin: iPhone uzakta olsa bile Android telefon zamanında gönderir. Bir aramayı hazır mesajla da reddedebilirsiniz.
 - **Denetim Merkezi'nde.** Denetim Merkezi'nden veya Kilit Ekranı'ndan arayın, mesajları açın ya da Android telefonunuzu çaldırın. iOS 18 veya üzeri gerekir.
 - **Kendiliğinden geri bağlanır.** Bluetooth menzil dışındaysa iPhone artık Android telefona doğrudan hotspot veya ortak Wi-Fi üzerinden ulaşır.
 - **Pil bilgisi güncel.** Dynamic Island ve Kilit Ekranı, şarj sırasında Android pilini takip eder; pil azalınca iPhone bir kez uyarır.
+- **Android'de yeni arama ekranı.** Tuş takımı ve son aramaların artık ayrı sayfaları var. Aramalar güne göre sıralanır, art arda gelenler tek satırda toplanır.
 
 ### 1.0.7 (2026-12-22)
 

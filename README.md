@@ -2,9 +2,85 @@
 <h1 align="center">SimLinkX</h1>
 <p align="center">Your Android phone's SIM, on your iPhone and Apple Watch.<br><b>Privacy, at no cost.</b></p>
 <p align="center"><a href="https://simlinkx.app/">Website</a> · <a href="https://github.com/SimLinkX/SimLinkX-App/releases/latest">Download for Android</a> · <a href="https://testflight.apple.com/join/TDsTpPAN">iPhone beta</a> · <a href="https://t.me/simlinkx">Telegram</a></p>
-<p align="center"><img src="docs/images/iphone-incoming.jpg" width="200" alt="Incoming call"> <img src="docs/images/iphone-messages.jpg" width="200" alt="Messages"> <img src="docs/images/iphone-live.jpg" width="200" alt="Lock Screen"></p>
+<p align="center"><img src="docs/images/film/hero-en.svg" alt="A call reaches the Android phone, rings on the iPhone and the Apple Watch, and is answered on the iPhone" width="720"></p>
 
 Calls and texts of the SIM in your Android phone ring and arrive on your iPhone. The two phones talk to each other directly, encrypted, over the hotspot, your Wi-Fi or Bluetooth. No root, no account, no ads, no trackers.
+
+## New in 1.0.8
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/quick-en.svg" alt="Answer is tapped on the iPhone and the caller's voice arrives right away" width="100%">
+<h3>Sooner, from the first word</h3>
+SimLinkX now opens the call's sound the moment you answer, so the other person's first words reach you sooner. New, and still being tested.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/health-en.svg" alt="The health check ticks off each part, one is fixed with a tap, and everything is ready" width="100%">
+<h3>Health check</h3>
+One tap checks everything your calls and texts need, on both phones and without making a call. Each problem has its fix beside it.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/sound-en.svg" alt="The iPhone says two numbers, the other person presses them, and the iPhone confirms the voice arrives" width="100%">
+<h3>Real sound test</h3>
+In a call with a friend, two numbers show whether you really hear each other. If your voice does not arrive, SimLinkX tries another way. New, and still being tested.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/later-en.svg" alt="A text is set for tomorrow and the Android phone sends it on time" width="100%">
+<h3>Texts, on your terms</h3>
+Write now and send later: the Android phone sends it on time, even with the iPhone away. You can also decline a call with a ready-made text.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/control-en.svg" alt="A SimLinkX button in Control Center opens the keypad" width="100%">
+<h3>In Control Center</h3>
+Dial, open your messages or ring your Android phone from Control Center or the Lock Screen. Needs iOS 18 or later.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/back-en.svg" alt="Bluetooth is out of range and the iPhone reaches the Android phone over Wi-Fi" width="100%">
+<h3>Finds its way back</h3>
+If Bluetooth is out of range, the iPhone now reaches the Android phone straight over the hotspot or shared Wi-Fi.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/island-en.svg" alt="The Dynamic Island opens and shows both SIMs and the Android battery" width="100%">
+<h3>Battery, up to date</h3>
+The Dynamic Island and Lock Screen follow the Android battery while it charges, and the iPhone warns you once when it runs low.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/dial-en.svg" alt="The Android call screen switches between the keypad and recent calls sorted by day" width="100%">
+<h3>A new call screen on Android</h3>
+The keypad and recent calls each have their own page. Calls are sorted by day, and repeated ones share one line.
+</td>
+</tr>
+</table>
+
+Every version: [CHANGELOG](CHANGELOG.md) · [with animations on the site](https://simlinkx.app/changes/)
+
+## Also in SimLinkX
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/vpn-en.svg" alt="iPhone traffic goes through the Android phone's VPN and stops when the VPN stops" width="100%">
+<h3>Your VPN, on the iPhone</h3>
+Traffic goes through the VPN already running on your Android phone, and stops if that VPN stops.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/codes-en.svg" alt="Dialing *123# opens the carrier's menu on the iPhone" width="100%">
+<h3>Carrier codes</h3>
+Dial *123# and answer the carrier's menu on the iPhone.
+</td>
+</tr>
+</table>
+
+## On screen
+
+<p align="center"><img src="docs/images/iphone-incoming.jpg" width="200" alt="Incoming call"> <img src="docs/images/iphone-messages.jpg" width="200" alt="Messages"> <img src="docs/images/iphone-live.jpg" width="200" alt="Lock Screen"></p>
 
 ## Guides
 
@@ -20,7 +96,32 @@ Calls and texts of the SIM in your Android phone ring and arrive on your iPhone.
 
 ## On Apple Watch
 
-<img src="docs/images/watch-home.jpg" width="180" align="right" alt="SimLinkX on Apple Watch">
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/answer-en.svg" alt="Tapping Answer on the watch connects the call on the iPhone" width="100%">
+<h3>Answer from the watch</h3>
+Tap Answer on the watch and talk on the iPhone.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/wmsg-en.svg" alt="A text is read on the watch and answered with one tap" width="100%">
+<h3>Read and reply</h3>
+Read a text and answer it with one tap.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/wsims-en.svg" alt="The watch shows the signal of both SIMs and the Android battery" width="100%">
+<h3>Both SIMs</h3>
+Signal of both SIMs and the Android battery.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/widget-en.svg" alt="Watch face with the signal of both SIMs, Android battery, missed calls and unread texts" width="100%">
+<h3>On the watch face</h3>
+Signal, battery, missed calls and unread texts.
+</td>
+</tr>
+</table>
 
 Optional. Needs watchOS 10 or later and SimLinkX on the paired iPhone.
 

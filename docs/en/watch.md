@@ -2,7 +2,7 @@
 
 # SimLinkX on Apple Watch
 
-<img src="../images/watch-home.jpg" width="200" alt="Apple Watch"> <img src="../images/watch-thread.jpg" width="200" alt="Apple Watch">
+<img src="../images/film/answer-en.svg" alt="Tapping Answer on the watch connects the call on the iPhone" width="640">
 
 Optional. Needs watchOS 10 or later and SimLinkX on the paired iPhone.
 
@@ -11,6 +11,12 @@ Optional. Needs watchOS 10 or later and SimLinkX on the paired iPhone.
 - **Recent calls and messages.** Read the latest texts and answer with a quick reply or dictation.
 - **Keypad.** Start a call through either SIM.
 - **Watch face widgets (new in 1.0.6).** Signal, battery, missed calls and unread texts on your watch face.
+
+<img src="../images/film/wmsg-en.svg" alt="A text is read on the watch and answered with one tap" width="640">
+
+<img src="../images/film/widget-en.svg" alt="Watch face with the signal of both SIMs, Android battery, missed calls and unread texts" width="640">
+
+<img src="../images/watch-home.jpg" width="200" alt="Apple Watch"> <img src="../images/watch-thread.jpg" width="200" alt="Apple Watch">
 
 ## How to set it up
 

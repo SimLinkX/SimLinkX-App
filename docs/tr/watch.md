@@ -2,7 +2,7 @@
 
 # Apple Watch'ta SimLinkX
 
-<img src="../images/watch-home.jpg" width="200" alt="Apple Watch"> <img src="../images/watch-thread.jpg" width="200" alt="Apple Watch">
+<img src="../images/film/answer-tr.svg" alt="Saatte Yanıtla'ya dokununca arama iPhone'da bağlanır" width="640">
 
 İsteğe bağlıdır. watchOS 10 veya üzeri ve eşleştirilmiş iPhone'da SimLinkX gerekir.
 
@@ -11,6 +11,12 @@
 - **Son aramalar ve mesajlar.** Son mesajları okuyun, hızlı yanıt veya dikteyle cevap verin.
 - **Tuş takımı.** İki SIM'den biriyle arama başlatın.
 - **Saat kadranı widget'ları (1.0.6 ile yeni).** Sinyal, pil, cevapsız aramalar ve okunmamış mesajlar.
+
+<img src="../images/film/wmsg-tr.svg" alt="Mesaj saatte okunur ve tek dokunuşla yanıtlanır" width="640">
+
+<img src="../images/film/widget-tr.svg" alt="İki SIM sinyali, Android pili, cevapsız arama ve okunmamış mesajlı saat kadranı" width="640">
+
+<img src="../images/watch-home.jpg" width="200" alt="Apple Watch"> <img src="../images/watch-thread.jpg" width="200" alt="Apple Watch">
 
 ## Kurulum
 

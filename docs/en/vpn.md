@@ -2,6 +2,8 @@
 
 # Use your Android phone's VPN on the iPhone
 
+<img src="../images/film/vpn-en.svg" alt="iPhone traffic goes through the Android phone's VPN and stops when the VPN stops" width="640">
+
 > Needs SimLinkX 1.0.6 on both phones. The iPhone version 1.0.6 is waiting for Apple's beta review.
 
 ### 1. Turn the VPN on, on the Android phone

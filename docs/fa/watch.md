@@ -4,7 +4,7 @@
 
 # ‏SimLinkX روی اپل واچ
 
-<img src="../images/watch-home.jpg" width="200" alt="Apple Watch"> <img src="../images/watch-thread.jpg" width="200" alt="Apple Watch">
+<img src="../images/film/answer-fa.svg" alt="با زدن جواب روی ساعت، تماس روی آیفون وصل می‌شود" width="640">
 
 ‏اختیاری است. به watchOS 10 یا جدیدتر و SimLinkX روی آیفون جفت‌شده نیاز دارد.
 
@@ -13,6 +13,12 @@
 - **‏تماس‌ها و پیام‌های اخیر.** آخرین پیامک‌ها را بخوانید و با پاسخ سریع یا گفتاری جواب بدهید.
 - **‏شماره‌گیر.** با هر کدام از سیم‌کارت‌ها تماس بگیرید.
 - **‏ویجت صفحهٔ ساعت (تازه در 1.0.6).** آنتن، باتری، تماس بی‌پاسخ و پیامک نخوانده روی صفحهٔ ساعت.
+
+<img src="../images/film/wmsg-fa.svg" alt="پیامک روی ساعت خوانده و با یک لمس جواب داده می‌شود" width="640">
+
+<img src="../images/film/widget-fa.svg" alt="صفحهٔ ساعت با آنتن دو سیم‌کارت، باتری اندروید، تماس بی‌پاسخ و پیامک نخوانده" width="640">
+
+<img src="../images/watch-home.jpg" width="200" alt="Apple Watch"> <img src="../images/watch-thread.jpg" width="200" alt="Apple Watch">
 
 ## ‏راه‌اندازی
 

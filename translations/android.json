@@ -630,6 +630,21 @@
   "tr": "Henüz arama yok"
  },
  {
+  "en": "All",
+  "fa": "همه",
+  "tr": "Tümü"
+ },
+ {
+  "en": "Keypad",
+  "fa": "صفحه‌کلید",
+  "tr": "Tuş takımı"
+ },
+ {
+  "en": "No missed calls",
+  "fa": "تماس بی‌پاسخی نیست",
+  "tr": "Cevapsız arama yok"
+ },
+ {
   "en": "Call · %1$s",
   "fa": "تماس · %1$s",
   "tr": "Ara · %1$s"
