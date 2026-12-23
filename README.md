@@ -188,7 +188,7 @@ Nothing else. No analytics, no ads, no crash reporters, no third-party SDKs.
 
 ## Help us make it better
 
-Call sound works differently on every Android model. [Find your phone among 444 models](https://simlinkx.app/#find-phone), use SimLinkX for a while and send its log:
+Call sound works differently on every Android model. [Find your phone among 444 models](https://simlinkx.app/phones/), use SimLinkX for a while and send its log:
 
 <table>
 <tr>
