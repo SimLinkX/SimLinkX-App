@@ -1675,6 +1675,11 @@
   "tr": "Resmi SimLinkX web sitesi"
  },
  {
+  "en": "Official website in Iran",
+  "fa": "وب‌سایت رسمی داخل ایران",
+  "tr": "İran içindeki resmi site"
+ },
+ {
   "en": "On",
   "fa": "روشن",
   "tr": "Açık"
@@ -2250,9 +2255,9 @@
   "tr": "Kısa Mesaj olarak gönderildi"
  },
  {
-  "en": "Sent to simlinkx.app with your iPhone and Android phone models and the app version. Nothing else.",
-  "fa": "همراه مدل آیفون و گوشی اندروید و نسخهٔ برنامه به simlinkx.app فرستاده می‌شود. چیز دیگری نه.",
-  "tr": "iPhone ve Android telefon modelleriniz ve uygulama sürümüyle simlinkx.app'e gönderilir. Başka bir şey değil."
+  "en": "Sent to simlinkx.app (or simlinkx.ir when that is out of reach) with your iPhone and Android phone models and the app version. Nothing else.",
+  "fa": "همراه مدل آیفون و گوشی اندروید و نسخهٔ برنامه به simlinkx.app (یا اگر در دسترس نبود، به simlinkx.ir) فرستاده می‌شود. چیز دیگری نه.",
+  "tr": "iPhone ve Android telefon modelleriniz ve uygulama sürümüyle simlinkx.app'e (ona ulaşılamazsa simlinkx.ir'e) gönderilir. Başka bir şey değil."
  },
  {
   "en": "Set SimLinkX as the default phone app on the SIM phone before testing.",

@@ -435,9 +435,9 @@
   "tr": "Günlük denetimi durdur"
  },
  {
-  "en": "Checking simlinkx.app for the latest version…",
-  "fa": "در حال بررسی آخرین نسخه در simlinkx.app…",
-  "tr": "simlinkx.app'te son sürüm denetleniyor…"
+  "en": "Checking for the latest version…",
+  "fa": "در حال بررسی آخرین نسخه…",
+  "tr": "Son sürüm denetleniyor…"
  },
  {
   "en": "%1$s is the latest version.",
@@ -445,9 +445,9 @@
   "tr": "%1$s en son sürüm."
  },
  {
-  "en": "Version %1$s is out (this is %2$s). It comes from simlinkx.app and is checked against the app's signing key before it installs.",
-  "fa": "نسخهٔ %1$s منتشر شده است (نسخهٔ فعلی: %2$s). از simlinkx.app دریافت و پیش از نصب با کلید امضای برنامه بررسی می‌شود.",
-  "tr": "%1$s sürümü çıktı (bu %2$s). simlinkx.app'ten gelir ve yüklenmeden önce uygulamanın imza anahtarıyla denetlenir."
+  "en": "Version %1$s is out (this is %2$s). It comes from simlinkx.app or simlinkx.ir and is checked against the app's signing key before it installs.",
+  "fa": "نسخهٔ %1$s منتشر شده است (نسخهٔ فعلی: %2$s). از simlinkx.app یا simlinkx.ir دریافت و پیش از نصب با کلید امضای برنامه بررسی می‌شود.",
+  "tr": "%1$s sürümü çıktı (bu %2$s). simlinkx.app veya simlinkx.ir'den gelir ve yüklenmeden önce uygulamanın imza anahtarıyla denetlenir."
  },
  {
   "en": "SimLinkX %1$s",
@@ -490,9 +490,9 @@
   "tr": "Önce aramayı bitirin: yükleme uygulamayı yeniden başlatır."
  },
  {
-  "en": "Could not reach simlinkx.app. Check the internet connection and try again.",
-  "fa": "اتصال به simlinkx.app برقرار نشد. اینترنت را بررسی کنید و دوباره امتحان کنید.",
-  "tr": "simlinkx.app'e ulaşılamadı. İnternet bağlantısını denetleyip yeniden deneyin."
+  "en": "Could not reach simlinkx.app or simlinkx.ir. Check the internet connection and try again.",
+  "fa": "اتصال به simlinkx.app و simlinkx.ir برقرار نشد. اینترنت را بررسی کنید و دوباره امتحان کنید.",
+  "tr": "simlinkx.app ve simlinkx.ir adreslerine ulaşılamadı. İnternet bağlantısını denetleyip yeniden deneyin."
  },
  {
   "en": "No new file for this app yet. Try again later, or download it from simlinkx.app.",
@@ -950,9 +950,9 @@
   "tr": "Başka bir cihaz eşleştir"
  },
  {
-  "en": "SimLinkX %1$s · simlinkx.app",
-  "fa": "SimLinkX %1$s · simlinkx.app",
-  "tr": "SimLinkX %1$s · simlinkx.app"
+  "en": "SimLinkX %1$s · simlinkx.app · simlinkx.ir",
+  "fa": "SimLinkX %1$s · simlinkx.app · simlinkx.ir",
+  "tr": "SimLinkX %1$s · simlinkx.app · simlinkx.ir"
  },
  {
   "en": "Bluetooth is off",
@@ -1548,6 +1548,11 @@
   "en": "Official SimLinkX website",
   "fa": "وب‌سایت رسمی SimLinkX",
   "tr": "Resmi SimLinkX web sitesi"
+ },
+ {
+  "en": "Official website in Iran",
+  "fa": "وب‌سایت رسمی داخل ایران",
+  "tr": "İran içindeki resmi site"
  },
  {
   "en": "SimLinkX on Telegram",

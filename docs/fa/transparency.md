@@ -84,6 +84,12 @@ Every internet address in the SimLinkX apps (Android and iPhone):
   https://simlinkx.app/download/      the Android app's update check and download (sends nothing about you)
   https://simlinkx.app/...            these web pages (privacy, help), opened by you
 
+Only when simlinkx.app does not answer (from version 1.0.10), our official address inside Iran:
+
+  https://simlinkx.ir/api/push, /api/ring       hands the same sealed bytes on to simlinkx.app
+  https://simlinkx.ir/api/logs, /api/feedback   the same report or feedback, only when you tap Send
+  https://simlinkx.ir/download/, /...           the same update check, download and web pages
+
 Links such as Telegram or Maps open in their own app, only when you tap them.
 
 Nothing else. No analytics, no ads, no crash reporters, no third-party SDKs.
@@ -93,8 +99,8 @@ Nothing else. No analytics, no ads, no crash reporters, no third-party SDKs.
 
 ## ‏خودتان بررسی کنید
 
-- **‏آیفون:** تنظیمات › Privacy & Security › App Privacy Report همهٔ دامنه‌هایی را که SimLinkX به آن وصل می‌شود نشان می‌دهد: فقط simlinkx.app و اپل.
-- **‏اندروید:** هر اپ مانیتور شبکه (مثلاً PCAPdroid) همین را نشان می‌دهد: فقط simlinkx.app، و فقط برای همان کارهای فهرست بالا.
+- **‏آیفون:** تنظیمات › Privacy & Security › App Privacy Report همهٔ دامنه‌هایی را که SimLinkX به آن وصل می‌شود نشان می‌دهد: فقط simlinkx.app، وقتی جواب ندهد simlinkx.ir، و اپل.
+- **‏اندروید:** هر اپ مانیتور شبکه (مثلاً PCAPdroid) همین را نشان می‌دهد: فقط دو آدرس خودمان، simlinkx.app و simlinkx.ir، و فقط برای همان کارهای فهرست بالا.
 - **‏آزمایش بدون اینترنت:** هر دو گوشی را به یک وای‌فای بدون اینترنت وصل کنید: تماس، صدا و پیامک همچنان کار می‌کند. هیچ چیزی به ما نیاز ندارد.
 
 ## ‏بازبینی مستقل

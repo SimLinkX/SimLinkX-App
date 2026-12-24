@@ -4,6 +4,8 @@
 <p align="center"><a href="https://simlinkx.app/">Website</a> · <a href="https://github.com/SimLinkX/SimLinkX-App/releases/latest">Download for Android</a> · <a href="https://testflight.apple.com/join/TDsTpPAN">iPhone beta</a> · <a href="https://t.me/simlinkx">Telegram</a></p>
 <p align="center"><img src="docs/images/film/hero-en.svg" alt="A call reaches the Android phone, rings on the iPhone and the Apple Watch, and is answered on the iPhone" width="720"></p>
 
+<p align="center">Official addresses: <a href="https://simlinkx.app/">simlinkx.app</a> (main) · simlinkx.ir (inside Iran, being activated)</p>
+
 Calls and texts of the SIM in your Android phone ring and arrive on your iPhone. The two phones talk to each other directly, encrypted, over the hotspot, your Wi-Fi or Bluetooth. No root, no account, no ads, no trackers.
 
 ## New in 1.0.9
@@ -168,6 +170,12 @@ Every internet address in the SimLinkX apps (Android and iPhone):
   https://simlinkx.app/api/feedback   your feedback, only when you tap Send
   https://simlinkx.app/download/      the Android app's update check and download (sends nothing about you)
   https://simlinkx.app/...            these web pages (privacy, help), opened by you
+
+Only when simlinkx.app does not answer (from version 1.0.10), our official address inside Iran:
+
+  https://simlinkx.ir/api/push, /api/ring       hands the same sealed bytes on to simlinkx.app
+  https://simlinkx.ir/api/logs, /api/feedback   the same report or feedback, only when you tap Send
+  https://simlinkx.ir/download/, /...           the same update check, download and web pages
 
 Links such as Telegram or Maps open in their own app, only when you tap them.
 

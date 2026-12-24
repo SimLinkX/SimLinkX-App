@@ -72,6 +72,12 @@ Every internet address in the SimLinkX apps (Android and iPhone):
   https://simlinkx.app/download/      the Android app's update check and download (sends nothing about you)
   https://simlinkx.app/...            these web pages (privacy, help), opened by you
 
+Only when simlinkx.app does not answer (from version 1.0.10), our official address inside Iran:
+
+  https://simlinkx.ir/api/push, /api/ring       hands the same sealed bytes on to simlinkx.app
+  https://simlinkx.ir/api/logs, /api/feedback   the same report or feedback, only when you tap Send
+  https://simlinkx.ir/download/, /...           the same update check, download and web pages
+
 Links such as Telegram or Maps open in their own app, only when you tap them.
 
 Nothing else. No analytics, no ads, no crash reporters, no third-party SDKs.
@@ -79,8 +85,8 @@ Nothing else. No analytics, no ads, no crash reporters, no third-party SDKs.
 
 ## Check it yourself
 
-- **iPhone:** Settings › Privacy & Security › App Privacy Report shows every domain SimLinkX contacts: only simlinkx.app and Apple.
-- **Android:** Any network monitor app (for example PCAPdroid) shows the same: only simlinkx.app, and only for the uses listed above.
+- **iPhone:** Settings › Privacy & Security › App Privacy Report shows every domain SimLinkX contacts: only simlinkx.app, simlinkx.ir when that one does not answer, and Apple.
+- **Android:** Any network monitor app (for example PCAPdroid) shows the same: only our two addresses, simlinkx.app and simlinkx.ir, and only for the uses listed above.
 - **Airplane test:** Join both phones to one Wi-Fi with no internet: calls, audio and messages keep working. Nothing needs us.
 
 ## Independent review

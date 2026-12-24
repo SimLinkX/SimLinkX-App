@@ -72,6 +72,12 @@ Every internet address in the SimLinkX apps (Android and iPhone):
   https://simlinkx.app/download/      the Android app's update check and download (sends nothing about you)
   https://simlinkx.app/...            these web pages (privacy, help), opened by you
 
+Only when simlinkx.app does not answer (from version 1.0.10), our official address inside Iran:
+
+  https://simlinkx.ir/api/push, /api/ring       hands the same sealed bytes on to simlinkx.app
+  https://simlinkx.ir/api/logs, /api/feedback   the same report or feedback, only when you tap Send
+  https://simlinkx.ir/download/, /...           the same update check, download and web pages
+
 Links such as Telegram or Maps open in their own app, only when you tap them.
 
 Nothing else. No analytics, no ads, no crash reporters, no third-party SDKs.
@@ -79,8 +85,8 @@ Nothing else. No analytics, no ads, no crash reporters, no third-party SDKs.
 
 ## Kendiniz kontrol edin
 
-- **iPhone:** Ayarlar › Gizlilik ve Güvenlik › Uygulama Gizlilik Raporu, SimLinkX'in bağlandığı her alan adını gösterir: yalnızca simlinkx.app ve Apple.
-- **Android:** Herhangi bir ağ izleme uygulaması (ör. PCAPdroid) aynısını gösterir: yalnızca simlinkx.app ve yalnızca yukarıda listelenen kullanımlar için.
+- **iPhone:** Ayarlar › Gizlilik ve Güvenlik › Uygulama Gizlilik Raporu, SimLinkX'in bağlandığı her alan adını gösterir: yalnızca simlinkx.app, o yanıt vermezse simlinkx.ir ve Apple.
+- **Android:** Herhangi bir ağ izleme uygulaması (ör. PCAPdroid) aynısını gösterir: yalnızca iki adresimiz, simlinkx.app ve simlinkx.ir, ve yalnızca yukarıda listelenen kullanımlar için.
 - **İnternetsiz test:** İki telefonu internetsiz tek bir Wi-Fi'a bağlayın: aramalar, ses ve mesajlar çalışmaya devam eder. Hiçbir şey bize ihtiyaç duymaz.
 
 ## Bağımsız inceleme
