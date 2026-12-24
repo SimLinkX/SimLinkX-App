@@ -10,51 +10,58 @@
 
 Calls and texts of the SIM in your Android phone ring and arrive on your iPhone. The two phones talk to each other directly, encrypted, over the hotspot, your Wi-Fi or Bluetooth. No root, no account, no ads, no trackers.
 
-## New in 1.0.11
+## New in 1.0.12
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/back-en.svg" alt="Bluetooth is out of range and the iPhone reaches the Android phone over Wi-Fi" width="100%">
+<h3>The link holds while the phone sleeps</h3>
+New in 1.0.12: with its screen off, the Android phone no longer mistakes a quiet iPhone for a lost one. When you open the iPhone app on the same Wi-Fi, the Android phone offers Wi-Fi again within seconds.
+</td>
 <td width="50%" valign="top">
 <img src="docs/images/film/sound-en.svg" alt="The iPhone says two numbers, the other person presses them, and the iPhone confirms the voice arrives" width="100%">
 <h3>Call audio after an update</h3>
 New in 1.0.11: after an update without Wi-Fi, the Android phone now tells you at once to join Wi-Fi for about 10 seconds, so that call audio starts again. The notice goes when it runs. A download that crawls can move to our second address by itself.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="docs/images/film/fav-en.svg" alt="Favourites sit on top of Calls as large cards, and one tap calls" width="100%">
 <h3>Favourites, one tap away</h3>
 The people you call most sit on top of Calls as large photo cards. Tap one to call, and arrange them as you like.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <img src="docs/images/film/people-en.svg" alt="A finger slides over the letters and the contact list jumps along" width="100%">
 <h3>Contacts that feel at home</h3>
 Sorted by family name with letters at the side, your own SIM numbers on top, and one page per person with all their calls. You can delete contacts too.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="docs/images/film/readall-en.svg" alt="A text is opened on the iPhone and its notification leaves the Android phone" width="100%">
 <h3>Read it once</h3>
 Open a text on the iPhone and it no longer waits for you on the Android phone. You allow this once in Android's settings, with a short guide.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <img src="docs/images/film/quick-en.svg" alt="Answer is tapped on the iPhone and the caller's voice arrives right away" width="100%">
 <h3>Sooner in both directions</h3>
 After you answer, the other person hears you sooner. When Wi-Fi stalls in a call, Bluetooth takes over faster and the call stays there until Wi-Fi is good again.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="docs/images/film/speak-en.svg" alt="The speaker setting is switched on and the next call starts on the loudspeaker" width="100%">
 <h3>Start on speaker</h3>
 If you like, every call plays from the loudspeaker from its first moment. Headphones and the car keep their place.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <img src="docs/images/film/dial-en.svg" alt="The Android call screen switches between the keypad and recent calls sorted by day" width="100%">
 <h3>Every call has its time</h3>
 Calls in a row become one line with a count. The clock shows for older days as well, and the i opens the details.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="docs/images/film/getand-en.svg" alt="The app leaves simlinkx.app, downloads to the Android phone and is installed" width="100%">
 <h3>The app tells you about updates</h3>

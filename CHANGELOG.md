@@ -4,10 +4,11 @@
 
 ## English
 
-### 1.0.11
+### 1.0.12
 
-Android 1.0.11 is on the site now. On iPhone and Apple Watch, 1.0.10 comes through TestFlight once Apple has reviewed it.
+Android 1.0.12 is on the site now. On iPhone and Apple Watch, 1.0.10 comes through TestFlight once Apple has reviewed it.
 
+- **The link holds while the phone sleeps.** New in 1.0.12: with its screen off, the Android phone no longer mistakes a quiet iPhone for a lost one. When you open the iPhone app on the same Wi-Fi, the Android phone offers Wi-Fi again within seconds.
 - **Call audio after an update.** New in 1.0.11: after an update without Wi-Fi, the Android phone now tells you at once to join Wi-Fi for about 10 seconds, so that call audio starts again. The notice goes when it runs. A download that crawls can move to our second address by itself.
 - **Favourites, one tap away.** The people you call most sit on top of Calls as large photo cards. Tap one to call, and arrange them as you like.
 - **Contacts that feel at home.** Sorted by family name with letters at the side, your own SIM numbers on top, and one page per person with all their calls. You can delete contacts too.
@@ -99,10 +100,11 @@ Android 1.0.11 is on the site now. On iPhone and Apple Watch, 1.0.10 comes throu
 
 <div dir="rtl">
 
-### ‏1.0.11
+### ‏1.0.12
 
-‏اندروید 1.0.11 همین حالا روی سایت است. نسخهٔ آیفون و اپل واچ بعد از بررسی اپل از راه TestFlight می‌رسد.
+‏اندروید 1.0.12 همین حالا روی سایت است. نسخهٔ آیفون و اپل واچ بعد از بررسی اپل از راه TestFlight می‌رسد.
 
+- **‏اتصال با صفحهٔ خاموش می‌ماند.** تازه در 1.0.12: گوشی اندروید با صفحهٔ خاموش، دیگر آیفون ساکت را با آیفون قطع‌شده اشتباه نمی‌گیرد. وقتی اپ آیفون را روی همان وای‌فای باز کنید، اندروید چند ثانیه‌ای دوباره وای‌فای را پیشنهاد می‌دهد.
 - **‏صدای تماس بعد از آپدیت.** تازه در 1.0.11: اگر بدون وای‌فای آپدیت کنید، گوشی اندروید همان لحظه می‌گوید حدود ۱۰ ثانیه به وای‌فای وصل شوید تا صدای تماس دوباره شروع شود. وقتی شروع شد، اعلان می‌رود. دانلود خیلی کند هم می‌تواند خودش به آدرس دوم ما برود.
 - **‏موردعلاقه‌ها، با یک لمس.** کسانی که بیشتر به آن‌ها زنگ می‌زنید با عکس بزرگ بالای تماس‌ها هستند. بزنید تا زنگ بخورد و هر طور خواستید مرتبشان کنید.
 - **‏مخاطبین، آشنا و مرتب.** به ترتیب نام خانوادگی با حروف کنار صفحه، شماره‌های خودتان بالای لیست، و برای هر نفر یک صفحه با همهٔ تماس‌هایش. حذف مخاطب هم اضافه شد.
@@ -194,10 +196,11 @@ Android 1.0.11 is on the site now. On iPhone and Apple Watch, 1.0.10 comes throu
 
 ## Türkçe
 
-### 1.0.11
+### 1.0.12
 
-Android 1.0.11 şimdi sitede. iPhone ve Apple Watch sürümü, Apple incelemesinden sonra TestFlight ile gelir.
+Android 1.0.12 şimdi sitede. iPhone ve Apple Watch sürümü, Apple incelemesinden sonra TestFlight ile gelir.
 
+- **Ekran kapalıyken bağlantı sürer.** 1.0.12 ile yeni: Android telefon ekranı kapalıyken sessiz bir iPhone'u artık kopmuş sanmaz. Aynı Wi-Fi'de iPhone uygulamasını açtığınızda Android telefon saniyeler içinde Wi-Fi'yi yeniden önerir.
 - **Güncellemeden sonra arama sesi.** 1.0.11 ile yeni: Wi-Fi olmadan güncellerseniz Android telefon, arama sesi yeniden başlasın diye yaklaşık 10 saniye Wi-Fi'ye bağlanmanızı hemen söyler. Ses başlayınca bildirim gider. Çok yavaş kalan indirme kendiliğinden ikinci adresimize geçebilir.
 - **Favoriler tek dokunuşta.** En çok aradığınız kişiler büyük fotoğraf kartlarıyla Aramalar'ın üstünde. Aramak için dokunun, dilediğiniz gibi sıralayın.
 - **Tanıdık bir kişi listesi.** Soyadına göre sıralı, yanda harfler, üstte kendi SIM numaralarınız ve her kişi için tüm aramalarıyla tek sayfa. Artık kişi de silebilirsiniz.
