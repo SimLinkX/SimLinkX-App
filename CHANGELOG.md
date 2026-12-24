@@ -4,9 +4,19 @@
 
 ## English
 
-### 1.0.9
+### 1.0.10
 
-On the site for Android now. On iPhone and Apple Watch, 1.0.9 comes through TestFlight once Apple has reviewed it.
+On the site for Android now. On iPhone and Apple Watch, 1.0.10 comes through TestFlight once Apple has reviewed it.
+
+- **Favourites, one tap away.** The people you call most sit on top of Calls as large photo cards. Tap one to call, and arrange them as you like.
+- **Contacts that feel at home.** Sorted by family name with letters at the side, your own SIM numbers on top, and one page per person with all their calls. You can delete contacts too.
+- **Read it once.** Open a text on the iPhone and it no longer waits for you on the Android phone. You allow this once in Android's settings, with a short guide.
+- **Sooner in both directions.** After you answer, the other person hears you sooner. When Wi-Fi stalls in a call, Bluetooth takes over faster and the call stays there until Wi-Fi is good again.
+- **Start on speaker.** If you like, every call plays from the loudspeaker from its first moment. Headphones and the car keep their place.
+- **Every call has its time.** Calls in a row become one line with a count. The clock shows for older days as well, and the i opens the details.
+- **The app tells you about updates.** The Android app looks for a new version three times a day. If there is one, a card on its home screen and a notification stay until you update. One switch turns the check off.
+
+### 1.0.9 (2026-12-23)
 
 - **Works with Bluetooth off.** On the Android phone's hotspot or the same Wi-Fi, the iPhone now connects even when its Bluetooth is switched off.
 - **The call stays on your watch.** After you answer on the Apple Watch, the caller, the call time and a red End button stay on its screen until the call is over. New, and still being tested.
@@ -88,9 +98,19 @@ On the site for Android now. On iPhone and Apple Watch, 1.0.9 comes through Test
 
 <div dir="rtl">
 
-### ‏1.0.9
+### ‏1.0.10
 
 ‏نسخهٔ اندروید همین حالا روی سایت است. نسخهٔ آیفون و اپل واچ بعد از بررسی اپل از راه TestFlight می‌رسد.
+
+- **‏موردعلاقه‌ها، با یک لمس.** کسانی که بیشتر به آن‌ها زنگ می‌زنید با عکس بزرگ بالای تماس‌ها هستند. بزنید تا زنگ بخورد و هر طور خواستید مرتبشان کنید.
+- **‏مخاطبین، آشنا و مرتب.** به ترتیب نام خانوادگی با حروف کنار صفحه، شماره‌های خودتان بالای لیست، و برای هر نفر یک صفحه با همهٔ تماس‌هایش. حذف مخاطب هم اضافه شد.
+- **‏یک بار بخوانید، کافی است.** پیامک را روی آیفون باز کنید تا دیگر روی گوشی اندروید منتظرتان نماند. اجازه‌اش را یک بار در تنظیمات اندروید می‌دهید و راهنمای کوتاهش داخل اپ است.
+- **‏صدا زودتر، از هر دو طرف.** بعد از جواب دادن، صدای شما زودتر به طرف مقابل می‌رسد. اگر وای‌فای وسط تماس گیر کند، بلوتوث سریع‌تر جایش را می‌گیرد و تا خوب شدن وای‌فای همان‌جا می‌ماند.
+- **‏شروع با بلندگو.** اگر بخواهید، صدای هر تماس از همان لحظهٔ اول از بلندگو پخش می‌شود. هدفون و ماشین سر جای خودشان می‌مانند.
+- **‏هر تماس با ساعتش.** تماس‌های پشت سر هم یک ردیف با تعداد می‌شوند. ساعت تماس برای روزهای قبل هم هست و با زدن علامت i جزئیات باز می‌شود.
+- **‏خبر آپدیت، خودکار.** اپ اندروید روزی ۳ بار دنبال نسخهٔ جدید می‌گردد. اگر باشد، یک کارت در صفحهٔ اصلی و یک اعلان می‌مانند تا به‌روز کنید. با یک کلید خاموش می‌شود.
+
+### ‏1.0.9 (2026-12-23)
 
 - **‏حتی با بلوتوث خاموش.** روی هات‌اسپات گوشی اندروید یا وای‌فای مشترک، آیفون حالا حتی وقتی بلوتوثش خاموش است وصل می‌شود.
 - **‏تماس روی ساعت می‌ماند.** وقتی با اپل واچ جواب می‌دهید، نام تماس‌گیرنده، زمان مکالمه و دکمهٔ قرمز قطع تا آخر تماس روی صفحهٔ ساعت می‌ماند. تازه است و هنوز آزمایش می‌شود.
@@ -172,9 +192,19 @@ On the site for Android now. On iPhone and Apple Watch, 1.0.9 comes through Test
 
 ## Türkçe
 
-### 1.0.9
+### 1.0.10
 
 Android sürümü şimdi sitede. iPhone ve Apple Watch sürümü, Apple incelemesinden sonra TestFlight ile gelir.
+
+- **Favoriler tek dokunuşta.** En çok aradığınız kişiler büyük fotoğraf kartlarıyla Aramalar'ın üstünde. Aramak için dokunun, dilediğiniz gibi sıralayın.
+- **Tanıdık bir kişi listesi.** Soyadına göre sıralı, yanda harfler, üstte kendi SIM numaralarınız ve her kişi için tüm aramalarıyla tek sayfa. Artık kişi de silebilirsiniz.
+- **Bir kez okuyun, yeter.** Mesajı iPhone'da açın; Android telefonda artık sizi beklemez. İzni Android ayarlarında bir kez verirsiniz, kısa rehberi uygulamada.
+- **Ses iki yönde de daha çabuk.** Yanıtladıktan sonra karşı taraf sizi daha çabuk duyar. Aramada Wi-Fi takılırsa Bluetooth daha hızlı devralır ve Wi-Fi düzelene kadar arama orada kalır.
+- **Hoparlörle başlayın.** İsterseniz her aramanın sesi ilk andan itibaren hoparlörden gelir. Kulaklık ve araç yerinde kalır.
+- **Her aramanın saati.** Art arda aramalar sayısıyla tek satır olur. Önceki günlerde de saat görünür, i simgesi ayrıntıları açar.
+- **Güncellemeyi uygulama haber verir.** Android uygulaması günde 3 kez yeni sürüm arar. Varsa ana ekrandaki kart ve bildirim siz güncelleyene kadar kalır. Tek anahtarla kapatılır.
+
+### 1.0.9 (2026-12-23)
 
 - **Bluetooth kapalıyken de çalışır.** Android telefonun erişim noktasında veya ortak Wi-Fi'de iPhone, Bluetooth'u kapalı olsa bile artık bağlanır.
 - **Arama saatinizde kalır.** Apple Watch'ta yanıtladıktan sonra arayan, süre ve kırmızı Bitir düğmesi arama bitene kadar ekranda kalır. Yenidir, hâlâ test ediliyor.

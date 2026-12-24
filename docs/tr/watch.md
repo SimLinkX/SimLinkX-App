@@ -29,4 +29,4 @@
 
 Saat yalnızca kendi iPhone'unuzla, Apple'ın şifreli saat bağlantısı üzerinden konuşur. Aramalar için şeffaflık sayfasında anlatılan mühürlü sinyalleri de kullanır.
 
-> Arama ekranının arama bitene kadar saatte kalması 1.0.9 ile yenidir ve hâlâ test ediliyor. Sizde nasıl çalıştığını bize yazın.
+> Arama ekranı, arama bitene kadar saatte kalabilir. Sizde nasıl çalıştığını bize yazın.

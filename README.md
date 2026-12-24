@@ -4,47 +4,56 @@
 <p align="center"><a href="https://simlinkx.app/">Website</a> · <a href="https://github.com/SimLinkX/SimLinkX-App/releases/latest">Download for Android</a> · <a href="https://testflight.apple.com/join/TDsTpPAN">iPhone beta</a> · <a href="https://t.me/simlinkx">Telegram</a></p>
 <p align="center"><img src="docs/images/film/hero-en.svg" alt="A call reaches the Android phone, rings on the iPhone and the Apple Watch, and is answered on the iPhone" width="720"></p>
 
+<p align="center"><a href="https://simlinkx.app/video/"><img src="docs/images/intro.jpg" width="260" alt="Play the introduction video (52 seconds, in Persian)"></a><br>▶ <b><a href="https://simlinkx.app/video/">Watch the intro video</a></b> (52 seconds, in Persian) · <a href="https://simlinkx.app/fa/video/">ویدیوی معرفی</a> · <a href="https://simlinkx.app/tr/video/">Tanıtım videosu</a></p>
+
 <p align="center">Official addresses: <a href="https://simlinkx.app/">simlinkx.app</a> (main) · simlinkx.ir (inside Iran)</p>
 
 Calls and texts of the SIM in your Android phone ring and arrive on your iPhone. The two phones talk to each other directly, encrypted, over the hotspot, your Wi-Fi or Bluetooth. No root, no account, no ads, no trackers.
 
-## New in 1.0.9
+## New in 1.0.10
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/back-en.svg" alt="Bluetooth is out of range and the iPhone reaches the Android phone over Wi-Fi" width="100%">
-<h3>Works with Bluetooth off</h3>
-On the Android phone's hotspot or the same Wi-Fi, the iPhone now connects even when its Bluetooth is switched off.
+<img src="docs/images/film/fav-en.svg" alt="Favourites sit on top of Calls as large cards, and one tap calls" width="100%">
+<h3>Favourites, one tap away</h3>
+The people you call most sit on top of Calls as large photo cards. Tap one to call, and arrange them as you like.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/wkeep-en.svg" alt="A call answered on the Apple Watch keeps its time and a red End button on the watch" width="100%">
-<h3>The call stays on your watch</h3>
-After you answer on the Apple Watch, the caller, the call time and a red End button stay on its screen until the call is over. New, and still being tested.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="docs/images/film/answer-en.svg" alt="Tapping Answer on the watch connects the call on the iPhone" width="100%">
-<h3>Rings sooner, stops sooner</h3>
-The Android phone announces a call earlier, so the iPhone and the watch can start ringing sooner. The watch also goes quiet faster once you answer.
-</td>
-<td width="50%" valign="top">
-<img src="docs/images/film/decl-en.svg" alt="A call is declined and a ready-made text is sent to the caller" width="100%">
-<h3>Decline with a text, in plain sight</h3>
-Decline a call and SimLinkX offers your ready-made texts right away. One tap sends one to the caller.
+<img src="docs/images/film/people-en.svg" alt="A finger slides over the letters and the contact list jumps along" width="100%">
+<h3>Contacts that feel at home</h3>
+Sorted by family name with letters at the side, your own SIM numbers on top, and one page per person with all their calls. You can delete contacts too.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/health-en.svg" alt="The health check ticks off each part, one is fixed with a tap, and everything is ready" width="100%">
-<h3>Android tells you why</h3>
-If call sound has stopped, the home screen says why and how to start it. Before an update it warns you when Wi-Fi is missing.
+<img src="docs/images/film/readall-en.svg" alt="A text is opened on the iPhone and its notification leaves the Android phone" width="100%">
+<h3>Read it once</h3>
+Open a text on the iPhone and it no longer waits for you on the Android phone. You allow this once in Android's settings, with a short guide.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/la2-en.svg" alt="Tap Send logs: Scroll to Help us improve and tap Send logs. The report is ready in up to half a minute." width="100%">
-<h3>Help tune your phone</h3>
-Find your phone among hundreds of models on this site, and send us its logs with a guide that shows every step.
+<img src="docs/images/film/quick-en.svg" alt="Answer is tapped on the iPhone and the caller's voice arrives right away" width="100%">
+<h3>Sooner in both directions</h3>
+After you answer, the other person hears you sooner. When Wi-Fi stalls in a call, Bluetooth takes over faster and the call stays there until Wi-Fi is good again.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/speak-en.svg" alt="The speaker setting is switched on and the next call starts on the loudspeaker" width="100%">
+<h3>Start on speaker</h3>
+If you like, every call plays from the loudspeaker from its first moment. Headphones and the car keep their place.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/dial-en.svg" alt="The Android call screen switches between the keypad and recent calls sorted by day" width="100%">
+<h3>Every call has its time</h3>
+Calls in a row become one line with a count. The clock shows for older days as well, and the i opens the details.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/getand-en.svg" alt="The app leaves simlinkx.app, downloads to the Android phone and is installed" width="100%">
+<h3>The app tells you about updates</h3>
+The Android app looks for a new version three times a day. If there is one, a card on its home screen and a notification stay until you update. One switch turns the check off.
 </td>
 </tr>
 </table>
@@ -168,7 +177,7 @@ Every internet address in the SimLinkX apps (Android and iPhone):
   https://simlinkx.app/api/ring       answer, decline and end of a call for the Apple Watch (sealed, while it rings)
   https://simlinkx.app/api/logs       a problem report, only when you tap Send
   https://simlinkx.app/api/feedback   your feedback, only when you tap Send
-  https://simlinkx.app/download/      the Android app's update check and download (sends nothing about you)
+  https://simlinkx.app/download/      the Android app's update check (three times a day, can be turned off) and download (sends nothing about you)
   https://simlinkx.app/...            these web pages (privacy, help), opened by you
 
 Only when simlinkx.app does not answer (from version 1.0.10), our official address inside Iran:

@@ -56,7 +56,7 @@
  },
  {
   "en": "Not paired. Open SimLinkX to pair.",
-  "fa": "جفت نشده است. برای جفت کردن SimLinkX را باز کنید.",
+  "fa": "جفت نشده است. برای جفت‌سازی SimLinkX را باز کنید.",
   "tr": "Eşleştirilmedi. Eşleştirmek için SimLinkX'ı açın."
  },
  {
@@ -101,12 +101,12 @@
  },
  {
   "en": "Pair iPhone",
-  "fa": "جفت کردن آیفون",
+  "fa": "جفت‌سازی آیفون",
   "tr": "iPhone'u eşleştir"
  },
  {
   "en": "On the iPhone, open the Camera, point it at this code and tap Open in SimLinkX (or in SimLinkX: Link › Pair with Android phone). Allow Bluetooth when the iPhone asks. The code works once and expires in 5 minutes.",
-  "fa": "روی آیفون دوربین را باز کنید، آن را به سمت این کد بگیرید و «باز کردن در SimLinkX» را بزنید (یا در SimLinkX: پیوند › جفت کردن با گوشی اندروید). وقتی آیفون پرسید بلوتوث را مجاز کنید. کد یک بار کار می‌کند و پس از ۵ دقیقه منقضی می‌شود.",
+  "fa": "روی آیفون دوربین را باز کنید، آن را به سمت این کد بگیرید و «باز کردن در SimLinkX» را بزنید (یا در SimLinkX: پیوند › جفت‌سازی با گوشی اندروید). وقتی آیفون پرسید بلوتوث را مجاز کنید. کد یک بار کار می‌کند و پس از ۵ دقیقه منقضی می‌شود.",
   "tr": "iPhone'da Kamera'yı açın, bu koda tutun ve SimLinkX'da Aç'a dokunun (veya SimLinkX'da: Bağlantı › Android telefonla eşleştir). iPhone sorduğunda Bluetooth'a izin verin. Kod bir kez çalışır ve 5 dakikada geçersiz olur."
  },
  {
@@ -146,7 +146,7 @@
  },
  {
   "en": "Next: tap Pair iPhone below and scan the code with the iPhone.",
-  "fa": "بعد: «جفت کردن آیفون» را در پایین بزنید و کد را با آیفون اسکن کنید.",
+  "fa": "بعد: «جفت‌سازی آیفون» را در پایین بزنید و کد را با آیفون اسکن کنید.",
   "tr": "Sıradaki adım: iPhone'u eşleştir'e dokunun ve kodu iPhone ile tarayın."
  },
  {
@@ -161,7 +161,7 @@
  },
  {
   "en": "Code for SimLinkX: in SimLinkX open Link › Pair with Android phone and scan it there (the Camera app cannot open this one).",
-  "fa": "کد برای SimLinkX ۱.۱: در SimLinkX به «پیوند» › «جفت کردن با گوشی اندروید» بروید و همان‌جا اسکن کنید (برنامهٔ دوربین این کد را باز نمی‌کند).",
+  "fa": "کد برای SimLinkX ۱.۱: در SimLinkX به «پیوند» › «جفت‌سازی با گوشی اندروید» بروید و همان‌جا اسکن کنید (برنامهٔ دوربین این کد را باز نمی‌کند).",
   "tr": "SimLinkX için kod: SimLinkX'da Bağlantı › Android telefonla eşleştir'i açın ve orada tarayın (Kamera uygulaması bu kodu açamaz)."
  },
  {
@@ -191,7 +191,7 @@
  },
  {
   "en": "Pair",
-  "fa": "جفت کردن",
+  "fa": "جفت‌سازی",
   "tr": "Eşleştir"
  },
  {
@@ -246,8 +246,13 @@
  },
  {
   "en": "No call audio: turn on Wi-Fi on this phone for a moment",
-  "fa": "صدای تماس نیست: Wi-Fi این گوشی را چند لحظه روشن کنید",
+  "fa": "صدای تماس نیست: وای‌فای این گوشی را چند لحظه روشن کنید",
   "tr": "Arama sesi yok: bu telefonda Wi-Fi'ı kısa bir süre açın"
+ },
+ {
+  "en": "Call audio needs Wi-Fi to start again. A few seconds are enough.",
+  "fa": "صدای تماس برای شروع دوباره وای‌فای می‌خواهد. چند ثانیه کافی است.",
+  "tr": "Arama sesinin yeniden başlaması için Wi-Fi gerekir. Birkaç saniye yeter."
  },
  {
   "en": "Call in progress",
@@ -423,16 +428,6 @@
   "en": "Install the update",
   "fa": "نصب به‌روزرسانی",
   "tr": "Güncellemeyi yükle"
- },
- {
-  "en": "Check once a day",
-  "fa": "بررسی روزی یک بار",
-  "tr": "Günde bir kez denetle"
- },
- {
-  "en": "Stop the daily check",
-  "fa": "توقف بررسی روزانه",
-  "tr": "Günlük denetimi durdur"
  },
  {
   "en": "Checking for the latest version…",
@@ -776,7 +771,7 @@
  },
  {
   "en": "Once, on Wi-Fi. Tap Start: Developer options opens and SimLinkX shows a notification. Turn on Wireless debugging, tap Pair device with pairing code, and type the 6-digit code into SimLinkX's notification.",
-  "fa": "یک بار و روی وای‌فای. «شروع» را بزنید: گزینه‌های برنامه‌نویس باز می‌شود و SimLinkX یک اعلان نشان می‌دهد. Wireless debugging را روشن کنید، Pair device with pairing code را بزنید و کد شش‌رقمی را در اعلان SimLinkX بنویسید.",
+  "fa": "یک بار و روی وای‌فای. «شروع» را بزنید: گزینه‌های برنامه‌نویس باز می‌شود و SimLinkX یک اعلان نشان می‌دهد. اشکال‌زدایی بی‌سیم را روشن کنید، Pair device with pairing code را بزنید و کد شش‌رقمی را در اعلان SimLinkX بنویسید.",
   "tr": "Bir kez, Wi-Fi'dayken. Başlat'a dokunun: Geliştirici seçenekleri açılır ve SimLinkX bir bildirim gösterir. Kablosuz hata ayıklamayı açın, Eşleştirme kodu ile cihazı eşleştir'e dokunun ve 6 haneli kodu SimLinkX'ın bildirimine yazın."
  },
  {
@@ -941,12 +936,12 @@
  },
  {
   "en": "Pair your iPhone",
-  "fa": "جفت کردن آیفون",
+  "fa": "جفت‌سازی آیفون",
   "tr": "iPhone'unuzu eşleştirin"
  },
  {
   "en": "Pair another device",
-  "fa": "جفت کردن دستگاه دیگر",
+  "fa": "جفت‌سازی دستگاه دیگر",
   "tr": "Başka bir cihaz eşleştir"
  },
  {
@@ -996,7 +991,7 @@
  },
  {
   "en": "Pair a device",
-  "fa": "جفت کردن دستگاه",
+  "fa": "جفت‌سازی دستگاه",
   "tr": "Cihaz eşleştir"
  },
  {
@@ -1095,9 +1090,14 @@
   "tr": "Güncellemeler"
  },
  {
-  "en": "Check for updates once a day",
-  "fa": "بررسی روزانهٔ به‌روزرسانی",
-  "tr": "Güncellemeleri günde bir kez denetle"
+  "en": "Check for updates automatically",
+  "fa": "بررسی خودکار به‌روزرسانی",
+  "tr": "Güncellemeleri otomatik denetle"
+ },
+ {
+  "en": "Three times a day SimLinkX looks on simlinkx.app for a new version. If there is one, it reminds you here and with a notification until you update. Nothing about you is sent, and nothing is downloaded or installed until you tap.",
+  "fa": "SimLinkX روزی ۳ بار در simlinkx.app دنبال نسخهٔ تازه می‌گردد. اگر باشد، تا وقتی به‌روز کنید داخل اپ و با اعلان یادآوری می‌کند. چیزی دربارهٔ شما فرستاده نمی‌شود و تا نزنید، چیزی دانلود یا نصب نمی‌شود.",
+  "tr": "SimLinkX günde 3 kez simlinkx.app'te yeni sürüm arar. Varsa güncelleyene kadar uygulamada ve bildirimle hatırlatır. Sizinle ilgili hiçbir şey gönderilmez; siz dokunmadan hiçbir şey indirilmez veya yüklenmez."
  },
  {
   "en": "Help and diagnostics",
@@ -1111,7 +1111,7 @@
  },
  {
   "en": "Pair again",
-  "fa": "جفت کردن دوباره",
+  "fa": "جفت‌سازی دوباره",
   "tr": "Yeniden eşleştir"
  },
  {
@@ -1411,7 +1411,7 @@
  },
  {
   "en": "Debugging is never turned on without you. No account, no analytics.",
-  "fa": "دیباگ هیچ‌وقت بدون اجازهٔ شما روشن نمی‌شود. بدون حساب، بدون آمارگیری.",
+  "fa": "اشکال‌زدایی هیچ‌وقت بدون اجازهٔ شما روشن نمی‌شود. بدون حساب، بدون آمارگیری.",
   "tr": "Hata ayıklama sizsiz asla açılmaz. Hesap yok, analiz yok."
  },
  {
@@ -1630,9 +1630,19 @@
   "tr": "SimLinkX Şeffaflığı"
  },
  {
-  "en": "New version available. Tap to download.",
-  "fa": "نسخهٔ جدید آماده است. برای دانلود لمس کنید.",
-  "tr": "Yeni sürüm hazır. İndirmek için dokunun."
+  "en": "A new version is ready. Tap to update SimLinkX.",
+  "fa": "نسخهٔ تازه آماده است. برای به‌روز کردن SimLinkX بزنید.",
+  "tr": "Yeni sürüm hazır. SimLinkX'i güncellemek için dokunun."
+ },
+ {
+  "en": "A new version is out: %1$s",
+  "fa": "نسخهٔ جدید آمده است: %1$s",
+  "tr": "Yeni sürüm çıktı: %1$s"
+ },
+ {
+  "en": "Update SimLinkX to get the latest fixes and features.",
+  "fa": "SimLinkX را به‌روز کنید تا آخرین اصلاح‌ها و قابلیت‌ها را داشته باشید.",
+  "tr": "En son düzeltmeler ve özellikler için SimLinkX'i güncelleyin."
  },
  {
   "en": "Enable notifications for update alerts",
@@ -1933,5 +1943,60 @@
   "en": "Allow alarms and reminders, or a scheduled text can go out late.",
   "fa": "اجازهٔ «زنگ‌ها و یادآورها» را بدهید، وگرنه پیامک ممکن است دیر فرستاده شود.",
   "tr": "Alarm ve hatırlatıcılara izin verin, yoksa zamanlanmış mesaj geç gidebilir."
+ },
+ {
+  "en": "Notification access",
+  "fa": "دسترسی به اعلان‌ها",
+  "tr": "Bildirim erişimi"
+ },
+ {
+  "en": "Clear texts you read on the iPhone",
+  "fa": "پاک شدن پیامک‌های خوانده‌شده در آیفون",
+  "tr": "iPhone'da okunan mesajları temizle"
+ },
+ {
+  "en": "With Android's Notification access, a text you open on the iPhone also disappears from this phone's notifications and counts as read in its messaging app. SimLinkX looks only at the messaging app's notification of that conversation. It keeps nothing and sends nothing.",
+  "fa": "با «دسترسی به اعلان‌ها»، پیامکی که در آیفون باز می‌کنید از اعلان‌های این گوشی هم می‌رود و در برنامهٔ پیامک خوانده‌شده حساب می‌شود. SimLinkX فقط اعلان برنامهٔ پیامک را برای همان گفت‌وگو می‌بیند. چیزی نگه نمی‌دارد و چیزی نمی‌فرستد.",
+  "tr": "Android'in Bildirim erişimi ile iPhone'da açtığınız mesaj bu telefonun bildirimlerinden de kalkar ve mesajlaşma uygulamasında okundu sayılır. SimLinkX yalnızca o sohbetin mesaj bildirimine bakar. Hiçbir şey saklamaz, hiçbir şey göndermez."
+ },
+ {
+  "en": "You can also do this later: Settings › Calls on this phone.",
+  "fa": "بعداً هم می‌توانید انجامش دهید: تنظیمات › تماس‌ها روی این گوشی.",
+  "tr": "Bunu sonra da yapabilirsiniz: Ayarlar › Bu telefondaki aramalar."
+ },
+ {
+  "en": "1. Tap Open settings.\\n2. Choose SimLinkX in the list, if a list opens.\\n3. Turn on “Allow notification access” and confirm.\\n4. Come back to SimLinkX.",
+  "fa": "۱. «باز کردن تنظیمات» را بزنید.\\n۲. اگر فهرستی باز شد، SimLinkX را انتخاب کنید.\\n۳. اجازهٔ دسترسی به اعلان‌ها را روشن و تأیید کنید.\\n۴. به SimLinkX برگردید.",
+  "tr": "1. Ayarları aç'a dokunun.\\n2. Bir liste açılırsa SimLinkX'i seçin.\\n3. Bildirim erişimi iznini açın ve onaylayın.\\n4. SimLinkX'e geri dönün."
+ },
+ {
+  "en": "If Android says “Restricted setting” (it does for apps installed from a website): tap App info, then the ⋮ menu at the top, then “Allow restricted settings”. After that, repeat the steps above.",
+  "fa": "اگر اندروید گفت «تنظیم محدودشده» (برای برنامه‌هایی که از سایت نصب می‌شوند): «اطلاعات برنامه» را بزنید، بعد منوی ⋮ در بالای صفحه و بعد «مجاز کردن تنظیمات محدودشده». سپس مراحل بالا را تکرار کنید.",
+  "tr": "Android “Kısıtlanmış ayar” derse (web sitesinden yüklenen uygulamalarda olur): Uygulama bilgisi'ne, sonra üstteki ⋮ menüsüne, sonra “Kısıtlanmış ayarlara izin ver” seçeneğine dokunun. Ardından yukarıdaki adımları tekrarlayın."
+ },
+ {
+  "en": "App info",
+  "fa": "اطلاعات برنامه",
+  "tr": "Uygulama bilgisi"
+ },
+ {
+  "en": "Off: texts read on the iPhone stay unread on this phone.",
+  "fa": "خاموش: پیامک‌هایی که در آیفون می‌خوانید در این گوشی خوانده‌نشده می‌مانند.",
+  "tr": "Kapalı: iPhone'da okunan mesajlar bu telefonda okunmamış kalır."
+ },
+ {
+  "en": "Show status on the lock screen",
+  "fa": "نمایش وضعیت در صفحهٔ قفل",
+  "tr": "Durumu kilit ekranında göster"
+ },
+ {
+  "en": "This notification shows whether SimLinkX is connected to the iPhone. If you turn this off, it is hidden from the lock screen only; calls, texts and the connection work as before. It stays in the notification shade, because Android requires it for an app that runs all the time.",
+  "fa": "این اعلان نشان می‌دهد SimLinkX به آیفون وصل است یا نه. اگر خاموشش کنید، فقط از صفحهٔ قفل پنهان می‌شود؛ تماس‌ها، پیامک‌ها و اتصال مثل قبل کار می‌کنند. در نوار اعلان‌ها می‌ماند، چون اندروید آن را برای برنامه‌ای که همیشه روشن است لازم می‌داند.",
+  "tr": "Bu bildirim SimLinkX'in iPhone'a bağlı olup olmadığını gösterir. Kapatırsanız yalnızca kilit ekranından gizlenir; aramalar, mesajlar ve bağlantı eskisi gibi çalışır. Bildirim panelinde kalır, çünkü Android sürekli çalışan bir uygulama için bunu zorunlu tutar."
+ },
+ {
+  "en": "SimLinkX on Instagram",
+  "fa": "SimLinkX در اینستاگرام",
+  "tr": "Instagram'da SimLinkX"
  }
 ]

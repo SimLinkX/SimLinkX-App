@@ -69,7 +69,7 @@ Every internet address in the SimLinkX apps (Android and iPhone):
   https://simlinkx.app/api/ring       answer, decline and end of a call for the Apple Watch (sealed, while it rings)
   https://simlinkx.app/api/logs       a problem report, only when you tap Send
   https://simlinkx.app/api/feedback   your feedback, only when you tap Send
-  https://simlinkx.app/download/      the Android app's update check and download (sends nothing about you)
+  https://simlinkx.app/download/      the Android app's update check (three times a day, can be turned off) and download (sends nothing about you)
   https://simlinkx.app/...            these web pages (privacy, help), opened by you
 
 Only when simlinkx.app does not answer (from version 1.0.10), our official address inside Iran:

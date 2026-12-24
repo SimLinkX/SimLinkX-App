@@ -29,4 +29,4 @@ Optional. Needs watchOS 10 or later and SimLinkX on the paired iPhone.
 
 The watch talks only to your own iPhone, over Apple's encrypted watch link. For calls it also uses the sealed signals described in the transparency page.
 
-> The call screen that stays on the watch until the call is over is new in 1.0.9 and still being tested. Tell us how it works for you.
+> The call screen can stay on the watch until the call is over. Tell us how it works for you.

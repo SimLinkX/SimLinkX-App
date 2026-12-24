@@ -20,6 +20,11 @@
   "tr": "%lld Seçildi"
  },
  {
+  "en": "%lld calls",
+  "fa": "%lld تماس",
+  "tr": "%lld arama"
+ },
+ {
   "en": "%lld contacts from the Android phone in the SimLinkX group",
   "fa": "%lld مخاطب از گوشی اندرویدی در گروه SimLinkX",
   "tr": "SimLinkX grubunda Android telefondan %lld kişi"
@@ -75,6 +80,11 @@
   "tr": "Ekle"
  },
  {
+  "en": "Add a favourite",
+  "fa": "افزودن به موردعلاقه‌ها",
+  "tr": "Favori ekle"
+ },
+ {
   "en": "Add email",
   "fa": "افزودن ایمیل",
   "tr": "E-posta ekle"
@@ -85,9 +95,19 @@
   "tr": "Telefon ekle"
  },
  {
+  "en": "Add the number",
+  "fa": "افزودن شماره",
+  "tr": "Numarayı ekle"
+ },
+ {
   "en": "Add to Favourites",
-  "fa": "افزودن به علاقه‌مندی‌ها",
+  "fa": "افزودن به موردعلاقه‌ها",
   "tr": "Favorilere Ekle"
+ },
+ {
+  "en": "Add to existing contact",
+  "fa": "افزودن به مخاطب موجود",
+  "tr": "Mevcut kişiye ekle"
  },
  {
   "en": "After you answer on the watch, its call screen stays up with the name, the time, mute and End. You still talk on your iPhone. Turn this off if the sound moves away from your iPhone.",
@@ -430,9 +450,9 @@
   "tr": "Arama reddedildi"
  },
  {
-  "en": "Call declined. Tap here to send a text.",
-  "fa": "تماس رد شد. برای فرستادن پیامک اینجا بزنید.",
-  "tr": "Arama reddedildi. Mesaj göndermek için buraya dokunun."
+  "en": "Call declined. Hold this notification to see your ready texts, or tap it to send one.",
+  "fa": "تماس رد شد. برای دیدن متن‌های آماده انگشتتان را روی این اعلان نگه دارید، یا روی آن بزنید تا یکی را بفرستید.",
+  "tr": "Arama reddedildi. Hazır mesajlarınızı görmek için bu bildirimi basılı tutun ya da birini göndermek için dokunun."
  },
  {
   "en": "Call dropped: the Android phone had almost no signal",
@@ -481,7 +501,7 @@
  },
  {
   "en": "Calls from Contacts, Favourites, Messages, links and Shortcuts go out on this SIM. The Keypad starts on it, and Recents calls back on the SIM the call used. Phone's default: the SIM chosen in your conversation with that number, else the Android phone's default for calls.",
-  "fa": "تماس‌هایی که از مخاطبین، علاقه‌مندی‌ها، پیام‌ها، پیوندها و میان‌برهای Shortcuts گرفته می‌شوند با این سیم‌کارت برقرار می‌شوند. صفحه‌کلید هم با همین سیم‌کارت باز می‌شود و تماس دوباره از «اخیر» با همان سیم‌کارتی گرفته می‌شود که آن تماس با آن بوده است. «پیش‌فرض گوشی» یعنی سیم‌کارتی که در گفتگو با آن شماره انتخاب کرده‌اید، و اگر نکرده‌اید سیم‌کارت پیش‌فرض تماس در گوشی اندروید.",
+  "fa": "تماس‌هایی که از مخاطبین، موردعلاقه‌ها، پیام‌ها، پیوندها و میان‌برهای Shortcuts گرفته می‌شوند با این سیم‌کارت برقرار می‌شوند. صفحه‌کلید هم با همین سیم‌کارت باز می‌شود و تماس دوباره از «اخیر» با همان سیم‌کارتی گرفته می‌شود که آن تماس با آن بوده است. «پیش‌فرض گوشی» یعنی سیم‌کارتی که در گفتگو با آن شماره انتخاب کرده‌اید، و اگر نکرده‌اید سیم‌کارت پیش‌فرض تماس در گوشی اندروید.",
   "tr": "Kişiler, Favoriler, Mesajlar, bağlantılar ve Kestirmeler'den yapılan aramalar bu SIM ile yapılır. Tuş Takımı bu SIM ile açılır; Son Aramalar ise aramanın yapıldığı SIM ile geri arar. Telefonun varsayılanı: o numarayla olan sohbette seçilen SIM, yoksa Android telefonun aramalar için varsayılan SIM'i."
  },
  {
@@ -595,6 +615,11 @@
   "tr": "Daha Fazla Kişi Seç…"
  },
  {
+  "en": "Choose a number",
+  "fa": "یک شماره انتخاب کنید",
+  "tr": "Bir numara seçin"
+ },
+ {
   "en": "Choose the SIM for this call.",
   "fa": "سیم‌کارت این تماس را انتخاب کنید.",
   "tr": "Bu arama için SIM seçin."
@@ -623,6 +648,11 @@
   "en": "Close",
   "fa": "بستن",
   "tr": "Kapat"
+ },
+ {
+  "en": "Closed",
+  "fa": "بسته",
+  "tr": "Kapalı"
  },
  {
   "en": "Code %@",
@@ -720,6 +750,11 @@
   "tr": "Android telefonla bağlantı"
  },
  {
+  "en": "Contact not deleted",
+  "fa": "مخاطب حذف نشد",
+  "tr": "Kişi silinmedi"
+ },
+ {
   "en": "Contact not saved",
   "fa": "مخاطب ذخیره نشد",
   "tr": "Kişi kaydedilmedi"
@@ -790,6 +825,11 @@
   "tr": "Bağlantıyı kopyala"
  },
  {
+  "en": "Copy number",
+  "fa": "کپی شماره",
+  "tr": "Numarayı kopyala"
+ },
+ {
   "en": "Could not copy contacts: %@",
   "fa": "کپی مخاطبین نشد: %@",
   "tr": "Kişiler kopyalanamadı: %@"
@@ -813,6 +853,11 @@
   "en": "Crafted with care by",
   "fa": "ساخته‌شده با دقت توسط",
   "tr": "Özenle hazırlayan"
+ },
+ {
+  "en": "Create new contact",
+  "fa": "ساخت مخاطب جدید",
+  "tr": "Yeni kişi oluştur"
  },
  {
   "en": "Dark",
@@ -875,6 +920,11 @@
   "tr": "%lld Mesajı Sil"
  },
  {
+  "en": "Delete %lld calls",
+  "fa": "حذف %lld تماس",
+  "tr": "%lld aramayı sil"
+ },
+ {
   "en": "Delete Conversation",
   "fa": "حذف گفتگو",
   "tr": "Konuşmayı Sil"
@@ -885,9 +935,19 @@
   "tr": "Mesajı Sil"
  },
  {
+  "en": "Delete contact",
+  "fa": "حذف مخاطب",
+  "tr": "Kişiyi sil"
+ },
+ {
   "en": "Delete from Recents",
   "fa": "حذف از اخیر",
   "tr": "Son Aramalardan Sil"
+ },
+ {
+  "en": "Delete from Recents (%lld)",
+  "fa": "حذف از تماس‌های اخیر (%lld)",
+  "tr": "Son aramalardan sil (%lld)"
  },
  {
   "en": "Delivered",
@@ -918,6 +978,11 @@
   "en": "Done",
   "fa": "انجام شد",
   "tr": "Bitti"
+ },
+ {
+  "en": "Drag to arrange. Favourites are the starred contacts of your Android phone; their order is kept on this iPhone.",
+  "fa": "برای مرتب کردن بکشید. موردعلاقه‌ها همان مخاطبین ستاره‌دار گوشی اندروید هستند و ترتیبشان روی همین آیفون می‌ماند.",
+  "tr": "Sıralamak için sürükleyin. Favoriler, Android telefonunuzdaki yıldızlı kişilerdir; sıraları bu iPhone'da saklanır."
  },
  {
   "en": "Duplicates skipped: %lld",
@@ -995,8 +1060,13 @@
   "tr": "Başarısız"
  },
  {
+  "en": "Favourite",
+  "fa": "موردعلاقه",
+  "tr": "Favori"
+ },
+ {
   "en": "Favourites",
-  "fa": "علاقه‌مندی‌ها",
+  "fa": "موردعلاقه‌ها",
   "tr": "Favoriler"
  },
  {
@@ -1023,6 +1093,11 @@
   "en": "Finds your Android phone and keeps the link.",
   "fa": "گوشی اندروید را پیدا می‌کند و اتصال را نگه می‌دارد.",
   "tr": "Android telefonunuzu bulur ve bağlantıyı korur."
+ },
+ {
+  "en": "First name",
+  "fa": "نام",
+  "tr": "Ad"
  },
  {
   "en": "Fix",
@@ -1270,6 +1345,11 @@
   "tr": "Son arama"
  },
  {
+  "en": "Last name",
+  "fa": "نام خانوادگی",
+  "tr": "Soyadı"
+ },
+ {
   "en": "Last sync",
   "fa": "آخرین همگام‌سازی",
   "tr": "Son eşitleme"
@@ -1408,6 +1488,16 @@
   "en": "Muting works on some phones only: on others it also mutes your voice for the other side. SimLinkX checks during each call and turns the mute off if your voice does not get through.",
   "fa": "بی‌صدا کردن فقط روی بعضی گوشی‌ها کار می‌کند: روی بقیه صدای شما را هم برای طرف مقابل قطع می‌کند. SimLinkX در هر تماس بررسی می‌کند و اگر صدای شما نرسد، بی‌صدا کردن را خاموش می‌کند.",
   "tr": "Sessize alma yalnızca bazı telefonlarda çalışır: diğerlerinde sesinizi karşı taraf için de keser. SimLinkX her aramada denetler ve sesiniz ulaşmıyorsa sessize almayı kapatır."
+ },
+ {
+  "en": "My numbers",
+  "fa": "شماره‌های من",
+  "tr": "Numaralarım"
+ },
+ {
+  "en": "My numbers · phone not connected",
+  "fa": "شماره‌های من · گوشی وصل نیست",
+  "tr": "Numaralarım · telefon bağlı değil"
  },
  {
   "en": "Name",
@@ -1650,6 +1740,11 @@
   "tr": "Şimdi iki yeni sayıyı yüksek sesle söylemesini isteyin. Duyduğunuzu yazın."
  },
  {
+  "en": "Number of this SIM",
+  "fa": "شمارهٔ این سیم‌کارت",
+  "tr": "Bu SIM'in numarası"
+ },
+ {
   "en": "Numbers in other apps",
   "fa": "شماره‌ها در برنامه‌های دیگر",
   "tr": "Diğer uygulamalardaki numaralar"
@@ -1690,9 +1785,9 @@
   "tr": "%@ cihazında"
  },
  {
-  "en": "On SimLinkX's own call screen, tap Message to decline with one of these. After declining on the Lock Screen or the watch, a notification offers them: tap it. (Apple allows no extra button on the ringing screen itself.) They are sent from the SIM that rang; your carrier may charge for texts.",
-  "fa": "در صفحهٔ تماس خود SimLinkX روی «پیام» بزنید تا تماس با یکی از این متن‌ها رد شود. بعد از رد تماس روی صفحهٔ قفل یا ساعت، یک اعلان همین متن‌ها را پیشنهاد می‌دهد: روی آن بزنید. (اپل اجازهٔ دکمهٔ اضافه روی خود صفحهٔ زنگ را نمی‌دهد.) متن از همان سیم‌کارتی که زنگ خورده فرستاده می‌شود و ممکن است هزینهٔ پیامک داشته باشد.",
-  "tr": "SimLinkX'in kendi arama ekranında, bunlardan biriyle reddetmek için Mesaj'a dokunun. Kilit ekranında veya saatte reddettikten sonra bir bildirim bunları önerir: ona dokunun. (Apple, çalma ekranının kendisinde ek bir düğmeye izin vermez.) Mesaj, çalan SIM'den gönderilir; operatörünüz ücret alabilir."
+  "en": "On SimLinkX's own call screen, tap Message to decline with one of these. After declining on the Lock Screen or the watch, a notification offers them: hold it to see them, or tap it. (Apple allows no extra button on the ringing screen itself.) They are sent from the SIM that rang; your carrier may charge for texts.",
+  "fa": "در صفحهٔ تماس خود SimLinkX روی «پیام» بزنید تا تماس با یکی از این متن‌ها رد شود. بعد از رد تماس روی صفحهٔ قفل یا ساعت، یک اعلان همین متن‌ها را پیشنهاد می‌دهد: انگشتتان را رویش نگه دارید تا متن‌ها را ببینید، یا روی آن بزنید. (اپل اجازهٔ دکمهٔ اضافه روی خود صفحهٔ زنگ را نمی‌دهد.) متن از همان سیم‌کارتی که زنگ خورده فرستاده می‌شود و ممکن است هزینهٔ پیامک داشته باشد.",
+  "tr": "SimLinkX'in kendi arama ekranında, bunlardan biriyle reddetmek için Mesaj'a dokunun. Kilit ekranında veya saatte reddettikten sonra bir bildirim bunları önerir: görmek için basılı tutun veya dokunun. (Apple, çalma ekranının kendisinde ek bir düğmeye izin vermez.) Mesaj, çalan SIM'den gönderilir; operatörünüz ücret alabilir."
  },
  {
   "en": "On hold",
@@ -1723,6 +1818,11 @@
   "en": "Once is enough: with Share VPN on, apps on this iPhone use the phone's VPN over the hotspot; with it off they go direct. If the hotspot address ever changes, update the URL.",
   "fa": "یک بار کافی است: با «اشتراک VPN» روشن، برنامه‌های این آیفون روی هات‌اسپات از VPN گوشی استفاده می‌کنند و با خاموش بودنش مستقیم وصل می‌شوند. اگر نشانی هات‌اسپات عوض شد، نشانی را به‌روز کنید.",
   "tr": "Bir kez yeterli: VPN'i paylaş açıkken bu iPhone'daki uygulamalar erişim noktası üzerinden telefonun VPN'ini kullanır; kapalıyken doğrudan çıkar. Erişim noktasının adresi değişirse URL'yi güncelleyin."
+ },
+ {
+  "en": "Open",
+  "fa": "باز",
+  "tr": "Açık"
  },
  {
   "en": "Open Settings",
@@ -1986,7 +2086,7 @@
  },
  {
   "en": "Remove from Favourites",
-  "fa": "حذف از علاقه‌مندی‌ها",
+  "fa": "حذف از موردعلاقه‌ها",
   "tr": "Favorilerden Kaldır"
  },
  {
@@ -2145,6 +2245,11 @@
   "tr": "Zamanlanmış mesajlar: %lld"
  },
  {
+  "en": "Search calls",
+  "fa": "جستجوی تماس‌ها",
+  "tr": "Aramalarda ara"
+ },
+ {
   "en": "Search contacts",
   "fa": "جستجوی مخاطبین",
   "tr": "Kişilerde ara"
@@ -2290,6 +2395,11 @@
   "tr": "VPN'i paylaş"
  },
  {
+  "en": "Share contact",
+  "fa": "اشتراک‌گذاری مخاطب",
+  "tr": "Kişiyi paylaş"
+ },
+ {
   "en": "Share link",
   "fa": "اشتراک پیوند",
   "tr": "Bağlantıyı paylaş"
@@ -2380,6 +2490,11 @@
   "tr": "GitHub'da SimLinkX"
  },
  {
+  "en": "SimLinkX on Instagram",
+  "fa": "SimLinkX در اینستاگرام",
+  "tr": "Instagram'da SimLinkX"
+ },
+ {
   "en": "SimLinkX on Telegram",
   "fa": "کانال تلگرام SimLinkX",
   "tr": "Telegram'da SimLinkX"
@@ -2418,6 +2533,11 @@
   "en": "Start",
   "fa": "شروع",
   "tr": "Başlat"
+ },
+ {
+  "en": "Start calls on speaker",
+  "fa": "شروع تماس با بلندگو",
+  "tr": "Aramaları hoparlörle başlat"
  },
  {
   "en": "Start is ready once a call is connected on this iPhone.",
@@ -2650,6 +2770,11 @@
   "tr": "Bağlantı siz kapatana kadar açık kalır. Başka bir Wi-Fi'yi VPN'siz kullanmak için anahtarı kapatın."
  },
  {
+  "en": "The contact is deleted from the Android phone too, and from the Google account it is saved in. Calls and texts with this person stay.",
+  "fa": "این مخاطب از گوشی اندروید هم حذف می‌شود، و اگر در حساب گوگل ذخیره شده باشد از آن هم. تماس‌ها و پیامک‌های این شخص می‌مانند.",
+  "tr": "Kişi Android telefondan ve kayıtlı olduğu Google hesabından da silinir. Bu kişiyle olan aramalar ve mesajlar kalır."
+ },
+ {
   "en": "The contact is saved on your Android phone.",
   "fa": "مخاطب روی گوشی اندروید شما ذخیره می‌شود.",
   "tr": "Kişi Android telefonunuza kaydedildi."
@@ -2710,6 +2835,11 @@
   "tr": "SimLinkX Android telefonun varsayılan telefon uygulaması olduğunda ekran kapalı, telefon sessiz kalır."
  },
  {
+  "en": "The sound of a call plays from the loudspeaker from the first moment. With headphones or a car connected it stays there.",
+  "fa": "صدای تماس از همان لحظهٔ اول از بلندگو پخش می‌شود. اگر هدفون یا ماشین وصل باشد، صدا همان‌جا می‌ماند.",
+  "tr": "Aramanın sesi ilk andan itibaren hoparlörden gelir. Kulaklık veya araç bağlıysa ses orada kalır."
+ },
+ {
   "en": "The test was stopped.",
   "fa": "آزمون متوقف شد.",
   "tr": "Test durduruldu."
@@ -2718,6 +2848,11 @@
   "en": "Their voice does not reach you.",
   "fa": "صدای او به شما نمی‌رسد.",
   "tr": "Onun sesi size ulaşmıyor."
+ },
+ {
+  "en": "These calls are deleted from the Android phone and all your devices. The contact stays.",
+  "fa": "این تماس‌ها از گوشی اندروید و همهٔ دستگاه‌هایتان حذف می‌شوند. مخاطب می‌ماند.",
+  "tr": "Bu aramalar Android telefondan ve tüm cihazlarınızdan silinir. Kişi kalır."
  },
  {
   "en": "These conversations will be deleted from your Android phone and all your devices.",
@@ -2748,6 +2883,11 @@
   "en": "This Android version gives apps no call sound: it needs Android 11 or later.",
   "fa": "این نسخهٔ اندروید صدای تماس را در اختیار برنامه‌ها نمی‌گذارد؛ اندروید ۱۱ یا بالاتر لازم است.",
   "tr": "Bu Android sürümü uygulamalara arama sesi vermiyor: Android 11 veya üstü gerekir."
+ },
+ {
+  "en": "This SIM does not tell its number. What you type here stays on this iPhone.",
+  "fa": "این سیم‌کارت شماره‌اش را اعلام نمی‌کند. چیزی که اینجا می‌نویسید فقط روی همین آیفون می‌ماند.",
+  "tr": "Bu SIM numarasını bildirmiyor. Buraya yazdığınız yalnızca bu iPhone'da kalır."
  },
  {
   "en": "This conversation will be deleted from your Android phone and all your devices.",
