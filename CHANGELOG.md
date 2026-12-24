@@ -4,10 +4,11 @@
 
 ## English
 
-### 1.0.10
+### 1.0.11
 
-On the site for Android now. On iPhone and Apple Watch, 1.0.10 comes through TestFlight once Apple has reviewed it.
+Android 1.0.11 is on the site now. On iPhone and Apple Watch, 1.0.10 comes through TestFlight once Apple has reviewed it.
 
+- **Call audio after an update.** New in 1.0.11: after an update without Wi-Fi, the Android phone now tells you at once to join Wi-Fi for about 10 seconds, so that call audio starts again. The notice goes when it runs. A download that crawls can move to our second address by itself.
 - **Favourites, one tap away.** The people you call most sit on top of Calls as large photo cards. Tap one to call, and arrange them as you like.
 - **Contacts that feel at home.** Sorted by family name with letters at the side, your own SIM numbers on top, and one page per person with all their calls. You can delete contacts too.
 - **Read it once.** Open a text on the iPhone and it no longer waits for you on the Android phone. You allow this once in Android's settings, with a short guide.
@@ -98,10 +99,11 @@ On the site for Android now. On iPhone and Apple Watch, 1.0.10 comes through Tes
 
 <div dir="rtl">
 
-### ‏1.0.10
+### ‏1.0.11
 
-‏نسخهٔ اندروید همین حالا روی سایت است. نسخهٔ آیفون و اپل واچ بعد از بررسی اپل از راه TestFlight می‌رسد.
+‏اندروید 1.0.11 همین حالا روی سایت است. نسخهٔ آیفون و اپل واچ بعد از بررسی اپل از راه TestFlight می‌رسد.
 
+- **‏صدای تماس بعد از آپدیت.** تازه در 1.0.11: اگر بدون وای‌فای آپدیت کنید، گوشی اندروید همان لحظه می‌گوید حدود ۱۰ ثانیه به وای‌فای وصل شوید تا صدای تماس دوباره شروع شود. وقتی شروع شد، اعلان می‌رود. دانلود خیلی کند هم می‌تواند خودش به آدرس دوم ما برود.
 - **‏موردعلاقه‌ها، با یک لمس.** کسانی که بیشتر به آن‌ها زنگ می‌زنید با عکس بزرگ بالای تماس‌ها هستند. بزنید تا زنگ بخورد و هر طور خواستید مرتبشان کنید.
 - **‏مخاطبین، آشنا و مرتب.** به ترتیب نام خانوادگی با حروف کنار صفحه، شماره‌های خودتان بالای لیست، و برای هر نفر یک صفحه با همهٔ تماس‌هایش. حذف مخاطب هم اضافه شد.
 - **‏یک بار بخوانید، کافی است.** پیامک را روی آیفون باز کنید تا دیگر روی گوشی اندروید منتظرتان نماند. اجازه‌اش را یک بار در تنظیمات اندروید می‌دهید و راهنمای کوتاهش داخل اپ است.
@@ -192,10 +194,11 @@ On the site for Android now. On iPhone and Apple Watch, 1.0.10 comes through Tes
 
 ## Türkçe
 
-### 1.0.10
+### 1.0.11
 
-Android sürümü şimdi sitede. iPhone ve Apple Watch sürümü, Apple incelemesinden sonra TestFlight ile gelir.
+Android 1.0.11 şimdi sitede. iPhone ve Apple Watch sürümü, Apple incelemesinden sonra TestFlight ile gelir.
 
+- **Güncellemeden sonra arama sesi.** 1.0.11 ile yeni: Wi-Fi olmadan güncellerseniz Android telefon, arama sesi yeniden başlasın diye yaklaşık 10 saniye Wi-Fi'ye bağlanmanızı hemen söyler. Ses başlayınca bildirim gider. Çok yavaş kalan indirme kendiliğinden ikinci adresimize geçebilir.
 - **Favoriler tek dokunuşta.** En çok aradığınız kişiler büyük fotoğraf kartlarıyla Aramalar'ın üstünde. Aramak için dokunun, dilediğiniz gibi sıralayın.
 - **Tanıdık bir kişi listesi.** Soyadına göre sıralı, yanda harfler, üstte kendi SIM numaralarınız ve her kişi için tüm aramalarıyla tek sayfa. Artık kişi de silebilirsiniz.
 - **Bir kez okuyun, yeter.** Mesajı iPhone'da açın; Android telefonda artık sizi beklemez. İzni Android ayarlarında bir kez verirsiniz, kısa rehberi uygulamada.

@@ -1640,9 +1640,9 @@
   "tr": "Yeni sürüm çıktı: %1$s"
  },
  {
-  "en": "Update SimLinkX to get the latest fixes and features.",
-  "fa": "SimLinkX را به‌روز کنید تا آخرین اصلاح‌ها و قابلیت‌ها را داشته باشید.",
-  "tr": "En son düzeltmeler ve özellikler için SimLinkX'i güncelleyin."
+  "en": "Update SimLinkX to get the latest fixes and features. Be on Wi-Fi when you install it and for about 10 seconds after, so that call audio starts again.",
+  "fa": "SimLinkX را به‌روز کنید تا آخرین اصلاح‌ها و قابلیت‌ها را داشته باشید. موقع نصب و حدود ۱۰ ثانیه بعد از آن به وای‌فای وصل باشید تا صدای تماس دوباره شروع شود.",
+  "tr": "En son düzeltmeler ve özellikler için SimLinkX'i güncelleyin. Arama sesi yeniden başlasın diye kurulum sırasında ve sonrasında yaklaşık 10 saniye Wi-Fi'de olun."
  },
  {
   "en": "Enable notifications for update alerts",
@@ -1905,6 +1905,16 @@
   "tr": "GitHub herkese açıktır: oraya telefon numarası, ad veya mesaj metni yazmayın."
  },
  {
+  "en": "Join Wi-Fi for about 10 seconds",
+  "fa": "حدود ۱۰ ثانیه به وای‌فای وصل شوید",
+  "tr": "Yaklaşık 10 saniye Wi-Fi'ye bağlanın"
+ },
+ {
+  "en": "SimLinkX was updated, so call audio has to start again, and Android allows that only on Wi-Fi. Join any Wi-Fi network and wait about 10 seconds, until Wireless debugging is on again and call audio runs. This phone's own hotspot is not enough. Until then your calls have no sound on the iPhone.",
+  "fa": "SimLinkX به‌روز شد و صدای تماس باید دوباره شروع شود؛ اندروید این کار را فقط روی وای‌فای اجازه می‌دهد. به یک شبکهٔ وای‌فای وصل شوید و حدود ۱۰ ثانیه صبر کنید تا اشکال‌زدایی بی‌سیم دوباره روشن شود و صدای تماس کار کند. هات‌اسپات خود این گوشی کافی نیست. تا آن موقع تماس‌ها روی آیفون صدا ندارند.",
+  "tr": "SimLinkX güncellendi, bu yüzden arama sesi yeniden başlamalı ve Android buna yalnızca Wi-Fi'de izin verir. Bir Wi-Fi ağına bağlanın ve kablosuz hata ayıklama yeniden açılıp arama sesi çalışana kadar yaklaşık 10 saniye bekleyin. Bu telefonun kendi erişim noktası yeterli değildir. O zamana kadar aramaların iPhone'da sesi olmaz."
+ },
+ {
   "en": "Turn on Wi-Fi first",
   "fa": "اول وای‌فای را روشن کنید",
   "tr": "Önce Wi-Fi'yi açın"
@@ -1925,9 +1935,9 @@
   "tr": "Arama sesi durdu"
  },
  {
-  "en": "Join any Wi-Fi network for a moment and it starts by itself. This phone's own hotspot is not enough. After that it also runs on the hotspot.",
-  "fa": "چند لحظه به یک شبکهٔ وای‌فای وصل شوید تا خودش شروع شود. هات‌اسپات خود این گوشی کافی نیست. بعد از آن روی هات‌اسپات هم کار می‌کند.",
-  "tr": "Kısa süre bir Wi-Fi ağına bağlanın, kendiliğinden başlar. Bu telefonun kendi erişim noktası yeterli değildir. Sonrasında erişim noktasında da çalışır."
+  "en": "Join any Wi-Fi network for about 10 seconds: Wireless debugging comes on again and call audio starts by itself. This phone's own hotspot is not enough. After that it also runs on the hotspot.",
+  "fa": "حدود ۱۰ ثانیه به یک شبکهٔ وای‌فای وصل شوید تا اشکال‌زدایی بی‌سیم دوباره روشن شود و صدای تماس خودش شروع شود. هات‌اسپات خود این گوشی کافی نیست. بعد از آن روی هات‌اسپات هم کار می‌کند.",
+  "tr": "Yaklaşık 10 saniye bir Wi-Fi ağına bağlanın: kablosuz hata ayıklama yeniden açılır ve arama sesi kendiliğinden başlar. Bu telefonun kendi erişim noktası yeterli değildir. Sonrasında erişim noktasında da çalışır."
  },
  {
   "en": "Calls would have no sound on the iPhone. Start it now.",
