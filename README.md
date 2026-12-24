@@ -4,7 +4,7 @@
 <p align="center"><a href="https://simlinkx.app/">Website</a> · <a href="https://github.com/SimLinkX/SimLinkX-App/releases/latest">Download for Android</a> · <a href="https://testflight.apple.com/join/TDsTpPAN">iPhone beta</a> · <a href="https://t.me/simlinkx">Telegram</a></p>
 <p align="center"><img src="docs/images/film/hero-en.svg" alt="A call reaches the Android phone, rings on the iPhone and the Apple Watch, and is answered on the iPhone" width="720"></p>
 
-<p align="center">Official addresses: <a href="https://simlinkx.app/">simlinkx.app</a> (main) · simlinkx.ir (inside Iran, being activated)</p>
+<p align="center">Official addresses: <a href="https://simlinkx.app/">simlinkx.app</a> (main) · simlinkx.ir (inside Iran)</p>
 
 Calls and texts of the SIM in your Android phone ring and arrive on your iPhone. The two phones talk to each other directly, encrypted, over the hotspot, your Wi-Fi or Bluetooth. No root, no account, no ads, no trackers.
 

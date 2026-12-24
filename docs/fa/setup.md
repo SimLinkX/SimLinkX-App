@@ -14,7 +14,7 @@
 
 ## ‏نصب
 
-- ‏اندروید: فایل APK را از [simlinkx.app](https://simlinkx.app/fa/download/) یا بخش Releases همین صفحه بگیرید و روی گوشی باز کنید. سایت رسمی داخل ایران: `simlinkx.ir` (در حال فعال‌سازی).
+- ‏اندروید: فایل APK را از [simlinkx.app](https://simlinkx.app/fa/download/) یا بخش Releases همین صفحه بگیرید و روی گوشی باز کنید. سایت رسمی داخل ایران: `simlinkx.ir`.
 - ‏آیفون: از [TestFlight](https://testflight.apple.com/join/TDsTpPAN) وارد نسخهٔ آزمایشی شوید.
 
 ## ‏روی گوشی اندروید

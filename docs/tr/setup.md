@@ -12,7 +12,7 @@
 
 ## Yükleme
 
-- Android: APK'yı [simlinkx.app](https://simlinkx.app/tr/download/) adresinden veya bu deponun Releases bölümünden indirip telefonda açın. İran içindeki resmi site: `simlinkx.ir` (etkinleştiriliyor).
+- Android: APK'yı [simlinkx.app](https://simlinkx.app/tr/download/) adresinden veya bu deponun Releases bölümünden indirip telefonda açın. İran içindeki resmi site: `simlinkx.ir`.
 - iPhone: [TestFlight](https://testflight.apple.com/join/TDsTpPAN) üzerinden betaya katılın.
 
 ## Android telefonda
