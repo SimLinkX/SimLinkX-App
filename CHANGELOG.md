@@ -4,12 +4,23 @@
 
 ## English
 
-### 1.0.12
+### 1.0.13
 
-Android 1.0.12 is on the site now. On iPhone and Apple Watch, 1.0.10 comes through TestFlight once Apple has reviewed it.
+**Our biggest update so far.** Android 1.0.13 is on the site now. On iPhone and Apple Watch it comes through TestFlight once Apple has reviewed it.
 
-- **The link holds while the phone sleeps.** New in 1.0.12: with its screen off, the Android phone no longer mistakes a quiet iPhone for a lost one. When you open the iPhone app on the same Wi-Fi, the Android phone offers Wi-Fi again within seconds.
-- **Call audio after an update.** New in 1.0.11: after an update without Wi-Fi, the Android phone now tells you at once to join Wi-Fi for about 10 seconds, so that call audio starts again. The notice goes when it runs. A download that crawls can move to our second address by itself.
+- **A call with a face.** Choose a photo and a call background for a contact. The picture fills the call screen, and the name and buttons stay clear in front of it.
+- **Switch one SIM off from the iPhone.** Take one line out of service for a while and leave the other one on. The app asks first and tells you what will not arrive. This part is still being tested.
+- **Your iPhone's contact photos.** With your permission, the photos from the iPhone's Contacts appear in calls, texts, contacts and favourites. One button copies them to the Android phone, and photos already there stay as they are.
+- **Your voice goes out at once.** When the other person answers, your voice no longer waits for a late message between the phones. If Wi-Fi stalls, Bluetooth takes over sooner and stays until the call ends.
+- **Seen here, seen there.** Texts from short service numbers now leave the Android phone's notifications too. A missed call you return from the iPhone goes from the Android phone as well.
+- **A shorter page for each person.** The last three calls stand on top and the rest have a page of their own. Company, birthday, address, website and note can be edited.
+- **The Dynamic Island comes back.** Each time you open the app it is shown anew, so it does not run out unnoticed. Its battery no longer turns pale while the phones are connected.
+- **Small things put right.** Removing one favourite takes away only that one, with Undo. Hold a typed number to copy it. A new contact is shown as saved only when the Android phone has it.
+
+### 1.0.12 (2026-12-25)
+
+- **The link holds while the phone sleeps.** With its screen off, the Android phone no longer mistakes a quiet iPhone for a lost one. When you open the iPhone app on the same Wi-Fi, the Android phone offers Wi-Fi again within seconds.
+- **Call audio after an update.** After an update without Wi-Fi, the Android phone now tells you at once to join Wi-Fi for about 10 seconds, so that call audio starts again. The notice goes when it runs. A download that crawls can move to our second address by itself.
 - **Favourites, one tap away.** The people you call most sit on top of Calls as large photo cards. Tap one to call, and arrange them as you like.
 - **Contacts that feel at home.** Sorted by family name with letters at the side, your own SIM numbers on top, and one page per person with all their calls. You can delete contacts too.
 - **Read it once.** Open a text on the iPhone and it no longer waits for you on the Android phone. You allow this once in Android's settings, with a short guide.
@@ -100,12 +111,23 @@ Android 1.0.12 is on the site now. On iPhone and Apple Watch, 1.0.10 comes throu
 
 <div dir="rtl">
 
-### ‏1.0.12
+### ‏1.0.13
 
-‏اندروید 1.0.12 همین حالا روی سایت است. نسخهٔ آیفون و اپل واچ بعد از بررسی اپل از راه TestFlight می‌رسد.
+**‏بزرگ‌ترین آپدیت SimLinkX تا امروز.** اندروید 1.0.13 همین حالا روی سایت است. نسخهٔ آیفون و اپل واچ بعد از بررسی اپل از راه TestFlight می‌رسد.
 
-- **‏اتصال با صفحهٔ خاموش می‌ماند.** تازه در 1.0.12: گوشی اندروید با صفحهٔ خاموش، دیگر آیفون ساکت را با آیفون قطع‌شده اشتباه نمی‌گیرد. وقتی اپ آیفون را روی همان وای‌فای باز کنید، اندروید چند ثانیه‌ای دوباره وای‌فای را پیشنهاد می‌دهد.
-- **‏صدای تماس بعد از آپدیت.** تازه در 1.0.11: اگر بدون وای‌فای آپدیت کنید، گوشی اندروید همان لحظه می‌گوید حدود ۱۰ ثانیه به وای‌فای وصل شوید تا صدای تماس دوباره شروع شود. وقتی شروع شد، اعلان می‌رود. دانلود خیلی کند هم می‌تواند خودش به آدرس دوم ما برود.
+- **‏تماس با عکس تمام‌صفحه.** برای هر مخاطب عکس و پس‌زمینهٔ تماس انتخاب کنید. عکس همهٔ صفحهٔ تماس را می‌گیرد و نام و دکمه‌ها جلوی آن خوانا می‌مانند.
+- **‏خاموش کردن یک سیم‌کارت از آیفون.** یک خط را مدتی از سرویس خارج کنید و خط دیگر روشن بماند. اپ اول می‌پرسد و می‌گوید چه چیزی نمی‌رسد. این بخش هنوز در حال آزمایش است.
+- **‏عکس مخاطبین خود آیفون.** با اجازهٔ شما، عکس‌های مخاطبین آیفون در تماس‌ها، پیام‌ها، مخاطبین و موردعلاقه‌ها دیده می‌شوند. با یک دکمه به اندروید هم کپی می‌شوند و عکس‌های موجود آنجا عوض نمی‌شوند.
+- **‏صدای شما همان لحظه می‌رود.** وقتی طرف مقابل جواب می‌دهد، صدای شما دیگر منتظر پیام دیررسیدهٔ بین دو گوشی نمی‌ماند. اگر وای‌فای گیر کند، بلوتوث زودتر جایش را می‌گیرد و تا آخر تماس می‌ماند.
+- **‏اینجا دیدید، آنجا هم دیده شد.** اعلان پیامک شماره‌های کوتاه خدماتی هم حالا از اندروید می‌رود. تماس بی‌پاسخی که از آیفون جوابش را بدهید، از اندروید هم پاک می‌شود.
+- **‏صفحهٔ کوتاه‌تر برای هر شخص.** سه تماس آخر بالاست و بقیه صفحهٔ خودشان را دارند. شرکت، تولد، آدرس، سایت و یادداشت هم قابل ویرایش شد.
+- **‏داینامیک آیلند برمی‌گردد.** هر بار که اپ را باز کنید از نو نشان داده می‌شود تا بی‌خبر تمام نشود. باتری آن هم تا وقتی گوشی‌ها وصل‌اند دیگر کم‌رنگ نمی‌شود.
+- **‏چیزهای کوچکی که درست شد.** حذف یک موردعلاقه فقط همان را برمی‌دارد و می‌شود برش گرداند. دستتان را روی شمارهٔ نوشته‌شده نگه دارید تا کپی شود. مخاطب تازه فقط وقتی «ذخیره شد» می‌گیرد که واقعاً در اندروید باشد.
+
+### ‏1.0.12 (2026-12-25)
+
+- **‏اتصال با صفحهٔ خاموش می‌ماند.** گوشی اندروید با صفحهٔ خاموش، دیگر آیفون ساکت را با آیفون قطع‌شده اشتباه نمی‌گیرد. وقتی اپ آیفون را روی همان وای‌فای باز کنید، اندروید چند ثانیه‌ای دوباره وای‌فای را پیشنهاد می‌دهد.
+- **‏صدای تماس بعد از آپدیت.** اگر بدون وای‌فای آپدیت کنید، گوشی اندروید همان لحظه می‌گوید حدود ۱۰ ثانیه به وای‌فای وصل شوید تا صدای تماس دوباره شروع شود. وقتی شروع شد، اعلان می‌رود. دانلود خیلی کند هم می‌تواند خودش به آدرس دوم ما برود.
 - **‏موردعلاقه‌ها، با یک لمس.** کسانی که بیشتر به آن‌ها زنگ می‌زنید با عکس بزرگ بالای تماس‌ها هستند. بزنید تا زنگ بخورد و هر طور خواستید مرتبشان کنید.
 - **‏مخاطبین، آشنا و مرتب.** به ترتیب نام خانوادگی با حروف کنار صفحه، شماره‌های خودتان بالای لیست، و برای هر نفر یک صفحه با همهٔ تماس‌هایش. حذف مخاطب هم اضافه شد.
 - **‏یک بار بخوانید، کافی است.** پیامک را روی آیفون باز کنید تا دیگر روی گوشی اندروید منتظرتان نماند. اجازه‌اش را یک بار در تنظیمات اندروید می‌دهید و راهنمای کوتاهش داخل اپ است.
@@ -196,12 +218,23 @@ Android 1.0.12 is on the site now. On iPhone and Apple Watch, 1.0.10 comes throu
 
 ## Türkçe
 
-### 1.0.12
+### 1.0.13
 
-Android 1.0.12 şimdi sitede. iPhone ve Apple Watch sürümü, Apple incelemesinden sonra TestFlight ile gelir.
+**Bugüne kadarki en büyük güncellememiz.** Android 1.0.13 şimdi sitede. iPhone ve Apple Watch sürümü, Apple incelemesinden sonra TestFlight ile gelir.
 
-- **Ekran kapalıyken bağlantı sürer.** 1.0.12 ile yeni: Android telefon ekranı kapalıyken sessiz bir iPhone'u artık kopmuş sanmaz. Aynı Wi-Fi'de iPhone uygulamasını açtığınızda Android telefon saniyeler içinde Wi-Fi'yi yeniden önerir.
-- **Güncellemeden sonra arama sesi.** 1.0.11 ile yeni: Wi-Fi olmadan güncellerseniz Android telefon, arama sesi yeniden başlasın diye yaklaşık 10 saniye Wi-Fi'ye bağlanmanızı hemen söyler. Ses başlayınca bildirim gider. Çok yavaş kalan indirme kendiliğinden ikinci adresimize geçebilir.
+- **Yüzü olan bir arama.** Bir kişi için fotoğraf ve arama arka planı seçin. Resim arama ekranını doldurur, ad ve düğmeler önünde okunaklı kalır.
+- **Bir SIM'i iPhone'dan kapatın.** Bir hattı bir süre kapatın, diğeri açık kalsın. Uygulama önce sorar ve nelerin gelmeyeceğini söyler. Bu bölüm hâlâ test ediliyor.
+- **iPhone'unuzdaki kişi fotoğrafları.** İzninizle iPhone Kişiler'deki fotoğraflar aramalarda, mesajlarda, kişilerde ve favorilerde görünür. Tek düğme bunları Android telefona kopyalar; oradaki fotoğraflar olduğu gibi kalır.
+- **Sesiniz hemen gider.** Karşı taraf yanıtladığında sesiniz artık telefonlar arasındaki geç bir mesajı beklemez. Wi-Fi takılırsa Bluetooth daha erken devralır ve arama bitene kadar kalır.
+- **Burada görüldü, orada da.** Kısa servis numaralarından gelen mesajların bildirimi artık Android telefondan da gider. iPhone'dan geri aradığınız cevapsız arama Android'den de kalkar.
+- **Her kişi için daha kısa sayfa.** Son üç arama üstte, diğerleri kendi sayfasında. Şirket, doğum günü, adres, web sitesi ve not düzenlenebilir.
+- **Dynamic Island geri gelir.** Uygulamayı her açtığınızda yeniden gösterilir, fark edilmeden sona ermez. Telefonlar bağlıyken pili artık solmaz.
+- **Düzeltilen küçük şeyler.** Bir favoriyi kaldırmak yalnızca onu kaldırır, geri alınabilir. Yazılan numarayı kopyalamak için basılı tutun. Yeni kişi, ancak Android telefonda gerçekten varsa kaydedildi olarak görünür.
+
+### 1.0.12 (2026-12-25)
+
+- **Ekran kapalıyken bağlantı sürer.** Android telefon ekranı kapalıyken sessiz bir iPhone'u artık kopmuş sanmaz. Aynı Wi-Fi'de iPhone uygulamasını açtığınızda Android telefon saniyeler içinde Wi-Fi'yi yeniden önerir.
+- **Güncellemeden sonra arama sesi.** Wi-Fi olmadan güncellerseniz Android telefon, arama sesi yeniden başlasın diye yaklaşık 10 saniye Wi-Fi'ye bağlanmanızı hemen söyler. Ses başlayınca bildirim gider. Çok yavaş kalan indirme kendiliğinden ikinci adresimize geçebilir.
 - **Favoriler tek dokunuşta.** En çok aradığınız kişiler büyük fotoğraf kartlarıyla Aramalar'ın üstünde. Aramak için dokunun, dilediğiniz gibi sıralayın.
 - **Tanıdık bir kişi listesi.** Soyadına göre sıralı, yanda harfler, üstte kendi SIM numaralarınız ve her kişi için tüm aramalarıyla tek sayfa. Artık kişi de silebilirsiniz.
 - **Bir kez okuyun, yeter.** Mesajı iPhone'da açın; Android telefonda artık sizi beklemez. İzni Android ayarlarında bir kez verirsiniz, kısa rehberi uygulamada.

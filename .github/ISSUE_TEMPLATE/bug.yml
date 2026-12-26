@@ -28,7 +28,7 @@ body:
     id: version
     attributes:
       label: "SimLinkX version · نسخه · Sürüm"
-      placeholder: "1.0.12"
+      placeholder: "1.0.13"
     validations:
       required: true
   - type: textarea

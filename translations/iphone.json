@@ -30,9 +30,19 @@
   "tr": "SimLinkX grubunda Android telefondan %lld kişi"
  },
  {
+  "en": "%lld contacts have a photo only on this iPhone.",
+  "fa": "عکس %lld مخاطب فقط روی این آیفون است.",
+  "tr": "%lld kişinin fotoğrafı yalnızca bu iPhone'da."
+ },
+ {
   "en": "%lld lines",
   "fa": "%lld خط",
   "tr": "%lld hat"
+ },
+ {
+  "en": "%lld of %lld",
+  "fa": "%lld از %lld",
+  "tr": "%lld / %lld"
  },
  {
   "en": "%lld stars",
@@ -55,9 +65,34 @@
   "tr": "1. Ayarlar › Wi-Fi'da Android telefonun erişim noktasına katılın."
  },
  {
+  "en": "1. Tap Open iPhone Settings.",
+  "fa": "۱. «باز کردن تنظیمات آیفون» را بزنید.",
+  "tr": "1. iPhone Ayarları'nı aç'a dokunun."
+ },
+ {
+  "en": "2. Tap Contacts.",
+  "fa": "۲. «مخاطبین» (Contacts) را بزنید.",
+  "tr": "2. Kişiler'e dokunun."
+ },
+ {
+  "en": "3. Choose Full Access and come back.",
+  "fa": "۳. «دسترسی کامل» (Full Access) را انتخاب کنید و برگردید.",
+  "tr": "3. Tam Erişim'i seçip geri dönün."
+ },
+ {
   "en": "3. Paste this URL and tap Save:",
   "fa": "۳. این نشانی را بچسبانید و ذخیره را بزنید:",
   "tr": "3. Bu URL'yi yapıştırın ve Kaydet'e dokunun:"
+ },
+ {
+  "en": "A SIM is being switched already.",
+  "fa": "یک سیم‌کارت همین الان در حال تغییر است.",
+  "tr": "Bir SIM zaten değiştiriliyor."
+ },
+ {
+  "en": "A carrier code is still running. Try again in a moment.",
+  "fa": "یک کد دستوری هنوز در حال اجراست. کمی بعد دوباره امتحان کنید.",
+  "tr": "Bir operatör kodu hâlâ çalışıyor. Birazdan yeniden deneyin."
  },
  {
   "en": "A different way of sending your voice worked. It is kept for the next calls.",
@@ -75,6 +110,16 @@
   "tr": "Kabul et"
  },
  {
+  "en": "Access is off",
+  "fa": "دسترسی خاموش است",
+  "tr": "Erişim kapalı"
+ },
+ {
+  "en": "Access is on",
+  "fa": "دسترسی روشن است",
+  "tr": "Erişim açık"
+ },
+ {
   "en": "Add",
   "fa": "افزودن",
   "tr": "Ekle"
@@ -85,9 +130,24 @@
   "tr": "Favori ekle"
  },
  {
+  "en": "Add address",
+  "fa": "افزودن نشانی",
+  "tr": "Adres ekle"
+ },
+ {
+  "en": "Add birthday",
+  "fa": "افزودن تولد",
+  "tr": "Doğum günü ekle"
+ },
+ {
   "en": "Add email",
   "fa": "افزودن ایمیل",
   "tr": "E-posta ekle"
+ },
+ {
+  "en": "Add note",
+  "fa": "افزودن یادداشت",
+  "tr": "Not ekle"
  },
  {
   "en": "Add phone",
@@ -108,6 +168,16 @@
   "en": "Add to existing contact",
   "fa": "افزودن به مخاطب موجود",
   "tr": "Mevcut kişiye ekle"
+ },
+ {
+  "en": "Add website",
+  "fa": "افزودن وب‌سایت",
+  "tr": "Web sitesi ekle"
+ },
+ {
+  "en": "Address",
+  "fa": "نشانی",
+  "tr": "Adres"
  },
  {
   "en": "After you answer on the watch, its call screen stays up with the name, the time, mute and End. You still talk on your iPhone. Turn this off if the sound moves away from your iPhone.",
@@ -150,6 +220,11 @@
   "tr": "Tüm Mesajlar"
  },
  {
+  "en": "All calls (%lld)",
+  "fa": "همهٔ تماس‌ها (%lld)",
+  "tr": "Tüm aramalar (%lld)"
+ },
+ {
   "en": "Allow",
   "fa": "اجازه",
   "tr": "İzin ver"
@@ -190,6 +265,11 @@
   "tr": "İzin verildi"
  },
  {
+  "en": "Already had a photo: %lld",
+  "fa": "از قبل عکس داشت: %lld",
+  "tr": "Zaten fotoğrafı vardı: %lld"
+ },
+ {
   "en": "Also save to iPhone Contacts",
   "fa": "ذخیره در مخاطبین آیفون هم انجام شود",
   "tr": "iPhone kişilerine de kaydet"
@@ -208,6 +288,11 @@
   "en": "Android may run SimLinkX in the background",
   "fa": "کار SimLinkX در پس‌زمینهٔ اندروید",
   "tr": "SimLinkX Android'de arka planda çalışabilir"
+ },
+ {
+  "en": "Android phone",
+  "fa": "گوشی اندروید",
+  "tr": "Android telefon"
  },
  {
   "en": "Android phone battery is low",
@@ -323,6 +408,11 @@
   "en": "Be on the Android phone's hotspot or on the same Wi-Fi, and see that SimLinkX is connected. Some guest networks keep devices apart: use the hotspot there.",
   "fa": "به هات‌اسپات گوشی اندروید یا همان وای‌فای وصل باشید و ببینید SimLinkX وصل است. بعضی وای‌فای‌های مهمان دستگاه‌ها را از هم جدا می‌کنند؛ آنجا از هات‌اسپات استفاده کنید.",
   "tr": "Android telefonun hotspot'unda veya aynı Wi-Fi'de olun ve SimLinkX'in bağlı olduğunu görün. Bazı misafir ağları cihazları ayırır: orada hotspot kullanın."
+ },
+ {
+  "en": "Birthday",
+  "fa": "تولد",
+  "tr": "Doğum günü"
  },
  {
   "en": "Block",
@@ -445,6 +535,11 @@
   "tr": "Görüşme sesi: hazır"
  },
  {
+  "en": "Call background",
+  "fa": "پس‌زمینهٔ تماس",
+  "tr": "Arama arka planı"
+ },
+ {
   "en": "Call declined",
   "fa": "تماس رد شد",
   "tr": "Arama reddedildi"
@@ -493,6 +588,16 @@
   "en": "Calls and texts stay on your devices and travel over an encrypted Bluetooth link.",
   "fa": "تماس‌ها و پیامک‌ها در دستگاه‌های شما می‌مانند و از طریق بلوتوث رمزنگاری‌شده منتقل می‌شوند.",
   "tr": "Aramalar ve mesajlar cihazlarınızda kalır ve şifreli bir Bluetooth bağlantısı üzerinden gider."
+ },
+ {
+  "en": "Calls and texts to this number do not arrive until you turn it on again.",
+  "fa": "تا دوباره روشنش نکنید، تماس و پیامک این شماره نمی‌رسد.",
+  "tr": "Yeniden açana kadar bu numaraya arama ve mesaj gelmez."
+ },
+ {
+  "en": "Calls and texts to this number do not arrive until you turn it on again. This SIM also carries the mobile data and the hotspot's internet.",
+  "fa": "تا دوباره روشنش نکنید، تماس و پیامک این شماره نمی‌رسد. اینترنت موبایل و هات‌اسپات هم روی همین سیم‌کارت است.",
+  "tr": "Yeniden açana kadar bu numaraya arama ve mesaj gelmez. Mobil veri ve erişim noktasının interneti de bu SIM'dedir."
  },
  {
   "en": "Calls and texts with clear audio",
@@ -620,6 +725,11 @@
   "tr": "Bir numara seçin"
  },
  {
+  "en": "Choose a photo",
+  "fa": "انتخاب عکس",
+  "tr": "Fotoğraf seç"
+ },
+ {
   "en": "Choose the SIM for this call.",
   "fa": "سیم‌کارت این تماس را انتخاب کنید.",
   "tr": "Bu arama için SIM seçin."
@@ -688,6 +798,11 @@
   "en": "Compact",
   "fa": "فشرده",
   "tr": "Kompakt"
+ },
+ {
+  "en": "Company",
+  "fa": "شرکت",
+  "tr": "Şirket"
  },
  {
   "en": "Connect to the Android phone first.",
@@ -760,6 +875,11 @@
   "tr": "Kişi kaydedilmedi"
  },
  {
+  "en": "Contact photos",
+  "fa": "عکس مخاطبین",
+  "tr": "Kişi fotoğrafları"
+ },
+ {
   "en": "Contacts",
   "fa": "مخاطبین",
   "tr": "Kişiler"
@@ -790,6 +910,11 @@
   "tr": "Kopyalandı"
  },
  {
+  "en": "Copied: %lld",
+  "fa": "کپی شد: %lld",
+  "tr": "Kopyalandı: %lld"
+ },
+ {
   "en": "Copy",
   "fa": "کپی",
   "tr": "Kopyala"
@@ -798,6 +923,11 @@
   "en": "Copy %@",
   "fa": "کپی %@",
   "tr": "%@ kopyala"
+ },
+ {
+  "en": "Copy %lld photos",
+  "fa": "کپی %lld عکس",
+  "tr": "%lld fotoğrafı kopyala"
  },
  {
   "en": "Copy code",
@@ -830,6 +960,16 @@
   "tr": "Numarayı kopyala"
  },
  {
+  "en": "Copy photos to Android phone",
+  "fa": "کپی عکس‌ها به گوشی اندروید",
+  "tr": "Fotoğrafları Android telefona kopyala"
+ },
+ {
+  "en": "Copy photos to the Android phone?",
+  "fa": "عکس‌ها به گوشی اندروید کپی شوند؟",
+  "tr": "Fotoğraflar Android telefona kopyalansın mı?"
+ },
+ {
   "en": "Could not copy contacts: %@",
   "fa": "کپی مخاطبین نشد: %@",
   "tr": "Kişiler kopyalanamadı: %@"
@@ -838,6 +978,11 @@
   "en": "Could not reach the Android phone. Join its hotspot, or the same Wi-Fi, and try again.",
   "fa": "گوشی اندروید در دسترس نبود. به هات‌اسپات آن یا همان وای‌فای وصل شوید و دوباره امتحان کنید.",
   "tr": "Android telefona ulaşılamadı. Hotspot'una veya aynı Wi-Fi'ye bağlanıp yeniden deneyin."
+ },
+ {
+  "en": "Could not save to iPhone Contacts. It is saved on the Android phone.",
+  "fa": "در مخاطبین آیفون ذخیره نشد. روی گوشی اندروید ذخیره شده است.",
+  "tr": "iPhone Kişiler'e kaydedilemedi. Android telefona kaydedildi."
  },
  {
   "en": "Could not save to iPhone Contacts. The SimLinkX save request was sent separately.",
@@ -1155,6 +1300,11 @@
   "tr": "Projeye yıldız verin"
  },
  {
+  "en": "Glass buttons use your iPhone's own design.",
+  "fa": "دکمه‌های شیشه‌ای از طراحی خود آیفون شما هستند.",
+  "tr": "Cam düğmeler iPhone'unuzun kendi tasarımını kullanır."
+ },
+ {
   "en": "Health check",
   "fa": "بررسی سلامت",
   "tr": "Sağlık kontrolü"
@@ -1315,6 +1465,11 @@
   "tr": "Android telefona bağlanın"
  },
  {
+  "en": "Keep SimLinkX open. It waits during a call and goes on afterwards.",
+  "fa": "SimLinkX را باز نگه دارید. هنگام تماس صبر می‌کند و بعد ادامه می‌دهد.",
+  "tr": "SimLinkX'i açık tutun. Arama sırasında bekler, sonra devam eder."
+ },
+ {
   "en": "Keep both phones nearby. Scan it here, or point this iPhone's Camera at it and tap Open in SimLinkX. You can also enter the code manually from the scanner.",
   "fa": "دو گوشی را نزدیک هم نگه دارید. کد را همین‌جا اسکن کنید، یا دوربین آیفون را روی آن بگیرید و Open in SimLinkX را بزنید. در صفحهٔ اسکن می‌توانید کد را دستی هم وارد کنید.",
   "tr": "İki telefonu da yakında tutun. Kodu burada tarayın veya bu iPhone'un Kamera'sını ona tutup SimLinkX'da Aç'a dokunun. Kodu tarayıcıdan elle de girebilirsiniz."
@@ -1470,6 +1625,11 @@
   "tr": "Mobil veri"
  },
  {
+  "en": "Move and zoom",
+  "fa": "جابه‌جا و بزرگ کنید",
+  "tr": "Taşıyın ve yakınlaştırın"
+ },
+ {
   "en": "Move here",
   "fa": "انتقال به اینجا",
   "tr": "Buraya taşı"
@@ -1585,6 +1745,11 @@
   "tr": "Arama yapılmaz ve hiçbir ayar kendiliğinden değişmez. Android telefonda da aynı sayfa var: SimLinkX › Sağlık kontrolü."
  },
  {
+  "en": "No calls",
+  "fa": "تماسی نیست",
+  "tr": "Arama yok"
+ },
+ {
   "en": "No carrier menu is open (it may have timed out)",
   "fa": "منوی اپراتور باز نیست؛ شاید زمانش تمام شده باشد.",
   "tr": "Açık operatör menüsü yok (süresi dolmuş olabilir)."
@@ -1613,6 +1778,21 @@
   "en": "No new contacts to import.",
   "fa": "مخاطب جدیدی برای وارد کردن نیست.",
   "tr": "İçe aktarılacak yeni kişi yok."
+ },
+ {
+  "en": "No number to paste",
+  "fa": "شماره‌ای برای چسباندن نیست",
+  "tr": "Yapıştırılacak numara yok"
+ },
+ {
+  "en": "No photo for someone? Their number must be saved with a photo in this iPhone's Contacts.",
+  "fa": "عکس کسی نیامد؟ شمارهٔ او باید در مخاطبین این آیفون همراه با عکس ذخیره شده باشد.",
+  "tr": "Birinin fotoğrafı yok mu? Numarası bu iPhone'un Kişiler uygulamasında fotoğrafla kayıtlı olmalıdır."
+ },
+ {
+  "en": "No photos to copy",
+  "fa": "عکسی برای کپی نیست",
+  "tr": "Kopyalanacak fotoğraf yok"
  },
  {
   "en": "No recent calls",
@@ -1655,6 +1835,11 @@
   "tr": "Denetlenmedi"
  },
  {
+  "en": "Not copied: %lld",
+  "fa": "کپی نشد: %lld",
+  "tr": "Kopyalanamadı: %lld"
+ },
+ {
   "en": "Not deleted",
   "fa": "حذف نشد",
   "tr": "Silinmedi"
@@ -1685,6 +1870,11 @@
   "tr": "Eşleştirilmedi"
  },
  {
+  "en": "Not possible during a call. Try again when it has ended.",
+  "fa": "هنگام تماس نمی‌شود. بعد از پایان تماس دوباره امتحان کنید.",
+  "tr": "Arama sırasında yapılamaz. Arama bitince yeniden deneyin."
+ },
+ {
   "en": "Not ready",
   "fa": "آماده نیست",
   "tr": "Hazır değil"
@@ -1713,6 +1903,11 @@
   "en": "Not the same numbers. Play them again and try once more.",
   "fa": "عددها یکی نبود. دوباره پخش کنید و یک بار دیگر امتحان کنید.",
   "tr": "Sayılar aynı değil. Yeniden çalıp bir daha deneyin."
+ },
+ {
+  "en": "Note",
+  "fa": "یادداشت",
+  "tr": "Not"
  },
  {
   "en": "Nothing was changed.",
@@ -1820,6 +2015,11 @@
   "tr": "Bir kez yeterli: VPN'i paylaş açıkken bu iPhone'daki uygulamalar erişim noktası üzerinden telefonun VPN'ini kullanır; kapalıyken doğrudan çıkar. Erişim noktasının adresi değişirse URL'yi güncelleyin."
  },
  {
+  "en": "Only some contacts are allowed",
+  "fa": "فقط بعضی مخاطب‌ها مجازند",
+  "tr": "Yalnızca bazı kişilere izin verildi"
+ },
+ {
   "en": "Open",
   "fa": "باز",
   "tr": "Açık"
@@ -1848,6 +2048,11 @@
   "en": "Open a page that shows your IP address: it shows the VPN's.",
   "fa": "صفحه‌ای را که IP شما را نشان می‌دهد باز کنید: IP همان VPN را نشان می‌دهد.",
   "tr": "IP adresinizi gösteren bir sayfa açın: VPN'inkini gösterir."
+ },
+ {
+  "en": "Open iPhone Settings",
+  "fa": "باز کردن تنظیمات آیفون",
+  "tr": "iPhone Ayarları'nı aç"
  },
  {
   "en": "Open-source licences",
@@ -1950,9 +2155,24 @@
   "tr": "Telefonun varsayılanı"
  },
  {
+  "en": "Photo",
+  "fa": "عکس",
+  "tr": "Fotoğraf"
+ },
+ {
+  "en": "Photo not saved",
+  "fa": "عکس ذخیره نشد",
+  "tr": "Fotoğraf kaydedilemedi"
+ },
+ {
   "en": "Photos & files",
   "fa": "عکس و فایل",
   "tr": "Fotoğraf ve dosyalar"
+ },
+ {
+  "en": "Photos already on the Android phone stay as they are. Nothing changes on this iPhone.",
+  "fa": "عکس‌های موجود روی گوشی اندروید دست نمی‌خورند. در این آیفون هم چیزی عوض نمی‌شود.",
+  "tr": "Android telefondaki mevcut fotoğraflar olduğu gibi kalır. Bu iPhone'da hiçbir şey değişmez."
  },
  {
   "en": "Picture guide",
@@ -2085,9 +2305,29 @@
   "tr": "Kaldır"
  },
  {
+  "en": "Remove birthday",
+  "fa": "حذف تولد",
+  "tr": "Doğum gününü kaldır"
+ },
+ {
+  "en": "Remove email",
+  "fa": "حذف ایمیل",
+  "tr": "E-postayı kaldır"
+ },
+ {
   "en": "Remove from Favourites",
   "fa": "حذف از موردعلاقه‌ها",
   "tr": "Favorilerden Kaldır"
+ },
+ {
+  "en": "Remove number",
+  "fa": "حذف شماره",
+  "tr": "Numarayı kaldır"
+ },
+ {
+  "en": "Removed from Favourites",
+  "fa": "از مورد علاقه‌ها حذف شد",
+  "tr": "Favorilerden kaldırıldı"
  },
  {
   "en": "Renewal",
@@ -2205,6 +2445,11 @@
   "tr": "Alınan fotoğrafları Fotoğraflar'a kaydet"
  },
  {
+  "en": "Saving…",
+  "fa": "در حال ذخیره…",
+  "tr": "Kaydediliyor…"
+ },
+ {
   "en": "Scan Pairing Code",
   "fa": "اسکن کد جفت‌سازی",
   "tr": "Eşleştirme Kodunu Tara"
@@ -2268,6 +2513,11 @@
   "en": "Searching for Android phone…",
   "fa": "در حال جست‌وجوی گوشی اندرویدی…",
   "tr": "Android telefon aranıyor…"
+ },
+ {
+  "en": "Searching for network…",
+  "fa": "در حال پیدا کردن شبکه…",
+  "tr": "Şebeke aranıyor…"
  },
  {
   "en": "Searching…",
@@ -2410,6 +2660,11 @@
   "tr": "Uyarıları Göster"
  },
  {
+  "en": "Show again",
+  "fa": "نمایش دوباره",
+  "tr": "Yeniden göster"
+ },
+ {
   "en": "Show calls in the Phone app",
   "fa": "نمایش تماس‌ها در برنامه Phone",
   "tr": "Aramaları Telefon uygulamasında göster"
@@ -2433,6 +2688,11 @@
   "en": "Show the pairing code",
   "fa": "نمایش کد جفت‌سازی",
   "tr": "Eşleştirme kodunu göster"
+ },
+ {
+  "en": "Show your contacts' photos",
+  "fa": "عکس مخاطبین را نشان بده",
+  "tr": "Kişilerinizin fotoğraflarını gösterin"
  },
  {
   "en": "Shows both SIMs' signal, the Android phone's battery and the call in progress.",
@@ -2505,6 +2765,11 @@
   "tr": "SimLinkX bu aramaları reddeder ve bu mesajları cihazlarınıza iletmez."
  },
  {
+  "en": "SimLinkX shows the photo saved on the Android phone. If there is none, it shows the one from this iPhone, found by phone number.",
+  "fa": "SimLinkX اول عکس ذخیره‌شده روی گوشی اندروید را نشان می‌دهد. اگر نبود، عکس همین آیفون را از روی شماره پیدا می‌کند.",
+  "tr": "SimLinkX, Android telefonda kayıtlı fotoğrafı gösterir. Yoksa bu iPhone'daki fotoğrafı telefon numarasından bulur."
+ },
+ {
   "en": "SimLinkX › Settings › Connection & hotspot. The hotspot must be on to see the address.",
   "fa": "SimLinkX › تنظیمات › اتصال و هات‌اسپات. برای دیدن نشانی، هات‌اسپات باید روشن باشد.",
   "tr": "SimLinkX › Ayarlar › Bağlantı ve hotspot. Adresi görmek için hotspot açık olmalı."
@@ -2513,6 +2778,11 @@
   "en": "SimLinkX › Settings › Connection & hotspot: Use the Android phone's VPN.",
   "fa": "SimLinkX › تنظیمات › اتصال و هات‌اسپات: استفاده از VPN گوشی اندروید.",
   "tr": "SimLinkX › Ayarlar › Bağlantı ve hotspot: Android telefonun VPN'ini kullan."
+ },
+ {
+  "en": "Skipped, the number belongs to several contacts: %lld",
+  "fa": "رد شد، شماره برای چند مخاطب است: %lld",
+  "tr": "Atlandı, numara birden çok kişiye ait: %lld"
  },
  {
   "en": "So the person you call hears you.",
@@ -2580,6 +2850,11 @@
   "tr": "Destek"
  },
  {
+  "en": "Switches a SIM of the Android phone off or on without airplane mode. The other SIM, Wi-Fi and Bluetooth stay on.",
+  "fa": "یک سیم‌کارت گوشی اندروید را بدون حالت هواپیما خاموش یا روشن می‌کند. سیم‌کارت دیگر، وای‌فای و بلوتوث روشن می‌مانند.",
+  "tr": "Android telefonun bir SIM'ini uçak modu olmadan kapatır veya açar. Diğer SIM, Wi-Fi ve Bluetooth açık kalır."
+ },
+ {
   "en": "Sync everything again",
   "fa": "همگام‌سازی کامل دوباره",
   "tr": "Her şeyi yeniden eşitle"
@@ -2588,6 +2863,11 @@
   "en": "Syncing…",
   "fa": "در حال همگام‌سازی…",
   "tr": "Eşitleniyor…"
+ },
+ {
+  "en": "Take a photo",
+  "fa": "گرفتن عکس",
+  "tr": "Fotoğraf çek"
  },
  {
   "en": "Tap Pair iPhone there: a QR code appears.",
@@ -2660,6 +2940,16 @@
   "tr": "Android telefon yanıt vermedi."
  },
  {
+  "en": "The Android phone did not switch the SIM.",
+  "fa": "گوشی اندروید سیم‌کارت را تغییر نداد.",
+  "tr": "Android telefon SIM'i değiştirmedi."
+ },
+ {
+  "en": "The Android phone does not find this SIM.",
+  "fa": "گوشی اندروید این سیم‌کارت را پیدا نمی‌کند.",
+  "tr": "Android telefon bu SIM'i bulamıyor."
+ },
+ {
   "en": "The Android phone is not connected, so it cannot ring.",
   "fa": "گوشی اندروید وصل نیست و نمی‌تواند زنگ بخورد.",
   "tr": "Android telefon bağlı değil, bu yüzden çaldırılamıyor."
@@ -2700,6 +2990,11 @@
   "tr": "Android telefonun SIM kartında şu anda şebeke yok."
  },
  {
+  "en": "The SIM could not be switched",
+  "fa": "سیم‌کارت تغییر نکرد",
+  "tr": "SIM değiştirilemedi"
+ },
+ {
   "en": "The VPN app on the Android phone leaves SimLinkX out. Add SimLinkX to its list of apps, then it works.",
   "fa": "برنامهٔ VPN گوشی اندروید، SimLinkX را کنار گذاشته است. SimLinkX را به فهرست برنامه‌هایش اضافه کنید تا کار کند.",
   "tr": "Android telefondaki VPN uygulaması SimLinkX'i dışarıda bırakıyor. SimLinkX'i uygulama listesine ekleyin; o zaman çalışır."
@@ -2723,6 +3018,16 @@
   "en": "The app was closed. Open it again to keep receiving calls and messages from your Android phone.",
   "fa": "برنامه بسته شد. برای دریافت تماس‌ها و پیام‌های گوشی اندرویدتان دوباره بازش کنید.",
   "tr": "Uygulama kapatıldı. Android telefonunuzdan arama ve mesaj almaya devam etmek için yeniden açın."
+ },
+ {
+  "en": "The background stays in SimLinkX on this iPhone. The photo is saved on your Android phone.",
+  "fa": "پس‌زمینه در SimLinkX روی همین آیفون می‌ماند. عکس روی گوشی اندروید شما ذخیره می‌شود.",
+  "tr": "Arka plan bu iPhone'daki SimLinkX'te kalır. Fotoğraf Android telefonunuza kaydedilir."
+ },
+ {
+  "en": "The call background could not be saved on this iPhone.",
+  "fa": "پس‌زمینهٔ تماس روی این آیفون ذخیره نشد.",
+  "tr": "Arama arka planı bu iPhone’a kaydedilemedi."
  },
  {
   "en": "The call goes through your Android phone.",
@@ -2785,6 +3090,11 @@
   "tr": "Bu dosya artık sunulmuyor."
  },
  {
+  "en": "The glass look needs iOS 26 or later. Everything else works the same on this iPhone.",
+  "fa": "ظاهر شیشه‌ای به iOS 26 یا جدیدتر نیاز دارد. بقیهٔ امکانات روی این آیفون همان است.",
+  "tr": "Cam görünüm için iOS 26 veya üzeri gerekir. Diğer her şey bu iPhone'da aynı şekilde çalışır."
+ },
+ {
   "en": "The green line says the internet goes through the Android phone's VPN. A page that shows your IP address shows the VPN's.",
   "fa": "خط سبز می‌گوید اینترنت از راه VPN گوشی اندروید می‌رود. صفحه‌ای که IP شما را نشان می‌دهد، IP همان VPN را نشان می‌دهد.",
   "tr": "Yeşil satır, internetin Android telefonun VPN'inden geçtiğini söyler. IP adresinizi gösteren bir sayfa VPN'inkini gösterir."
@@ -2830,6 +3140,11 @@
   "tr": "Verilerinizi işleyen bölümler, herkese açık"
  },
  {
+  "en": "The photos go straight from this iPhone to your Android phone. Photos already there are not replaced, and nothing changes on this iPhone.",
+  "fa": "عکس‌ها مستقیم از این آیفون به گوشی اندروید شما می‌روند. عکس‌های موجود آنجا عوض نمی‌شوند و در این آیفون چیزی تغییر نمی‌کند.",
+  "tr": "Fotoğraflar doğrudan bu iPhone'dan Android telefonunuza gider. Oradaki fotoğraflar değiştirilmez ve bu iPhone'da hiçbir şey değişmez."
+ },
+ {
   "en": "The screen stays off and the phone stays silent when SimLinkX is the Android phone's default phone app.",
   "fa": "وقتی SimLinkX برنامهٔ پیش‌فرض تلفن اندروید باشد، صفحه خاموش و گوشی بی‌صدا می‌ماند.",
   "tr": "SimLinkX Android telefonun varsayılan telefon uygulaması olduğunda ekran kapalı, telefon sessiz kalır."
@@ -2863,6 +3178,11 @@
   "en": "These messages will be deleted from your Android phone and all your devices.",
   "fa": "این پیام‌ها از گوشی اندروید و همهٔ دستگاه‌هایتان حذف می‌شوند.",
   "tr": "Bu mesajlar Android telefonunuzdan ve tüm cihazlarınızdan silinecek."
+ },
+ {
+  "en": "They are in this iPhone's Contacts. Tap to see how.",
+  "fa": "عکس‌ها در مخاطبین همین آیفون هستند. برای راهنمایی بزنید.",
+  "tr": "Bu iPhone'un Kişiler uygulamasındalar. Nasıl olduğunu görmek için dokunun."
  },
  {
   "en": "They hear nothing",
@@ -2920,6 +3240,11 @@
   "tr": "Bu, Android telefonun kendi engel listesidir: hangi cihazı kullanırsanız kullanın, bu aramaları ve mesajları kendisi reddeder."
  },
  {
+  "en": "This is the only SIM that is on. Switch the other one on first.",
+  "fa": "این تنها سیم‌کارت روشن است. اول سیم‌کارت دیگر را روشن کنید.",
+  "tr": "Açık olan tek SIM bu. Önce diğerini açın."
+ },
+ {
   "en": "This message will be deleted from your Android phone and all your devices.",
   "fa": "این پیام از گوشی اندروید و همهٔ دستگاه‌هایتان حذف می‌شود.",
   "tr": "Bu mesaj Android telefonunuzdan ve tüm cihazlarınızdan silinecek."
@@ -2928,6 +3253,11 @@
   "en": "This phone supports up to %@.",
   "fa": "این گوشی تا %@ پشتیبانی می‌کند.",
   "tr": "Bu telefon en fazla %@ destekler."
+ },
+ {
+  "en": "This picture cannot be opened.",
+  "fa": "این عکس باز نمی‌شود.",
+  "tr": "Bu resim açılamıyor."
  },
  {
   "en": "This replaces the current pairing and removes the synced data from this iPhone.",
@@ -2980,6 +3310,16 @@
   "tr": "Sesinizi göndermenin başka bir yolu deneniyor…"
  },
  {
+  "en": "Turn off",
+  "fa": "خاموش کن",
+  "tr": "Kapat"
+ },
+ {
+  "en": "Turn off SIM %lld?",
+  "fa": "سیم‌کارت %lld خاموش شود؟",
+  "tr": "SIM %lld kapatılsın mı?"
+ },
+ {
   "en": "Turn on Bluetooth in Control Center.",
   "fa": "بلوتوث را از مرکز کنترل روشن کنید.",
   "tr": "Bluetooth'u Denetim Merkezi'nden açın."
@@ -3030,6 +3370,16 @@
   "tr": "Önce sesi açın ve hoparlörü ya da kulaklığı kontrol edin. Sonra Sağlık kontrolü'nü çalıştırın; ses yine yoksa sorun raporu gönderin."
  },
  {
+  "en": "Turning off…",
+  "fa": "در حال خاموش شدن…",
+  "tr": "Kapatılıyor…"
+ },
+ {
+  "en": "Turning on…",
+  "fa": "در حال روشن شدن…",
+  "tr": "Açılıyor…"
+ },
+ {
   "en": "Two numbers",
   "fa": "دو عدد",
   "tr": "İki sayı"
@@ -3055,6 +3405,11 @@
   "tr": "Bu Arayanın Engelini Kaldır"
  },
  {
+  "en": "Undo",
+  "fa": "برگرداندن",
+  "tr": "Geri al"
+ },
+ {
   "en": "Unknown",
   "fa": "ناشناس",
   "tr": "Bilinmiyor"
@@ -3073,6 +3428,11 @@
   "en": "Update SimLinkX on the Android phone to use this test.",
   "fa": "برای این آزمون، SimLinkX را در گوشی اندروید به‌روز کنید.",
   "tr": "Bu test için Android telefondaki SimLinkX'i güncelleyin."
+ },
+ {
+  "en": "Use",
+  "fa": "استفاده",
+  "tr": "Kullan"
  },
  {
   "en": "Use it on this iPhone",
@@ -3138,6 +3498,11 @@
   "en": "Was muted by the phone; fixed",
   "fa": "گوشی آن را قطع کرده بود؛ درست شد",
   "tr": "Telefon tarafından susturulmuştu; düzeltildi"
+ },
+ {
+  "en": "Website",
+  "fa": "وب‌سایت",
+  "tr": "Web sitesi"
  },
  {
   "en": "Welcome to SimLinkX",
@@ -3285,6 +3650,11 @@
   "tr": "Seçiminiz"
  },
  {
+  "en": "Your contacts' photos are on this iPhone. Allow access so that SimLinkX can show them too. It only reads them; nothing changes on the iPhone.",
+  "fa": "عکس مخاطب‌هایتان در همین آیفون است. اجازه بدهید تا در SimLinkX هم دیده شوند. اپ فقط آن‌ها را می‌خواند و چیزی در آیفون عوض نمی‌شود.",
+  "tr": "Kişilerinizin fotoğrafları bu iPhone'da. SimLinkX'in de gösterebilmesi için erişime izin verin. Yalnızca okur; iPhone'da hiçbir şey değişmez."
+ },
+ {
   "en": "Your results",
   "fa": "نتیجهٔ آزمایش شما",
   "tr": "Sonuçlarınız"
@@ -3328,6 +3698,11 @@
   "en": "iOS runs one VPN at a time. Turning this one on turns the other off.",
   "fa": "iOS هر بار فقط یک VPN را اجرا می‌کند. روشن کردن این، دیگری را خاموش می‌کند.",
   "tr": "iOS aynı anda tek VPN çalıştırır. Bunu açmak diğerini kapatır."
+ },
+ {
+  "en": "iOS takes the Dynamic Island away after 8 hours at most. Opening SimLinkX puts it back; if it is missing, tap Show again.",
+  "fa": "iOS داینامیک آیلند را حداکثر بعد از ۸ ساعت برمی‌دارد. با باز کردن SimLinkX برمی‌گردد؛ اگر نبود، «نمایش دوباره» را بزنید.",
+  "tr": "iOS, Dynamic Island'ı en fazla 8 saat sonra kaldırır. SimLinkX'i açmak geri getirir; görünmüyorsa Yeniden göster'e dokunun."
  },
  {
   "en": "iOS was not allowed to add the VPN connection. Turn the switch on again and choose Allow.",

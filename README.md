@@ -10,62 +10,57 @@
 
 Calls and texts of the SIM in your Android phone ring and arrive on your iPhone. The two phones talk to each other directly, encrypted, over the hotspot, your Wi-Fi or Bluetooth. No root, no account, no ads, no trackers.
 
-## New in 1.0.12
+## New in 1.0.13
+
+**Our biggest update so far.**
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/back-en.svg" alt="Bluetooth is out of range and the iPhone reaches the Android phone over Wi-Fi" width="100%">
-<h3>The link holds while the phone sleeps</h3>
-New in 1.0.12: with its screen off, the Android phone no longer mistakes a quiet iPhone for a lost one. When you open the iPhone app on the same Wi-Fi, the Android phone offers Wi-Fi again within seconds.
+<img src="docs/images/film/poster-en.svg" alt="A caller's picture opens to the full screen behind the name and the call buttons" width="100%">
+<h3>A call with a face</h3>
+Choose a photo and a call background for a contact. The picture fills the call screen, and the name and buttons stay clear in front of it.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/sound-en.svg" alt="The iPhone says two numbers, the other person presses them, and the iPhone confirms the voice arrives" width="100%">
-<h3>Call audio after an update</h3>
-New in 1.0.11: after an update without Wi-Fi, the Android phone now tells you at once to join Wi-Fi for about 10 seconds, so that call audio starts again. The notice goes when it runs. A download that crawls can move to our second address by itself.
+<img src="docs/images/film/simoff-en.svg" alt="The second SIM is switched off and on again while the first stays in service" width="100%">
+<h3>Switch one SIM off from the iPhone</h3>
+Take one line out of service for a while and leave the other one on. The app asks first and tells you what will not arrive. This part is still being tested.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/fav-en.svg" alt="Favourites sit on top of Calls as large cards, and one tap calls" width="100%">
-<h3>Favourites, one tap away</h3>
-The people you call most sit on top of Calls as large photo cards. Tap one to call, and arrange them as you like.
+<img src="docs/images/film/people-en.svg" alt="A finger slides over the letters and the contact list jumps along" width="100%">
+<h3>Your iPhone's contact photos</h3>
+With your permission, the photos from the iPhone's Contacts appear in calls, texts, contacts and favourites. One button copies them to the Android phone, and photos already there stay as they are.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/people-en.svg" alt="A finger slides over the letters and the contact list jumps along" width="100%">
-<h3>Contacts that feel at home</h3>
-Sorted by family name with letters at the side, your own SIM numbers on top, and one page per person with all their calls. You can delete contacts too.
+<img src="docs/images/film/quick-en.svg" alt="Answer is tapped on the iPhone and the caller's voice arrives right away" width="100%">
+<h3>Your voice goes out at once</h3>
+When the other person answers, your voice no longer waits for a late message between the phones. If Wi-Fi stalls, Bluetooth takes over sooner and stays until the call ends.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <img src="docs/images/film/readall-en.svg" alt="A text is opened on the iPhone and its notification leaves the Android phone" width="100%">
-<h3>Read it once</h3>
-Open a text on the iPhone and it no longer waits for you on the Android phone. You allow this once in Android's settings, with a short guide.
-</td>
-<td width="50%" valign="top">
-<img src="docs/images/film/quick-en.svg" alt="Answer is tapped on the iPhone and the caller's voice arrives right away" width="100%">
-<h3>Sooner in both directions</h3>
-After you answer, the other person hears you sooner. When Wi-Fi stalls in a call, Bluetooth takes over faster and the call stays there until Wi-Fi is good again.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="docs/images/film/speak-en.svg" alt="The speaker setting is switched on and the next call starts on the loudspeaker" width="100%">
-<h3>Start on speaker</h3>
-If you like, every call plays from the loudspeaker from its first moment. Headphones and the car keep their place.
+<h3>Seen here, seen there</h3>
+Texts from short service numbers now leave the Android phone's notifications too. A missed call you return from the iPhone goes from the Android phone as well.
 </td>
 <td width="50%" valign="top">
 <img src="docs/images/film/dial-en.svg" alt="The Android call screen switches between the keypad and recent calls sorted by day" width="100%">
-<h3>Every call has its time</h3>
-Calls in a row become one line with a count. The clock shows for older days as well, and the i opens the details.
+<h3>A shorter page for each person</h3>
+The last three calls stand on top and the rest have a page of their own. Company, birthday, address, website and note can be edited.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/getand-en.svg" alt="The app leaves simlinkx.app, downloads to the Android phone and is installed" width="100%">
-<h3>The app tells you about updates</h3>
-The Android app looks for a new version three times a day. If there is one, a card on its home screen and a notification stay until you update. One switch turns the check off.
+<img src="docs/images/film/island-en.svg" alt="The Dynamic Island opens and shows both SIMs and the Android battery" width="100%">
+<h3>The Dynamic Island comes back</h3>
+Each time you open the app it is shown anew, so it does not run out unnoticed. Its battery no longer turns pale while the phones are connected.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/fav-en.svg" alt="Favourites sit on top of Calls as large cards, and one tap calls" width="100%">
+<h3>Small things put right</h3>
+Removing one favourite takes away only that one, with Undo. Hold a typed number to copy it. A new contact is shown as saved only when the Android phone has it.
 </td>
 </tr>
 </table>
