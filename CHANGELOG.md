@@ -6,7 +6,7 @@
 
 ### 1.0.13
 
-**Our biggest update so far.** Android 1.0.13 is on the site now. On iPhone and Apple Watch it comes through TestFlight once Apple has reviewed it.
+**Our biggest update so far.** Android 1.0.13 is on the site now. On iPhone and Apple Watch it is open to everyone through TestFlight.
 
 - **A call with a face.** Choose a photo and a call background for a contact. The picture fills the call screen, and the name and buttons stay clear in front of it.
 - **Switch one SIM off from the iPhone.** Take one line out of service for a while and leave the other one on. The app asks first and tells you what will not arrive. This part is still being tested.
@@ -113,7 +113,7 @@
 
 ### ‏1.0.13
 
-**‏بزرگ‌ترین آپدیت SimLinkX تا امروز.** اندروید 1.0.13 همین حالا روی سایت است. نسخهٔ آیفون و اپل واچ بعد از بررسی اپل از راه TestFlight می‌رسد.
+**‏بزرگ‌ترین آپدیت SimLinkX تا امروز.** اندروید 1.0.13 همین حالا روی سایت است. نسخهٔ آیفون و اپل واچ هم از راه TestFlight برای همه باز است.
 
 - **‏تماس با عکس تمام‌صفحه.** برای هر مخاطب عکس و پس‌زمینهٔ تماس انتخاب کنید. عکس همهٔ صفحهٔ تماس را می‌گیرد و نام و دکمه‌ها جلوی آن خوانا می‌مانند.
 - **‏خاموش کردن یک سیم‌کارت از آیفون.** یک خط را مدتی از سرویس خارج کنید و خط دیگر روشن بماند. اپ اول می‌پرسد و می‌گوید چه چیزی نمی‌رسد. این بخش هنوز در حال آزمایش است.
@@ -220,7 +220,7 @@
 
 ### 1.0.13
 
-**Bugüne kadarki en büyük güncellememiz.** Android 1.0.13 şimdi sitede. iPhone ve Apple Watch sürümü, Apple incelemesinden sonra TestFlight ile gelir.
+**Bugüne kadarki en büyük güncellememiz.** Android 1.0.13 şimdi sitede. iPhone ve Apple Watch sürümü de TestFlight ile herkese açık.
 
 - **Yüzü olan bir arama.** Bir kişi için fotoğraf ve arama arka planı seçin. Resim arama ekranını doldurur, ad ve düğmeler önünde okunaklı kalır.
 - **Bir SIM'i iPhone'dan kapatın.** Bir hattı bir süre kapatın, diğeri açık kalsın. Uygulama önce sorar ve nelerin gelmeyeceğini söyler. Bu bölüm hâlâ test ediliyor.
