@@ -1,0 +1,290 @@
+<p align="center"><img src="docs/images/icon.svg" width="104" alt="SimLinkX"></p>
+<h1 align="center">SimLinkX</h1>
+<p align="center"><b>Android telefonunuzun SIM'i iPhone, Apple Watch ve Windows bilgisayarınızda.</b><br>Gizlilik, ücretsiz.</p>
+
+<p align="center"><a href="README.md"><img src="docs/images/buttons/lang-en.svg" width="112" alt="English"></a> <a href="README.fa.md"><img src="docs/images/buttons/lang-fa.svg" width="112" alt="فارسی"></a> <a href="README.tr.md"><img src="docs/images/buttons/lang-tr-on.svg" width="112" alt="Türkçe"></a></p>
+
+<a id="download"></a>
+
+<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-tr.svg" width="190" alt="Android: APK indir"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-tr.svg" width="190" alt="iPhone: TestFlight&#x27;tan al"></a> <a href="docs/tr/watch.md"><img src="docs/images/buttons/watch-tr.svg" width="190" alt="Apple Watch: iPhone ile gelir"></a><br><a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-tr.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.0/SimLinkX-Setup-1.0.0.exe"><img src="docs/images/buttons/exe-tr.svg" width="190" alt="Windows EXE: Doğrudan indirme"></a></p>
+
+<p align="center"><a href="https://simlinkx.app/tr/"><img src="docs/images/buttons/site-tr.svg" width="150" alt="Web sitesi: simlinkx.app"></a> <a href="https://simlinkx.ir/tr/"><img src="docs/images/buttons/iran-tr.svg" width="150" alt="İran içinde: simlinkx.ir"></a> <a href="https://t.me/simlinkx"><img src="docs/images/buttons/telegram-tr.svg" width="150" alt="Telegram: @simlinkx"></a> <a href="https://www.instagram.com/simlinkx_app/"><img src="docs/images/buttons/instagram-tr.svg" width="150" alt="Instagram: @simlinkx_app"></a></p>
+
+<p align="center"><b><a href="#download">İndir</a> · <a href="#setup">Hızlı kurulum</a> · <a href="#new">Yenilikler</a> · <a href="#features">Özellikler</a> · <a href="#guides">Rehberler</a> · <a href="#privacy">Gizlilik</a></b></p>
+
+<p align="center"><img src="docs/images/film/hero-tr.svg" alt="Android telefona gelen arama iPhone ve Apple Watch'ta çalar, iPhone'dan yanıtlanır" width="720"></p>
+
+Android telefonunuzdaki SIM'in aramaları ve mesajları diğer cihazlarınızda çalar ve görünür. Cihazlar erişim noktası, Wi-Fi veya Bluetooth üzerinden doğrudan ve şifreli konuşur. Root yok, hesap yok, reklam yok, izleyici yok.
+
+## İndir
+
+| Şuna yükleyin | Uygulama | Gereken |
+| --- | --- | --- |
+| **SIM takılı Android telefon** | [**APK'yı indirin**](https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk) | Android 8 veya üzeri. Arama sesi Android 11 veya üzeri ister ve modele bağlıdır; tüm özellikler Android 12 ile |
+| **iPhone** | [**TestFlight'tan alın**](https://testflight.apple.com/join/TDsTpPAN) | iOS 16 veya üzeri |
+| **Apple Watch** | [**iPhone uygulamasıyla gelir**](docs/tr/watch.md) | watchOS 10 veya üzeri, isteğe bağlı |
+| **Windows bilgisayar** | [**Microsoft Store'dan edinin**](https://apps.microsoft.com/detail/9P7BGQHMD401) | Windows 10 (2004) veya 11, 64 bit |
+| **Windows, Store olmadan** | [**EXE kurulumunu indirin**](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.0/SimLinkX-Setup-1.0.0.exe) | Aynısı. İmzasız olduğundan Windows bir kez uyarabilir |
+
+Android telefonla başlayın; diğer tüm cihazlar ona bağlanır. [Tüm sürümler ve SHA-256](https://github.com/SimLinkX/SimLinkX-App/releases) · [EXE hakkında](docs/tr/windows.md#exe)
+
+<a id="setup"></a>
+
+## Hızlı kurulum
+
+1. **Android:** APK'yı SIM takılı telefona kurun ve ekrandaki adımları izleyin.
+2. **iPhone veya Windows:** uygulamayı kurup açın.
+3. **Eşleştirme:** Android'de QR kodunu gösterin, iPhone'un veya bilgisayarın kamerasıyla tarayın. Hepsi bu.
+
+[Resimlerle adım adım](docs/tr/setup.md)
+
+<p align="center"><a href="https://simlinkx.app/tr/video/"><img src="docs/images/intro.jpg" width="240" alt="Tanıtım videosunu izleyin"></a><br>▶ <b><a href="https://simlinkx.app/tr/video/">Tanıtım videosunu izleyin</a></b> (52 saniye, Farsça)</p>
+
+<a id="windows"></a>
+
+## Windows için SimLinkX
+
+<p align="center"><img src="docs/images/film/pc-tr.svg" alt="Android telefonun araması ve mesajı dizüstü bilgisayara gelir ve orada yanıtlanır" width="640"></p>
+
+SIM, Android telefonda kalır. Aramaları bilgisayarın mikrofonu ve hoparlörüyle yanıtlayın, mesajları gerçek klavyeyle yazın.
+
+- **Aramalar.** Çalma, yanıtlama, reddetme, sessize alma, bekletme, tuş takımı ve kulaklık ya da hoparlör seçimi.
+- **Mesajlar.** Okuyun, arayın, yazın ve zamanlayın. Giriş kodunu tek tıkla kopyalayın.
+- **Mesajla reddetme.** Hazır bir cümle seçin, arayana gitsin.
+- **Kişiler.** Fotoğraflar, favoriler ve düzenleme.
+- **İki SIM.** Her zaman renkle ayrılır; telefonun sinyali ve pili de görünür.
+- **Operatör kodları.** *123# çevirin ve menüyü yanıtlayın.
+
+<p align="center"><img src="docs/images/windows-tr.webp" width="720" alt="Windows için SimLinkX"></p>
+
+Bu, Windows için ilk sürümdür. Bir sorun olursa uygulamanın Ayarlar bölümünden bize rapor gönderin. [Windows uygulaması hakkında](docs/tr/windows.md)
+
+<a id="new"></a>
+
+## Yeni: 1.0.13
+
+**Bugüne kadarki en büyük güncellememiz**
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/poster-tr.svg" alt="Arayanın fotoğrafı, adın ve arama düğmelerinin arkasında tam ekran olur" width="100%">
+<h3>Yüzü olan bir arama</h3>
+Bir kişi için fotoğraf ve arama arka planı seçin. Resim arama ekranını doldurur, ad ve düğmeler önünde okunaklı kalır.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/simoff-tr.svg" alt="İkinci SIM kapatılıp yeniden açılır, birincisi hizmette kalır" width="100%">
+<h3>Bir SIM'i iPhone'dan kapatın</h3>
+Bir hattı bir süre kapatın, diğeri açık kalsın. Uygulama önce sorar ve nelerin gelmeyeceğini söyler. Bu bölüm hâlâ test ediliyor.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/people-tr.svg" alt="Parmak harflerin üzerinde kayar, kişi listesi de onunla atlar" width="100%">
+<h3>iPhone'unuzdaki kişi fotoğrafları</h3>
+İzninizle iPhone Kişiler'deki fotoğraflar aramalarda, mesajlarda, kişilerde ve favorilerde görünür. Tek düğme bunları Android telefona kopyalar; oradaki fotoğraflar olduğu gibi kalır.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/quick-tr.svg" alt="iPhone'da Yanıtla'ya dokunulur ve arayanın sesi hemen gelir" width="100%">
+<h3>Sesiniz hemen gider</h3>
+Karşı taraf yanıtladığında sesiniz artık telefonlar arasındaki geç bir mesajı beklemez. Wi-Fi takılırsa Bluetooth daha erken devralır ve arama bitene kadar kalır.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/readall-tr.svg" alt="Mesaj iPhone'da açılır, bildirimi Android telefondan kalkar" width="100%">
+<h3>Burada görüldü, orada da</h3>
+Kısa servis numaralarından gelen mesajların bildirimi artık Android telefondan da gider. iPhone'dan geri aradığınız cevapsız arama Android'den de kalkar.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/dial-tr.svg" alt="Android arama ekranı tuş takımı ile güne göre sıralı son aramalar arasında geçiş yapar" width="100%">
+<h3>Her kişi için daha kısa sayfa</h3>
+Son üç arama üstte, diğerleri kendi sayfasında. Şirket, doğum günü, adres, web sitesi ve not düzenlenebilir.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/island-tr.svg" alt="Dynamic Island açılır, iki SIM'i ve Android pilini gösterir" width="100%">
+<h3>Dynamic Island geri gelir</h3>
+Uygulamayı her açtığınızda yeniden gösterilir, fark edilmeden sona ermez. Telefonlar bağlıyken pili artık solmaz.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/fav-tr.svg" alt="Favoriler Aramalar'ın üstünde büyük kartlar halinde durur, tek dokunuş arar" width="100%">
+<h3>Düzeltilen küçük şeyler</h3>
+Bir favoriyi kaldırmak yalnızca onu kaldırır, geri alınabilir. Yazılan numarayı kopyalamak için basılı tutun. Yeni kişi, ancak Android telefonda gerçekten varsa kaydedildi olarak görünür.
+</td>
+</tr>
+</table>
+
+Tüm sürümler: [CHANGELOG](CHANGELOG.md) · [sitede animasyonlarla](https://simlinkx.app/tr/changes/)
+
+<a id="features"></a>
+
+## Özellikler
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/vpn-tr.svg" alt="iPhone trafiği Android telefonun VPN'inden geçer, VPN durunca durur" width="100%">
+<h3>VPN'iniz iPhone'da</h3>
+Trafik, Android telefonunuzda çalışan VPN'den geçer ve o VPN durursa durur.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/codes-tr.svg" alt="*123# aramak operatör menüsünü iPhone'da açar" width="100%">
+<h3>Operatör kodları</h3>
+*123# çevirin, operatör menüsünü iPhone'da yanıtlayın.
+</td>
+</tr>
+</table>
+
+### Apple Watch'ta
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/answer-tr.svg" alt="Saatte Yanıtla'ya dokununca arama iPhone'da bağlanır" width="100%">
+<h3>Saatten yanıtlayın</h3>
+Saatte Yanıtla'ya dokunun, iPhone'dan konuşun.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/wmsg-tr.svg" alt="Mesaj saatte okunur ve tek dokunuşla yanıtlanır" width="100%">
+<h3>Okuyun ve yanıtlayın</h3>
+Mesajı okuyun, tek dokunuşla yanıtlayın.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/wsims-tr.svg" alt="Saat iki SIM'in sinyalini ve Android pilini gösterir" width="100%">
+<h3>İki SIM</h3>
+İki SIM'in sinyali ve Android'in pili.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/widget-tr.svg" alt="İki SIM sinyali, Android pili, cevapsız arama ve okunmamış mesajlı saat kadranı" width="100%">
+<h3>Saat kadranında</h3>
+Sinyal, pil, cevapsız aramalar ve okunmamış mesajlar.
+</td>
+</tr>
+</table>
+
+[Saati kurun](docs/tr/watch.md)
+
+### Ekranda
+
+<p align="center"><img src="docs/images/iphone-incoming.jpg" width="200" alt="Gelen arama"> <img src="docs/images/iphone-messages.jpg" width="200" alt="Mesajlar"> <img src="docs/images/iphone-live.jpg" width="200" alt="Kilit ekranı"></p>
+
+<a id="guides"></a>
+
+## Rehberler
+
+| | |
+| --- | --- |
+| Kurulum | [Aç](docs/tr/setup.md) |
+| iPhone'da VPN | [Aç](docs/tr/vpn.md) |
+| Apple Watch | [Aç](docs/tr/watch.md) |
+| Windows | [Aç](docs/tr/windows.md) |
+| Şeffaflık | [Aç](docs/tr/transparency.md) |
+| Adım adım kayıt gönderme | [Aç](docs/tr/logs.md) |
+| Sorular | [Aç](docs/tr/faq.md) |
+
+[Denenen telefonlar](COMPATIBILITY.md) · [Neler değişti](CHANGELOG.md) · [Çeviriler](translations/) · [Güvenlik](SECURITY.md)
+
+<a id="privacy"></a>
+
+## Aramalarınız ve mesajlarınız bize asla ulaşmaz
+
+SimLinkX, kendi iki telefonunuz arasında bir köprüdür. Neyin nereye gittiğini, neyi görebildiğimizi ve göremediğimizi, buna karar veren kodla birlikte burada gösteriyoruz. [Tüm veriler ve izinler](docs/tr/transparency.md)
+
+Aşağıdaki parçalar, bugün uygulamalarda ve aktarıcıda çalışan koddandır.
+
+### 1 · Uyandırma Android telefonunuzda mühürlenir
+
+```kotlin
+// Android app · the incoming-call wake-up, sealed before it leaves the phone
+internal fun seal(key: ByteArray, plain: ByteArray): String {
+    val nonce = ByteArray(12).also(rnd::nextBytes)        // rnd = SecureRandom
+    val c = Cipher.getInstance("AES/GCM/NoPadding")
+    c.init(Cipher.ENCRYPT_MODE, SecretKeySpec(key, "AES"), GCMParameterSpec(128, nonce))
+    c.updateAAD(AAD)
+    return Base64.encodeToString(nonce + c.doFinal(plain), Base64.NO_WRAP)
+}
+// `key` is 256 bits, made on YOUR iPhone and handed to your Android phone over the
+// encrypted link when you pair. We never receive it.
+```
+
+### 2 · Aktarıcı onu yalnızca iletir
+
+```python
+# SimLinkX relay · what it does with that wake-up
+def push(b):
+    token, c = b["token"], b["c"]          # c = the sealed blob above
+    payload = {"c": c, "aps": {}}          # passed on to Apple as is
+    ...send to Apple Push for this one device...
+    stats[f"push {code}"] += 1             # only a counter is kept
+# Tokens and payloads are never written to disk. Request logging is off.
+```
+
+### 3 · Uygulamaların bağlandığı adreslerin tam listesi
+
+```text
+Every internet address in the SimLinkX apps (Android and iPhone):
+
+  https://simlinkx.app/api/push       ring the iPhone and Apple Watch (sealed, see above)
+  https://simlinkx.app/api/ring       answer, decline and end of a call for the Apple Watch (sealed, while it rings)
+  https://simlinkx.app/api/logs       a problem report, only when you tap Send
+  https://simlinkx.app/api/feedback   your feedback, only when you tap Send
+  https://simlinkx.app/download/      the Android app's update check (three times a day, can be turned off) and download (sends nothing about you)
+  https://simlinkx.app/...            these web pages (privacy, help), opened by you
+
+Only when simlinkx.app does not answer (from version 1.0.10), our official address inside Iran:
+
+  https://simlinkx.ir/api/push, /api/ring       hands the same sealed bytes on to simlinkx.app
+  https://simlinkx.ir/api/logs, /api/feedback   the same report or feedback, only when you tap Send
+  https://simlinkx.ir/download/, /...           the same update check, download and web pages
+
+Links such as Telegram or Maps open in their own app, only when you tap them.
+
+Nothing else. No analytics, no ads, no crash reporters, no third-party SDKs.
+```
+
+### Bağımsız inceleme
+
+**Güvenlik mühendisleri: lütfen bunu inceleyin.** SimLinkX tamamen açık kaynak değildir, ancak gizliliğinizi belirleyen bölümler incelemeye açıktır: güvenlik araştırmacıları geri bildirim sayfasından bağlantı, şifreleme ve aktarıcı kodu için okuma erişimi isteyebilir. [İnceleme iste](https://simlinkx.app/tr/feedback/) · [SECURITY.md](SECURITY.md)
+
+## Daha iyi olmasına yardım edin
+
+Arama sesi her Android modelinde farklı çalışır. [Telefonunuzu 444 model arasında bulun](https://simlinkx.app/tr/phones/), SimLinkX'i bir süre kullanın ve kaydını gönderin:
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/la1-tr.svg" alt="Ayarları açın: Android telefonda SimLinkX'i açın ve üstteki dişliye dokunun." width="100%">
+<h3>1. Ayarları açın</h3>
+Android telefonda SimLinkX'i açın ve üstteki dişliye dokunun.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/la2-tr.svg" alt="Kayıt gönder'e dokunun: Geliştirmemize yardım edin bölümüne inin ve Kayıt gönder'e dokunun. Rapor en fazla yarım dakikada hazır olur." width="100%">
+<h3>2. Kayıt gönder'e dokunun</h3>
+Geliştirmemize yardım edin bölümüne inin ve Kayıt gönder'e dokunun. Rapor en fazla yarım dakikada hazır olur.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/film/la3-tr.svg" alt="Göz atın: Numaralar, isimler ve mesaj metinleri zaten kaldırılmıştır. İstediğiniz kadar okuyun." width="100%">
+<h3>3. Göz atın</h3>
+Numaralar, isimler ve mesaj metinleri zaten kaldırılmıştır. İstediğiniz kadar okuyun.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/film/la4-tr.svg" alt="SimLinkX'e gönder'e dokunun: Hepsi bu. Ulaştığında “Kayıtlar gönderildi. Teşekkürler!” yazısını görürsünüz." width="100%">
+<h3>4. SimLinkX'e gönder'e dokunun</h3>
+Hepsi bu. Ulaştığında “Kayıtlar gönderildi. Teşekkürler!” yazısını görürsünüz.
+</td>
+</tr>
+</table>
+
+[iPhone için aynısı](docs/tr/logs.md). [Telefonunuzu bize de anlatabilirsiniz](https://github.com/SimLinkX/SimLinkX-App/issues/new/choose). **Buradaki kayıtlar herkese açıktır: numara, ad, mesaj veya günlük dosyası paylaşmayın.**
+
+## Bu depo hakkında
+
+Burası SimLinkX'in herkese açık sayfasıdır: indirmeler, rehberler ve geri bildirim. Bu depodaki içerik [MIT lisansı](LICENSE) altındadır. Uygulamalar ücretsizdir; tam kaynak kodları yayımlanmaz, gizliliğinizi belirleyen bölümler yukarıda gösterilir. Resmi SimLinkX yalnızca bu sayfadaki, simlinkx.app ve simlinkx.ir'deki indirmelerdir. Uygulamaların içindeki yazılımlar: [bildirimler](THIRD_PARTY_NOTICES.md).
+
+© 2026 Ali Alipour

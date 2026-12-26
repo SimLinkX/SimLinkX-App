@@ -2,34 +2,6 @@
 
 SimLinkX includes software from other authors. Their licences require these notices.
 
-## Base project (MIT)
-
-Parts of SimLinkX started from an MIT-licensed project.
-
-```
-MIT License
-
-Copyright (c) 2026 The Tether authors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
 ## Libraries
 
 | Library | Licence |
@@ -44,3 +16,10 @@ SOFTWARE.
 | Kotlin standard library, AndroidX annotations | Apache-2.0 |
 | [Material Symbols](https://github.com/google/material-design-icons) by Google | Apache-2.0 |
 | [swift-perception](https://github.com/pointfreeco/swift-perception), [swift-issue-reporting](https://github.com/pointfreeco/swift-issue-reporting) | MIT |
+| [Compose Multiplatform](https://github.com/JetBrains/compose-multiplatform), kotlinx.coroutines (Windows) | Apache-2.0 |
+| Skia and Skiko (Windows) | BSD 3-Clause, Apache-2.0 |
+| [Eclipse Temurin](https://adoptium.net) runtime (Windows) | GPL-2.0 with the Classpath Exception |
+| [Vazirmatn](https://github.com/rastikerdar/vazirmatn) | SIL Open Font License 1.1 |
+| [Simple Icons](https://simpleicons.org), on this page's buttons | CC0-1.0 |
+
+Android, Apple, iPhone, Apple Watch, Windows, Telegram and Instagram are trademarks of their owners. They only say here what a download is for.

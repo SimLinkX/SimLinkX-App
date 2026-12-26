@@ -1,18 +1,69 @@
-<p align="center"><img src="docs/images/icon.svg" width="96" alt="SimLinkX"></p>
+<p align="center"><img src="docs/images/icon.svg" width="104" alt="SimLinkX"></p>
 <h1 align="center">SimLinkX</h1>
-<p align="center">Your Android phone's SIM, on your iPhone and Apple Watch.<br><b>Privacy, at no cost.</b></p>
-<p align="center"><a href="https://simlinkx.app/">Website</a> · <a href="https://github.com/SimLinkX/SimLinkX-App/releases/latest">Download for Android</a> · <a href="https://testflight.apple.com/join/TDsTpPAN">iPhone beta</a> · <a href="https://t.me/simlinkx">Telegram</a></p>
+<p align="center"><b>Your Android phone's SIM, on your iPhone, Apple Watch and Windows computer.</b><br>Privacy, at no cost.</p>
+
+<p align="center"><a href="README.md"><img src="docs/images/buttons/lang-en-on.svg" width="112" alt="English"></a> <a href="README.fa.md"><img src="docs/images/buttons/lang-fa.svg" width="112" alt="فارسی"></a> <a href="README.tr.md"><img src="docs/images/buttons/lang-tr.svg" width="112" alt="Türkçe"></a></p>
+
+<a id="download"></a>
+
+<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-en.svg" width="190" alt="Android: Download APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-en.svg" width="190" alt="iPhone: Get on TestFlight"></a> <a href="docs/en/watch.md"><img src="docs/images/buttons/watch-en.svg" width="190" alt="Apple Watch: Comes with iPhone"></a><br><a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-en.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.0/SimLinkX-Setup-1.0.0.exe"><img src="docs/images/buttons/exe-en.svg" width="190" alt="Windows EXE: Direct download"></a></p>
+
+<p align="center"><a href="https://simlinkx.app/"><img src="docs/images/buttons/site-en.svg" width="150" alt="Website: simlinkx.app"></a> <a href="https://simlinkx.ir/?en"><img src="docs/images/buttons/iran-en.svg" width="150" alt="Inside Iran: simlinkx.ir"></a> <a href="https://t.me/simlinkx"><img src="docs/images/buttons/telegram-en.svg" width="150" alt="Telegram: @simlinkx"></a> <a href="https://www.instagram.com/simlinkx_app/"><img src="docs/images/buttons/instagram-en.svg" width="150" alt="Instagram: @simlinkx_app"></a></p>
+
+<p align="center"><b><a href="#download">Download</a> · <a href="#setup">Quick setup</a> · <a href="#new">New</a> · <a href="#features">Features</a> · <a href="#guides">Guides</a> · <a href="#privacy">Privacy</a></b></p>
+
 <p align="center"><img src="docs/images/film/hero-en.svg" alt="A call reaches the Android phone, rings on the iPhone and the Apple Watch, and is answered on the iPhone" width="720"></p>
 
-<p align="center"><a href="https://simlinkx.app/video/"><img src="docs/images/intro.jpg" width="260" alt="Play the introduction video (52 seconds, in Persian)"></a><br>▶ <b><a href="https://simlinkx.app/video/">Watch the intro video</a></b> (52 seconds, in Persian) · <a href="https://simlinkx.app/fa/video/">ویدیوی معرفی</a> · <a href="https://simlinkx.app/tr/video/">Tanıtım videosu</a></p>
+Calls and texts of the SIM in your Android phone ring and arrive on your other devices. They talk to each other directly, encrypted, over the hotspot, your Wi-Fi or Bluetooth. No root, no account, no ads, no trackers.
 
-<p align="center">Official addresses: <a href="https://simlinkx.app/">simlinkx.app</a> (main) · <a href="https://simlinkx.ir/">simlinkx.ir</a> (inside Iran)</p>
+## Download
 
-Calls and texts of the SIM in your Android phone ring and arrive on your iPhone. The two phones talk to each other directly, encrypted, over the hotspot, your Wi-Fi or Bluetooth. No root, no account, no ads, no trackers.
+| Install it on | App | Needs |
+| --- | --- | --- |
+| **Android phone with the SIM** | [**Download the APK**](https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk) | Android 8 or later. Call sound needs Android 11 or later and depends on the model; 12 or later has every feature |
+| **iPhone** | [**Get it on TestFlight**](https://testflight.apple.com/join/TDsTpPAN) | iOS 16 or later |
+| **Apple Watch** | [**Comes with the iPhone app**](docs/en/watch.md) | watchOS 10 or later, optional |
+| **Windows computer** | [**Get it from Microsoft Store**](https://apps.microsoft.com/detail/9P7BGQHMD401) | Windows 10 (2004) or 11, 64-bit |
+| **Windows, without the Store** | [**Download the EXE installer**](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.0/SimLinkX-Setup-1.0.0.exe) | The same. Not signed, so Windows may warn once |
+
+Start with the Android phone; every other device connects to it. [All versions and SHA-256](https://github.com/SimLinkX/SimLinkX-App/releases) · [About the EXE](docs/en/windows.md#exe)
+
+<a id="setup"></a>
+
+## Quick setup
+
+1. **Android:** install the APK on the phone that holds the SIM and follow the steps on the screen.
+2. **iPhone or Windows:** install the app and open it.
+3. **Pair:** show the QR code on Android and scan it with the iPhone's or the computer's camera. That is all.
+
+[Step by step, with pictures](docs/en/setup.md)
+
+<p align="center"><a href="https://simlinkx.app/video/"><img src="docs/images/intro.jpg" width="240" alt="Watch the intro video"></a><br>▶ <b><a href="https://simlinkx.app/video/">Watch the intro video</a></b> (52 seconds, in Persian)</p>
+
+<a id="windows"></a>
+
+## SimLinkX for Windows
+
+<p align="center"><img src="docs/images/film/pc-en.svg" alt="A call and a text of the Android phone arrive on a laptop and are answered there" width="640"></p>
+
+The SIM stays in the Android phone. Answer calls with the computer's microphone and speakers, and write texts on a real keyboard.
+
+- **Calls.** Ring, answer, decline, mute, hold, keypad and a choice of headset or speakers.
+- **Texts.** Read, search, write and schedule. Copy a login code with one click.
+- **Decline with a text.** Pick a ready sentence and the caller gets it.
+- **Contacts.** Photos, favourites and editing.
+- **Two SIMs.** Always told apart by colour, with signal and battery of the phone.
+- **Carrier codes.** Dial *123# and answer the menu.
+
+<p align="center"><img src="docs/images/windows-en.webp" width="720" alt="SimLinkX for Windows"></p>
+
+This is the first version for Windows. If something is wrong, send us a report from Settings in the app. [About the Windows app](docs/en/windows.md)
+
+<a id="new"></a>
 
 ## New in 1.0.13
 
-**Our biggest update so far.**
+**Our biggest update so far**
 
 <table>
 <tr>
@@ -67,7 +118,9 @@ Removing one favourite takes away only that one, with Undo. Hold a typed number 
 
 Every version: [CHANGELOG](CHANGELOG.md) · [with animations on the site](https://simlinkx.app/changes/)
 
-## Also in SimLinkX
+<a id="features"></a>
+
+## Features
 
 <table>
 <tr>
@@ -84,24 +137,7 @@ Dial *123# and answer the carrier's menu on the iPhone.
 </tr>
 </table>
 
-## On screen
-
-<p align="center"><img src="docs/images/iphone-incoming.jpg" width="200" alt="Incoming call"> <img src="docs/images/iphone-messages.jpg" width="200" alt="Messages"> <img src="docs/images/iphone-live.jpg" width="200" alt="Lock Screen"></p>
-
-## Guides
-
-| | English | فارسی | Türkçe |
-| --- | --- | --- | --- |
-| Setup | [Open](docs/en/setup.md) | [باز کردن](docs/fa/setup.md) | [Aç](docs/tr/setup.md) |
-| VPN on the iPhone | [Open](docs/en/vpn.md) | [باز کردن](docs/fa/vpn.md) | [Aç](docs/tr/vpn.md) |
-| Apple Watch | [Open](docs/en/watch.md) | [باز کردن](docs/fa/watch.md) | [Aç](docs/tr/watch.md) |
-| Transparency | [Open](docs/en/transparency.md) | [باز کردن](docs/fa/transparency.md) | [Aç](docs/tr/transparency.md) |
-| Send logs, step by step | [Open](docs/en/logs.md) | [باز کردن](docs/fa/logs.md) | [Aç](docs/tr/logs.md) |
-| Questions | [Open](docs/en/faq.md) | [باز کردن](docs/fa/faq.md) | [Aç](docs/tr/faq.md) |
-
-[Tested phones](COMPATIBILITY.md) · [What changed](CHANGELOG.md) · [Translations](translations/) · [Security](SECURITY.md) · [How your data is handled](docs/en/transparency.md)
-
-## On Apple Watch
+### On Apple Watch
 
 <table>
 <tr>
@@ -130,21 +166,33 @@ Signal, battery, missed calls and unread texts.
 </tr>
 </table>
 
-Optional. Needs watchOS 10 or later and SimLinkX on the paired iPhone.
+[Set up the watch](docs/en/watch.md)
 
-- **Calls on the wrist.** The watch can ring for calls to your Android number. Answer or decline there; you talk on the iPhone or its headphones.
-- **Both SIMs at a glance.** Signal, network and the Android phone's battery.
-- **Recent calls and messages.** Read the latest texts and answer with a quick reply or dictation.
-- **Keypad.** Start a call through either SIM.
-- **Watch face widgets (new in 1.0.6).** Signal, battery, missed calls and unread texts on your watch face.
+### On screen
 
-More, with setup: [English](docs/en/watch.md) · [فارسی](docs/fa/watch.md) · [Türkçe](docs/tr/watch.md)
+<p align="center"><img src="docs/images/iphone-incoming.jpg" width="200" alt="Incoming call"> <img src="docs/images/iphone-messages.jpg" width="200" alt="Messages"> <img src="docs/images/iphone-live.jpg" width="200" alt="Lock Screen"></p>
+
+<a id="guides"></a>
+
+## Guides
+
+| | |
+| --- | --- |
+| Setup | [Open](docs/en/setup.md) |
+| VPN on the iPhone | [Open](docs/en/vpn.md) |
+| Apple Watch | [Open](docs/en/watch.md) |
+| Windows | [Open](docs/en/windows.md) |
+| Transparency | [Open](docs/en/transparency.md) |
+| Send logs, step by step | [Open](docs/en/logs.md) |
+| Questions | [Open](docs/en/faq.md) |
+
+[Tested phones](COMPATIBILITY.md) · [What changed](CHANGELOG.md) · [Translations](translations/) · [Security](SECURITY.md)
+
+<a id="privacy"></a>
 
 ## Your calls and messages never reach us
 
-SimLinkX is a bridge between your two phones. Here is exactly what travels where, what we can see and what we cannot, with the code that decides it.
-
-Full page with every kind of data and every permission: [English](docs/en/transparency.md) · [فارسی](docs/fa/transparency.md) · [Türkçe](docs/tr/transparency.md)
+SimLinkX is a bridge between your two phones. Here is exactly what travels where, what we can see and what we cannot, with the code that decides it. [Every kind of data and every permission](docs/en/transparency.md)
 
 The excerpts below are from the apps and the relay as they ship today.
 
@@ -202,14 +250,6 @@ Nothing else. No analytics, no ads, no crash reporters, no third-party SDKs.
 
 **Security engineers: please check this.** SimLinkX is not fully open source, but the parts that decide your privacy are open to review: security researchers can ask for read access to the link, encryption and relay code through the feedback page. [Ask for a review](https://simlinkx.app/feedback/) · [SECURITY.md](SECURITY.md)
 
-<div dir="rtl">
-
-**مهندسان و پژوهشگران امنیت: لطفاً این بخش را بررسی کنید.** SimLinkX کاملاً متن‌باز نیست، اما بخش‌هایی که حریم خصوصی شما را تعیین می‌کنند قابل بازبینی‌اند: پژوهشگران امنیت می‌توانند از صفحهٔ نظرات، دسترسی خواندن به کد اتصال، رمزگذاری و رله را درخواست کنند. [درخواست بازبینی](https://simlinkx.app/fa/feedback/)
-
-</div>
-
-**Güvenlik mühendisleri: lütfen bunu inceleyin.** SimLinkX tamamen açık kaynak değildir, ancak gizliliğinizi belirleyen bölümler incelemeye açıktır: güvenlik araştırmacıları geri bildirim sayfasından bağlantı, şifreleme ve aktarıcı kodu için okuma erişimi isteyebilir. [İnceleme iste](https://simlinkx.app/tr/feedback/)
-
 ## Help us make it better
 
 Call sound works differently on every Android model. [Find your phone among 444 models](https://simlinkx.app/phones/), use SimLinkX for a while and send its log:
@@ -241,8 +281,10 @@ That is all. When it has arrived you see “Logs sent. Thank you!”
 </tr>
 </table>
 
-The same for the iPhone, in three languages: [English](docs/en/logs.md) · [فارسی](docs/fa/logs.md) · [Türkçe](docs/tr/logs.md). You can also [tell us about your phone](https://github.com/SimLinkX/SimLinkX-App/issues/new/choose). **Issues are public: never post phone numbers, names, messages or log files here.**
+[The same for the iPhone](docs/en/logs.md). You can also [tell us about your phone](https://github.com/SimLinkX/SimLinkX-App/issues/new/choose). **Issues are public: never post phone numbers, names, messages or log files here.**
 
 ## About this repository
 
-This is the public home of SimLinkX: downloads, guides and feedback. The apps' full source code is not published; the parts that decide your privacy are shown above. © 2026 Ali Alipour, all rights reserved ([licence](LICENSE), [open-source notices](THIRD_PARTY_NOTICES.md)).
+This is the public home of SimLinkX: downloads, guides and feedback. What is in this repository is under the [MIT licence](LICENSE). The apps are free to use; their full source code is not published, and the parts that decide your privacy are shown above. Only the downloads on this page, simlinkx.app and simlinkx.ir are the official SimLinkX. Software inside the apps: [notices](THIRD_PARTY_NOTICES.md).
+
+© 2026 Ali Alipour
