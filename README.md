@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://simlinkx.app/video/"><img src="docs/images/intro.jpg" width="260" alt="Play the introduction video (52 seconds, in Persian)"></a><br>▶ <b><a href="https://simlinkx.app/video/">Watch the intro video</a></b> (52 seconds, in Persian) · <a href="https://simlinkx.app/fa/video/">ویدیوی معرفی</a> · <a href="https://simlinkx.app/tr/video/">Tanıtım videosu</a></p>
 
-<p align="center">Official addresses: <a href="https://simlinkx.app/">simlinkx.app</a> (main) · simlinkx.ir (inside Iran)</p>
+<p align="center">Official addresses: <a href="https://simlinkx.app/">simlinkx.app</a> (main) · <a href="https://simlinkx.ir/">simlinkx.ir</a> (inside Iran)</p>
 
 Calls and texts of the SIM in your Android phone ring and arrive on your iPhone. The two phones talk to each other directly, encrypted, over the hotspot, your Wi-Fi or Bluetooth. No root, no account, no ads, no trackers.
 

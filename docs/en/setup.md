@@ -12,7 +12,7 @@
 
 ## Install
 
-- Android: download the APK from [simlinkx.app](https://simlinkx.app/download/) or from this repository's Releases, and open it on the phone. Inside Iran: `simlinkx.ir`.
+- Android: download the APK from [simlinkx.app](https://simlinkx.app/download/) or from this repository's Releases, and open it on the phone. Inside Iran: [simlinkx.ir](https://simlinkx.ir/).
 - iPhone: join the beta in [TestFlight](https://testflight.apple.com/join/TDsTpPAN).
 
 ## On the Android phone
