@@ -285,6 +285,8 @@ That is all. When it has arrived you see “Logs sent. Thank you!”
 
 ## About this repository
 
-This is the public home of SimLinkX: downloads, guides and feedback. What is in this repository is under the [MIT licence](LICENSE). The apps are free to use; their full source code is not published, and the parts that decide your privacy are shown above. Only the downloads on this page, simlinkx.app and simlinkx.ir are the official SimLinkX. Software inside the apps: [notices](THIRD_PARTY_NOTICES.md).
+<p align="center"><img src="docs/images/buttons/languages-en.svg" width="720" alt="Languages: Kotlin 49.9%, Swift 34.9%, Python 12.9%, Shell 1.2%, C++ 0.6%, CSS 0.4%, Other 0.2%"></p>
+
+This is the public home of SimLinkX: downloads, guides and feedback. What is in this repository is under the [MIT licence](LICENSE). That licence does not cover the apps themselves, their unpublished code, or the SimLinkX name and logo. The apps are free to use; their full source code is not published, and the parts that decide your privacy are shown above. Only the downloads on this page, simlinkx.app and simlinkx.ir are the official SimLinkX. Software inside the apps: [notices](THIRD_PARTY_NOTICES.md).
 
 © 2026 Ali Alipour

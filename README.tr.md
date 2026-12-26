@@ -285,6 +285,8 @@ Hepsi bu. Ulaştığında “Kayıtlar gönderildi. Teşekkürler!” yazısın�
 
 ## Bu depo hakkında
 
-Burası SimLinkX'in herkese açık sayfasıdır: indirmeler, rehberler ve geri bildirim. Bu depodaki içerik [MIT lisansı](LICENSE) altındadır. Uygulamalar ücretsizdir; tam kaynak kodları yayımlanmaz, gizliliğinizi belirleyen bölümler yukarıda gösterilir. Resmi SimLinkX yalnızca bu sayfadaki, simlinkx.app ve simlinkx.ir'deki indirmelerdir. Uygulamaların içindeki yazılımlar: [bildirimler](THIRD_PARTY_NOTICES.md).
+<p align="center"><img src="docs/images/buttons/languages-tr.svg" width="720" alt="Programlama dilleri: Kotlin 49.9%, Swift 34.9%, Python 12.9%, Shell 1.2%, C++ 0.6%, CSS 0.4%, Other 0.2%"></p>
+
+Burası SimLinkX'in herkese açık sayfasıdır: indirmeler, rehberler ve geri bildirim. Bu depodaki içerik [MIT lisansı](LICENSE) altındadır. Bu lisans uygulamaların kendisini, yayımlanmamış kodlarını ve SimLinkX adı ile logosunu kapsamaz. Uygulamalar ücretsizdir; tam kaynak kodları yayımlanmaz, gizliliğinizi belirleyen bölümler yukarıda gösterilir. Resmi SimLinkX yalnızca bu sayfadaki, simlinkx.app ve simlinkx.ir'deki indirmelerdir. Uygulamaların içindeki yazılımlar: [bildirimler](THIRD_PARTY_NOTICES.md).
 
 © 2026 Ali Alipour
