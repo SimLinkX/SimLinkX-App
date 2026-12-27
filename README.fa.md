@@ -8,7 +8,7 @@
 
 <a id="download"></a>
 
-<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-fa.svg" width="190" alt="اندروید: دانلود APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-fa.svg" width="190" alt="آیفون: دریافت از TestFlight"></a> <a href="docs/fa/watch.md"><img src="docs/images/buttons/watch-fa.svg" width="190" alt="اپل واچ: همراه نسخهٔ آیفون"></a><br><a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-fa.svg" width="190" alt="ویندوز: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.0/SimLinkX-Setup-1.0.0.exe"><img src="docs/images/buttons/exe-fa.svg" width="190" alt="ویندوز EXE: دانلود مستقیم"></a></p>
+<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-fa.svg" width="190" alt="اندروید: دانلود APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-fa.svg" width="190" alt="آیفون: دریافت از TestFlight"></a> <a href="docs/fa/watch.md"><img src="docs/images/buttons/watch-fa.svg" width="190" alt="اپل واچ: همراه نسخهٔ آیفون"></a><br><a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-fa.svg" width="190" alt="ویندوز: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe"><img src="docs/images/buttons/exe-fa.svg" width="190" alt="ویندوز EXE: دانلود مستقیم"></a></p>
 
 <p align="center"><a href="https://simlinkx.app/fa/"><img src="docs/images/buttons/site-fa.svg" width="150" alt="وب‌سایت: simlinkx.app"></a> <a href="https://simlinkx.ir/"><img src="docs/images/buttons/iran-fa.svg" width="150" alt="داخل ایران: simlinkx.ir"></a> <a href="https://t.me/simlinkx"><img src="docs/images/buttons/telegram-fa.svg" width="150" alt="تلگرام: @simlinkx"></a> <a href="https://www.instagram.com/simlinkx_app/"><img src="docs/images/buttons/instagram-fa.svg" width="150" alt="اینستاگرام: @simlinkx_app"></a></p>
 
@@ -30,7 +30,7 @@
 | **آیفون** | [**دریافت از TestFlight**](https://testflight.apple.com/join/TDsTpPAN) | iOS 16 یا جدیدتر |
 | **اپل واچ** | [**همراه اپ آیفون می‌آید**](docs/fa/watch.md) | watchOS 10 یا جدیدتر، اختیاری |
 | **کامپیوتر ویندوز** | [**دریافت از Microsoft Store**](https://apps.microsoft.com/detail/9P7BGQHMD401) | ویندوز ۱۰ (2004) یا ۱۱، ۶۴ بیتی |
-| **ویندوز، بدون Store** | [**دانلود فایل نصب EXE**](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.0/SimLinkX-Setup-1.0.0.exe) | همان. امضا ندارد و شاید ویندوز یک بار هشدار بدهد |
+| **ویندوز، بدون Store** | [**دانلود فایل نصب EXE**](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe) | همان. امضا ندارد و شاید ویندوز یک بار هشدار بدهد |
 
 ‏از گوشی اندروید شروع کنید؛ بقیهٔ دستگاه‌ها به آن وصل می‌شوند. [همهٔ نسخه‌ها و SHA-256](https://github.com/SimLinkX/SimLinkX-App/releases) · [دربارهٔ فایل EXE](docs/fa/windows.md#exe)
 
@@ -302,8 +302,6 @@ Nothing else. No analytics, no ads, no crash reporters, no third-party SDKs.
 [همین کار روی آیفون](docs/fa/logs.md). می‌توانید [از گوشی خود هم برای ما بنویسید](https://github.com/SimLinkX/SimLinkX-App/issues/new/choose). **این صفحه عمومی است: شماره، نام، پیام یا فایل لاگ اینجا نگذارید.**
 
 ## ‏دربارهٔ این صفحه
-
-<p align="center"><img src="docs/images/buttons/languages-fa.svg" width="720" alt="زبان‌های برنامه‌نویسی: Kotlin 49.9%, Swift 34.9%, Python 12.9%, Shell 1.2%, C++ 0.6%, CSS 0.4%, Other 0.2%"></p>
 
 ‏اینجا خانهٔ عمومی SimLinkX است: دانلود، راهنما و نظر شما. محتوای این مخزن با [مجوز MIT](LICENSE) منتشر می‌شود. این مجوز خود اپ‌ها، کد منتشرنشدهٔ آن‌ها و نام و لوگوی SimLinkX را شامل نمی‌شود. استفاده از اپ‌ها رایگان است؛ کد کاملشان منتشر نشده و بخش‌هایی که حریم خصوصی شما را تعیین می‌کنند بالاتر آمده‌اند. فقط دانلودهای این صفحه، simlinkx.app و simlinkx.ir نسخهٔ رسمی SimLinkX هستند. نرم‌افزارهای داخل اپ‌ها: [فهرست مجوزها](THIRD_PARTY_NOTICES.md).
 

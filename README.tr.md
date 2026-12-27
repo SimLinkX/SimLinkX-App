@@ -6,7 +6,7 @@
 
 <a id="download"></a>
 
-<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-tr.svg" width="190" alt="Android: APK indir"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-tr.svg" width="190" alt="iPhone: TestFlight&#x27;tan al"></a> <a href="docs/tr/watch.md"><img src="docs/images/buttons/watch-tr.svg" width="190" alt="Apple Watch: iPhone ile gelir"></a><br><a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-tr.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.0/SimLinkX-Setup-1.0.0.exe"><img src="docs/images/buttons/exe-tr.svg" width="190" alt="Windows EXE: Doğrudan indirme"></a></p>
+<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-tr.svg" width="190" alt="Android: APK indir"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-tr.svg" width="190" alt="iPhone: TestFlight&#x27;tan al"></a> <a href="docs/tr/watch.md"><img src="docs/images/buttons/watch-tr.svg" width="190" alt="Apple Watch: iPhone ile gelir"></a><br><a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-tr.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe"><img src="docs/images/buttons/exe-tr.svg" width="190" alt="Windows EXE: Doğrudan indirme"></a></p>
 
 <p align="center"><a href="https://simlinkx.app/tr/"><img src="docs/images/buttons/site-tr.svg" width="150" alt="Web sitesi: simlinkx.app"></a> <a href="https://simlinkx.ir/tr/"><img src="docs/images/buttons/iran-tr.svg" width="150" alt="İran içinde: simlinkx.ir"></a> <a href="https://t.me/simlinkx"><img src="docs/images/buttons/telegram-tr.svg" width="150" alt="Telegram: @simlinkx"></a> <a href="https://www.instagram.com/simlinkx_app/"><img src="docs/images/buttons/instagram-tr.svg" width="150" alt="Instagram: @simlinkx_app"></a></p>
 
@@ -24,7 +24,7 @@ Android telefonunuzdaki SIM'in aramaları ve mesajları diğer cihazlarınızda 
 | **iPhone** | [**TestFlight'tan alın**](https://testflight.apple.com/join/TDsTpPAN) | iOS 16 veya üzeri |
 | **Apple Watch** | [**iPhone uygulamasıyla gelir**](docs/tr/watch.md) | watchOS 10 veya üzeri, isteğe bağlı |
 | **Windows bilgisayar** | [**Microsoft Store'dan edinin**](https://apps.microsoft.com/detail/9P7BGQHMD401) | Windows 10 (2004) veya 11, 64 bit |
-| **Windows, Store olmadan** | [**EXE kurulumunu indirin**](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.0/SimLinkX-Setup-1.0.0.exe) | Aynısı. İmzasız olduğundan Windows bir kez uyarabilir |
+| **Windows, Store olmadan** | [**EXE kurulumunu indirin**](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe) | Aynısı. İmzasız olduğundan Windows bir kez uyarabilir |
 
 Android telefonla başlayın; diğer tüm cihazlar ona bağlanır. [Tüm sürümler ve SHA-256](https://github.com/SimLinkX/SimLinkX-App/releases) · [EXE hakkında](docs/tr/windows.md#exe)
 
@@ -284,8 +284,6 @@ Hepsi bu. Ulaştığında “Kayıtlar gönderildi. Teşekkürler!” yazısın�
 [iPhone için aynısı](docs/tr/logs.md). [Telefonunuzu bize de anlatabilirsiniz](https://github.com/SimLinkX/SimLinkX-App/issues/new/choose). **Buradaki kayıtlar herkese açıktır: numara, ad, mesaj veya günlük dosyası paylaşmayın.**
 
 ## Bu depo hakkında
-
-<p align="center"><img src="docs/images/buttons/languages-tr.svg" width="720" alt="Programlama dilleri: Kotlin 49.9%, Swift 34.9%, Python 12.9%, Shell 1.2%, C++ 0.6%, CSS 0.4%, Other 0.2%"></p>
 
 Burası SimLinkX'in herkese açık sayfasıdır: indirmeler, rehberler ve geri bildirim. Bu depodaki içerik [MIT lisansı](LICENSE) altındadır. Bu lisans uygulamaların kendisini, yayımlanmamış kodlarını ve SimLinkX adı ile logosunu kapsamaz. Uygulamalar ücretsizdir; tam kaynak kodları yayımlanmaz, gizliliğinizi belirleyen bölümler yukarıda gösterilir. Resmi SimLinkX yalnızca bu sayfadaki, simlinkx.app ve simlinkx.ir'deki indirmelerdir. Uygulamaların içindeki yazılımlar: [bildirimler](THIRD_PARTY_NOTICES.md).
 

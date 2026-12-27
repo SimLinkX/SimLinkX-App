@@ -6,7 +6,7 @@
 
 <a id="download"></a>
 
-<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-en.svg" width="190" alt="Android: Download APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-en.svg" width="190" alt="iPhone: Get on TestFlight"></a> <a href="docs/en/watch.md"><img src="docs/images/buttons/watch-en.svg" width="190" alt="Apple Watch: Comes with iPhone"></a><br><a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-en.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.0/SimLinkX-Setup-1.0.0.exe"><img src="docs/images/buttons/exe-en.svg" width="190" alt="Windows EXE: Direct download"></a></p>
+<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-en.svg" width="190" alt="Android: Download APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-en.svg" width="190" alt="iPhone: Get on TestFlight"></a> <a href="docs/en/watch.md"><img src="docs/images/buttons/watch-en.svg" width="190" alt="Apple Watch: Comes with iPhone"></a><br><a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-en.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe"><img src="docs/images/buttons/exe-en.svg" width="190" alt="Windows EXE: Direct download"></a></p>
 
 <p align="center"><a href="https://simlinkx.app/"><img src="docs/images/buttons/site-en.svg" width="150" alt="Website: simlinkx.app"></a> <a href="https://simlinkx.ir/?en"><img src="docs/images/buttons/iran-en.svg" width="150" alt="Inside Iran: simlinkx.ir"></a> <a href="https://t.me/simlinkx"><img src="docs/images/buttons/telegram-en.svg" width="150" alt="Telegram: @simlinkx"></a> <a href="https://www.instagram.com/simlinkx_app/"><img src="docs/images/buttons/instagram-en.svg" width="150" alt="Instagram: @simlinkx_app"></a></p>
 
@@ -24,7 +24,7 @@ Calls and texts of the SIM in your Android phone ring and arrive on your other d
 | **iPhone** | [**Get it on TestFlight**](https://testflight.apple.com/join/TDsTpPAN) | iOS 16 or later |
 | **Apple Watch** | [**Comes with the iPhone app**](docs/en/watch.md) | watchOS 10 or later, optional |
 | **Windows computer** | [**Get it from Microsoft Store**](https://apps.microsoft.com/detail/9P7BGQHMD401) | Windows 10 (2004) or 11, 64-bit |
-| **Windows, without the Store** | [**Download the EXE installer**](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.0/SimLinkX-Setup-1.0.0.exe) | The same. Not signed, so Windows may warn once |
+| **Windows, without the Store** | [**Download the EXE installer**](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe) | The same. Not signed, so Windows may warn once |
 
 Start with the Android phone; every other device connects to it. [All versions and SHA-256](https://github.com/SimLinkX/SimLinkX-App/releases) · [About the EXE](docs/en/windows.md#exe)
 
@@ -284,8 +284,6 @@ That is all. When it has arrived you see “Logs sent. Thank you!”
 [The same for the iPhone](docs/en/logs.md). You can also [tell us about your phone](https://github.com/SimLinkX/SimLinkX-App/issues/new/choose). **Issues are public: never post phone numbers, names, messages or log files here.**
 
 ## About this repository
-
-<p align="center"><img src="docs/images/buttons/languages-en.svg" width="720" alt="Languages: Kotlin 49.9%, Swift 34.9%, Python 12.9%, Shell 1.2%, C++ 0.6%, CSS 0.4%, Other 0.2%"></p>
 
 This is the public home of SimLinkX: downloads, guides and feedback. What is in this repository is under the [MIT licence](LICENSE). That licence does not cover the apps themselves, their unpublished code, or the SimLinkX name and logo. The apps are free to use; their full source code is not published, and the parts that decide your privacy are shown above. Only the downloads on this page, simlinkx.app and simlinkx.ir are the official SimLinkX. Software inside the apps: [notices](THIRD_PARTY_NOTICES.md).
 
