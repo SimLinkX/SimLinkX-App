@@ -8,10 +8,7 @@ Gerekenler: PulseAudio veya PipeWire bulunan 64 bit Linux ve Android telefonda S
 
 Herkese açık önizleme. Ubuntu 22.04 x86-64 üzerinde sanal sesle test edildi. Fiziksel kamerayla eşleştirme, gerçek aramalar ve diğer dağıtımlarda kurulum henüz test edilmedi.
 
-- [Ubuntu / Debian / Mint · DEB](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx_1.0.0_amd64.deb)
-- [Fedora · RPM](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx-1.0.0-1.x86_64.rpm)
-- [TAR.GZ](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SimLinkX-1.0.0-linux-x86_64.tar.gz)
-- [SHA-256](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SHA256SUMS-1.0.0-x86_64.txt)
+<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx_1.0.0_amd64.deb"><img src="../images/buttons/linux-deb-tr.svg" width="190" alt="Linux DEB: Ubuntu ve Debian"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx-1.0.0-1.x86_64.rpm"><img src="../images/buttons/linux-rpm-tr.svg" width="190" alt="Linux RPM: Fedora"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SimLinkX-1.0.0-linux-x86_64.tar.gz"><img src="../images/buttons/linux-tar-tr.svg" width="190" alt="Linux TAR.GZ: Arşivi indir"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SHA256SUMS-1.0.0-x86_64.txt"><img src="../images/buttons/linux-sums-tr.svg" width="190" alt="SHA-256: Dosyaları doğrula"></a></p>
 
 Kurulum kılavuzu
 

@@ -8,10 +8,7 @@ Needs: 64-bit Linux with PulseAudio or PipeWire, and SimLinkX 1.0.13 or later on
 
 Public preview. Tested on Ubuntu 22.04 x86-64 with virtual audio. Physical camera pairing, live calls and installation on other distributions still need testing.
 
-- [Ubuntu / Debian / Mint · DEB](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx_1.0.0_amd64.deb)
-- [Fedora · RPM](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx-1.0.0-1.x86_64.rpm)
-- [TAR.GZ](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SimLinkX-1.0.0-linux-x86_64.tar.gz)
-- [SHA-256](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SHA256SUMS-1.0.0-x86_64.txt)
+<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx_1.0.0_amd64.deb"><img src="../images/buttons/linux-deb-en.svg" width="190" alt="Linux DEB: Ubuntu and Debian"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx-1.0.0-1.x86_64.rpm"><img src="../images/buttons/linux-rpm-en.svg" width="190" alt="Linux RPM: Fedora"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SimLinkX-1.0.0-linux-x86_64.tar.gz"><img src="../images/buttons/linux-tar-en.svg" width="190" alt="Linux TAR.GZ: Archive download"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SHA256SUMS-1.0.0-x86_64.txt"><img src="../images/buttons/linux-sums-en.svg" width="190" alt="SHA-256: Verify downloads"></a></p>
 
 Installation guide
 

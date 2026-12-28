@@ -8,10 +8,7 @@
 
 نسخهٔ آزمایشی عمومی. روی Ubuntu 22.04 با پردازندهٔ x86-64 و صدای مجازی تست شده است. جفت‌سازی با دوربین، تماس واقعی و نصب روی توزیع‌های دیگر هنوز در انتظار تست هستند.
 
-- [Ubuntu / Debian / Mint · DEB](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx_1.0.0_amd64.deb)
-- [Fedora · RPM](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx-1.0.0-1.x86_64.rpm)
-- [TAR.GZ](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SimLinkX-1.0.0-linux-x86_64.tar.gz)
-- [SHA-256](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SHA256SUMS-1.0.0-x86_64.txt)
+<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx_1.0.0_amd64.deb"><img src="../images/buttons/linux-deb-fa.svg" width="190" alt="لینوکس DEB: اوبونتو و دبیان"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx-1.0.0-1.x86_64.rpm"><img src="../images/buttons/linux-rpm-fa.svg" width="190" alt="لینوکس RPM: فدورا"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SimLinkX-1.0.0-linux-x86_64.tar.gz"><img src="../images/buttons/linux-tar-fa.svg" width="190" alt="لینوکس TAR.GZ: دانلود فایل فشرده"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SHA256SUMS-1.0.0-x86_64.txt"><img src="../images/buttons/linux-sums-fa.svg" width="190" alt="SHA-256: بررسی فایل‌ها"></a></p>
 
 راهنمای نصب
 
