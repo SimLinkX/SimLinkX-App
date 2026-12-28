@@ -8,6 +8,13 @@
 
 <p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-tr.svg" width="190" alt="Android: APK indir"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-tr.svg" width="190" alt="iPhone: TestFlight&#x27;tan al"></a> <a href="docs/tr/watch.md"><img src="docs/images/buttons/watch-tr.svg" width="190" alt="Apple Watch: iPhone ile gelir"></a><br><a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-tr.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe"><img src="docs/images/buttons/exe-tr.svg" width="190" alt="Windows EXE: Doğrudan indirme"></a></p>
 
+**Linux 1.0.0 · x86-64**
+
+[DEB](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx_1.0.0_amd64.deb) · [RPM](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx-1.0.0-1.x86_64.rpm) · [TAR.GZ](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SimLinkX-1.0.0-linux-x86_64.tar.gz) · [SHA-256](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SHA256SUMS-1.0.0-x86_64.txt) · [Kurulum kılavuzu](docs/tr/linux.md)
+
+Herkese açık önizleme. Ubuntu 22.04 x86-64 üzerinde sanal sesle test edildi. Fiziksel kamerayla eşleştirme, gerçek aramalar ve diğer dağıtımlarda kurulum henüz test edilmedi.
+
+
 <p align="center"><a href="https://simlinkx.app/tr/"><img src="docs/images/buttons/site-tr.svg" width="150" alt="Web sitesi: simlinkx.app"></a> <a href="https://simlinkx.ir/tr/"><img src="docs/images/buttons/iran-tr.svg" width="150" alt="İran içinde: simlinkx.ir"></a> <a href="https://t.me/simlinkx"><img src="docs/images/buttons/telegram-tr.svg" width="150" alt="Telegram: @simlinkx"></a> <a href="https://www.instagram.com/simlinkx_app/"><img src="docs/images/buttons/instagram-tr.svg" width="150" alt="Instagram: @simlinkx_app"></a></p>
 
 <p align="center"><b><a href="#download">İndir</a> · <a href="#setup">Hızlı kurulum</a> · <a href="#new">Yenilikler</a> · <a href="#features">Özellikler</a> · <a href="#guides">Rehberler</a> · <a href="#privacy">Gizlilik</a></b></p>

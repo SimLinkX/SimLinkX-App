@@ -1,0 +1,32 @@
+## SimLinkX for Linux 1.0.0 · x86-64
+
+Your phone's calls and texts, on your computer
+
+The SIM stays in the Android phone. Answer calls with the computer's microphone and speakers, and write texts on a real keyboard.
+
+Needs: 64-bit Linux with PulseAudio or PipeWire, and SimLinkX 1.0.13 or later on the Android phone.
+
+Public preview. Tested on Ubuntu 22.04 x86-64 with virtual audio. Physical camera pairing, live calls and installation on other distributions still need testing.
+
+- [Ubuntu / Debian / Mint · DEB](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx_1.0.0_amd64.deb)
+- [Fedora · RPM](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx-1.0.0-1.x86_64.rpm)
+- [TAR.GZ](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SimLinkX-1.0.0-linux-x86_64.tar.gz)
+- [SHA-256](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SHA256SUMS-1.0.0-x86_64.txt)
+
+Installation guide
+
+`sudo apt install ./simlinkx_1.0.0_amd64.deb`
+
+`sudo dnf install ./simlinkx-1.0.0-1.x86_64.rpm`
+
+`tar -xzf SimLinkX-1.0.0-linux-x86_64.tar.gz && cd SimLinkX-1.0.0-linux-x86_64 && ./install.sh`
+
+Connect: both on one Wi-Fi, tap Pair on the phone, hold the code up to the camera or paste a screenshot of it.
+
+What the computer keeps is encrypted; the key is in your system's keyring. A system without a keyring keeps it in a file only your user can read.
+
+On GNOME there is no icon beside the clock. SimLinkX keeps running when the window is closed; open or quit it from the app menu.
+
+For a new version, download it again and install it over this one.
+
+This is the first version for Linux. If something is wrong, send us a report from Settings in the app.

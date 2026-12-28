@@ -10,6 +10,13 @@
 
 <p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-fa.svg" width="190" alt="اندروید: دانلود APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-fa.svg" width="190" alt="آیفون: دریافت از TestFlight"></a> <a href="docs/fa/watch.md"><img src="docs/images/buttons/watch-fa.svg" width="190" alt="اپل واچ: همراه نسخهٔ آیفون"></a><br><a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-fa.svg" width="190" alt="ویندوز: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe"><img src="docs/images/buttons/exe-fa.svg" width="190" alt="ویندوز EXE: دانلود مستقیم"></a></p>
 
+**Linux 1.0.0 · x86-64**
+
+[DEB](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx_1.0.0_amd64.deb) · [RPM](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx-1.0.0-1.x86_64.rpm) · [TAR.GZ](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SimLinkX-1.0.0-linux-x86_64.tar.gz) · [SHA-256](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SHA256SUMS-1.0.0-x86_64.txt) · [راهنمای نصب](docs/fa/linux.md)
+
+نسخهٔ آزمایشی عمومی. روی Ubuntu 22.04 با پردازندهٔ x86-64 و صدای مجازی تست شده است. جفت‌سازی با دوربین، تماس واقعی و نصب روی توزیع‌های دیگر هنوز در انتظار تست هستند.
+
+
 <p align="center"><a href="https://simlinkx.app/fa/"><img src="docs/images/buttons/site-fa.svg" width="150" alt="وب‌سایت: simlinkx.app"></a> <a href="https://simlinkx.ir/"><img src="docs/images/buttons/iran-fa.svg" width="150" alt="داخل ایران: simlinkx.ir"></a> <a href="https://t.me/simlinkx"><img src="docs/images/buttons/telegram-fa.svg" width="150" alt="تلگرام: @simlinkx"></a> <a href="https://www.instagram.com/simlinkx_app/"><img src="docs/images/buttons/instagram-fa.svg" width="150" alt="اینستاگرام: @simlinkx_app"></a></p>
 
 <p align="center"><b><a href="#download">دانلود</a> · <a href="#setup">راه‌اندازی سریع</a> · <a href="#new">تازه‌ها</a> · <a href="#features">امکانات</a> · <a href="#guides">راهنماها</a> · <a href="#privacy">حریم خصوصی</a></b></p>

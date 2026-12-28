@@ -8,6 +8,13 @@
 
 <p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-en.svg" width="190" alt="Android: Download APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-en.svg" width="190" alt="iPhone: Get on TestFlight"></a> <a href="docs/en/watch.md"><img src="docs/images/buttons/watch-en.svg" width="190" alt="Apple Watch: Comes with iPhone"></a><br><a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-en.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe"><img src="docs/images/buttons/exe-en.svg" width="190" alt="Windows EXE: Direct download"></a></p>
 
+**Linux 1.0.0 · x86-64**
+
+[DEB](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx_1.0.0_amd64.deb) · [RPM](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx-1.0.0-1.x86_64.rpm) · [TAR.GZ](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SimLinkX-1.0.0-linux-x86_64.tar.gz) · [SHA-256](https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SHA256SUMS-1.0.0-x86_64.txt) · [Installation guide](docs/en/linux.md)
+
+Public preview. Tested on Ubuntu 22.04 x86-64 with virtual audio. Physical camera pairing, live calls and installation on other distributions still need testing.
+
+
 <p align="center"><a href="https://simlinkx.app/"><img src="docs/images/buttons/site-en.svg" width="150" alt="Website: simlinkx.app"></a> <a href="https://simlinkx.ir/?en"><img src="docs/images/buttons/iran-en.svg" width="150" alt="Inside Iran: simlinkx.ir"></a> <a href="https://t.me/simlinkx"><img src="docs/images/buttons/telegram-en.svg" width="150" alt="Telegram: @simlinkx"></a> <a href="https://www.instagram.com/simlinkx_app/"><img src="docs/images/buttons/instagram-en.svg" width="150" alt="Instagram: @simlinkx_app"></a></p>
 
 <p align="center"><b><a href="#download">Download</a> · <a href="#setup">Quick setup</a> · <a href="#new">New</a> · <a href="#features">Features</a> · <a href="#guides">Guides</a> · <a href="#privacy">Privacy</a></b></p>
