@@ -1,12 +1,12 @@
 <p align="center"><img src="docs/images/icon.svg" width="104" alt="SimLinkX"></p>
 <h1 align="center">SimLinkX</h1>
-<p align="center"><b>Your Android phone's SIM, on your iPhone, Apple Watch, Windows and Linux computer.</b><br>Privacy, at no cost.</p>
+<p align="center"><b>Your Android phone's SIM, on your iPhone, Apple Watch, Android tablet, Windows and Linux computer.</b><br>Privacy, at no cost.</p>
 
 <p align="center"><a href="README.md"><img src="docs/images/buttons/lang-en-on.svg" width="112" alt="English"></a> <a href="README.fa.md"><img src="docs/images/buttons/lang-fa.svg" width="112" alt="فارسی"></a> <a href="README.tr.md"><img src="docs/images/buttons/lang-tr.svg" width="112" alt="Türkçe"></a></p>
 
 <a id="download"></a>
 
-<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-en.svg" width="190" alt="Android: Download APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-en.svg" width="190" alt="iPhone: Get on TestFlight"></a> <a href="docs/en/watch.md"><img src="docs/images/buttons/watch-en.svg" width="190" alt="Apple Watch: Comes with iPhone"></a><br><a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-en.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe"><img src="docs/images/buttons/exe-en.svg" width="190" alt="Windows EXE: Direct download"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx_1.0.1_amd64.deb"><img src="docs/images/buttons/linux-deb-en.svg" width="190" alt="Linux DEB: Ubuntu and Debian"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx-1.0.1-1.x86_64.rpm"><img src="docs/images/buttons/linux-rpm-en.svg" width="190" alt="Linux RPM: Fedora"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SimLinkX-1.0.1-linux-x86_64.tar.gz"><img src="docs/images/buttons/linux-tar-en.svg" width="190" alt="Linux TAR.GZ: Archive download"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SHA256SUMS-1.0.1-x86_64.txt"><img src="docs/images/buttons/linux-sums-en.svg" width="190" alt="SHA-256: Verify downloads"></a> <a href="docs/en/linux.md"><img src="docs/images/buttons/linux-guide-en.svg" width="190" alt="Linux guide: Installation"></a></p>
+<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-en.svg" width="190" alt="Android: Download APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-en.svg" width="190" alt="iPhone: Get on TestFlight"></a> <a href="docs/en/watch.md"><img src="docs/images/buttons/watch-en.svg" width="190" alt="Apple Watch: Comes with iPhone"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk"><img src="docs/images/buttons/tablet-en.svg" width="190" alt="Android tablet: Beta, APK"></a> <a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-en.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe"><img src="docs/images/buttons/exe-en.svg" width="190" alt="Windows EXE: Direct download"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx_1.0.1_amd64.deb"><img src="docs/images/buttons/linux-deb-en.svg" width="190" alt="Linux DEB: Ubuntu and Debian"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx-1.0.1-1.x86_64.rpm"><img src="docs/images/buttons/linux-rpm-en.svg" width="190" alt="Linux RPM: Fedora"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SimLinkX-1.0.1-linux-x86_64.tar.gz"><img src="docs/images/buttons/linux-tar-en.svg" width="190" alt="Linux TAR.GZ: Archive download"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SHA256SUMS-1.0.1-x86_64.txt"><img src="docs/images/buttons/linux-sums-en.svg" width="190" alt="SHA-256: Verify downloads"></a> <a href="docs/en/linux.md"><img src="docs/images/buttons/linux-guide-en.svg" width="190" alt="Linux guide: Installation"></a></p>
 Public preview. Version 1.0.1 was installed on Ubuntu 24.04 x86-64; the previous build was installed on 22.04. Camera pairing and simulated calls passed with an Android emulator; virtual echo reduction was measured. Physical camera and live call audio still need testing.
 
 <p align="center"><a href="https://simlinkx.app/"><img src="docs/images/buttons/site-en.svg" width="150" alt="Website: simlinkx.app"></a> <a href="https://simlinkx.ir/?en"><img src="docs/images/buttons/iran-en.svg" width="150" alt="Inside Iran: simlinkx.ir"></a> <a href="https://t.me/simlinkx"><img src="docs/images/buttons/telegram-en.svg" width="150" alt="Telegram: @simlinkx"></a> <a href="https://www.instagram.com/simlinkx_app/"><img src="docs/images/buttons/instagram-en.svg" width="150" alt="Instagram: @simlinkx_app"></a></p>
@@ -26,6 +26,7 @@ Calls and texts of the SIM in your Android phone ring and arrive on your other d
 | **Apple Watch** | [**Comes with the iPhone app**](docs/en/watch.md) | watchOS 10 or later, optional |
 | **Windows computer** | [**Get it from Microsoft Store**](https://apps.microsoft.com/detail/9P7BGQHMD401) | Windows 10 (2004) or 11, 64-bit |
 | **Windows, without the Store** | [**Download the EXE installer**](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe) | The same. Not signed, so Windows may warn once |
+| **Android tablet (Beta)** | [**Download for tablet**](https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk) | Android 8 or later, on a tablet or on a phone without a SIM. The phone with the SIM needs SimLinkX 1.0.13 or later. |
 
 Start with the Android phone; every other device connects to it. [All versions and SHA-256](https://github.com/SimLinkX/SimLinkX-App/releases) · [About the EXE](docs/en/windows.md#exe)
 
@@ -59,6 +60,18 @@ The SIM stays in the Android phone. Answer calls with the computer's microphone 
 <p align="center"><img src="docs/images/windows-en.webp" width="720" alt="SimLinkX for Windows"></p>
 
 This is the first version for Windows. If something is wrong, send us a report from Settings in the app. [About the Windows app](docs/en/windows.md)
+
+<a id="tablet"></a>
+
+## SimLinkX for Android tablets (Beta)
+
+<p align="center"><img src="docs/images/film/tab-en.svg" alt="An Android tablet rings for the phone's call, the call is answered on it and a text arrives" width="640"></p>
+
+The SIM stays in your phone. The tablet rings, you answer on it, and texts have room for the list and the conversation side by side. SimLinkX goes on the phone that holds the SIM. This one goes on the device that has no SIM and should ring too. It never asks for access to texts, contacts or the call log of the tablet.
+
+<p align="center"><img src="docs/images/tablet-en.webp" width="720" alt="SimLinkX for Android tablets"></p>
+
+Tested on emulators with Android 8 and Android 16: pairing, texts, calls with sound in both directions, a ring over the lock screen and a restart. Not yet tested on a real tablet: the camera, echo, Bluetooth headsets and battery use. If something is wrong, send us a report from Settings in the app. [About the tablet app](docs/en/tablet.md)
 
 <a id="new"></a>
 

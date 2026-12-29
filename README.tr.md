@@ -1,12 +1,12 @@
 <p align="center"><img src="docs/images/icon.svg" width="104" alt="SimLinkX"></p>
 <h1 align="center">SimLinkX</h1>
-<p align="center"><b>Android telefonunuzun SIM'i iPhone, Apple Watch, Windows ve Linux bilgisayarınızda.</b><br>Gizlilik, ücretsiz.</p>
+<p align="center"><b>Android telefonunuzun SIM'i iPhone, Apple Watch, Android tablet, Windows ve Linux bilgisayarınızda.</b><br>Gizlilik, ücretsiz.</p>
 
 <p align="center"><a href="README.md"><img src="docs/images/buttons/lang-en.svg" width="112" alt="English"></a> <a href="README.fa.md"><img src="docs/images/buttons/lang-fa.svg" width="112" alt="فارسی"></a> <a href="README.tr.md"><img src="docs/images/buttons/lang-tr-on.svg" width="112" alt="Türkçe"></a></p>
 
 <a id="download"></a>
 
-<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-tr.svg" width="190" alt="Android: APK indir"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-tr.svg" width="190" alt="iPhone: TestFlight&#x27;tan al"></a> <a href="docs/tr/watch.md"><img src="docs/images/buttons/watch-tr.svg" width="190" alt="Apple Watch: iPhone ile gelir"></a><br><a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-tr.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe"><img src="docs/images/buttons/exe-tr.svg" width="190" alt="Windows EXE: Doğrudan indirme"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx_1.0.1_amd64.deb"><img src="docs/images/buttons/linux-deb-tr.svg" width="190" alt="Linux DEB: Ubuntu ve Debian"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx-1.0.1-1.x86_64.rpm"><img src="docs/images/buttons/linux-rpm-tr.svg" width="190" alt="Linux RPM: Fedora"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SimLinkX-1.0.1-linux-x86_64.tar.gz"><img src="docs/images/buttons/linux-tar-tr.svg" width="190" alt="Linux TAR.GZ: Arşivi indir"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SHA256SUMS-1.0.1-x86_64.txt"><img src="docs/images/buttons/linux-sums-tr.svg" width="190" alt="SHA-256: Dosyaları doğrula"></a> <a href="docs/tr/linux.md"><img src="docs/images/buttons/linux-guide-tr.svg" width="190" alt="Linux kılavuzu: Kurulum"></a></p>
+<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-tr.svg" width="190" alt="Android: APK indir"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-tr.svg" width="190" alt="iPhone: TestFlight&#x27;tan al"></a> <a href="docs/tr/watch.md"><img src="docs/images/buttons/watch-tr.svg" width="190" alt="Apple Watch: iPhone ile gelir"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk"><img src="docs/images/buttons/tablet-tr.svg" width="190" alt="Android tablet: Beta, APK"></a> <a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-tr.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe"><img src="docs/images/buttons/exe-tr.svg" width="190" alt="Windows EXE: Doğrudan indirme"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx_1.0.1_amd64.deb"><img src="docs/images/buttons/linux-deb-tr.svg" width="190" alt="Linux DEB: Ubuntu ve Debian"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx-1.0.1-1.x86_64.rpm"><img src="docs/images/buttons/linux-rpm-tr.svg" width="190" alt="Linux RPM: Fedora"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SimLinkX-1.0.1-linux-x86_64.tar.gz"><img src="docs/images/buttons/linux-tar-tr.svg" width="190" alt="Linux TAR.GZ: Arşivi indir"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SHA256SUMS-1.0.1-x86_64.txt"><img src="docs/images/buttons/linux-sums-tr.svg" width="190" alt="SHA-256: Dosyaları doğrula"></a> <a href="docs/tr/linux.md"><img src="docs/images/buttons/linux-guide-tr.svg" width="190" alt="Linux kılavuzu: Kurulum"></a></p>
 Herkese açık önizleme. 1.0.1 sürümü Ubuntu 24.04 x86-64 üzerinde kuruldu; önceki sürüm 22.04 üzerinde kurulmuştu. Android emülatörüyle kamera eşleştirmesi ve simüle aramalar, sanal sesle yankı azaltma testi yapıldı. Fiziksel kamera ve gerçek arama sesi henüz test edilmedi.
 
 <p align="center"><a href="https://simlinkx.app/tr/"><img src="docs/images/buttons/site-tr.svg" width="150" alt="Web sitesi: simlinkx.app"></a> <a href="https://simlinkx.ir/tr/"><img src="docs/images/buttons/iran-tr.svg" width="150" alt="İran içinde: simlinkx.ir"></a> <a href="https://t.me/simlinkx"><img src="docs/images/buttons/telegram-tr.svg" width="150" alt="Telegram: @simlinkx"></a> <a href="https://www.instagram.com/simlinkx_app/"><img src="docs/images/buttons/instagram-tr.svg" width="150" alt="Instagram: @simlinkx_app"></a></p>
@@ -26,6 +26,7 @@ Android telefonunuzdaki SIM'in aramaları ve mesajları diğer cihazlarınızda 
 | **Apple Watch** | [**iPhone uygulamasıyla gelir**](docs/tr/watch.md) | watchOS 10 veya üzeri, isteğe bağlı |
 | **Windows bilgisayar** | [**Microsoft Store'dan edinin**](https://apps.microsoft.com/detail/9P7BGQHMD401) | Windows 10 (2004) veya 11, 64 bit |
 | **Windows, Store olmadan** | [**EXE kurulumunu indirin**](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe) | Aynısı. İmzasız olduğundan Windows bir kez uyarabilir |
+| **Android tablet (Beta)** | [**Tablet için indir**](https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk) | Android 8 veya üzeri, bir tablette ya da SIM kartsız bir telefonda. SIM takılı telefonda SimLinkX 1.0.13 veya üzeri gerekir. |
 
 Android telefonla başlayın; diğer tüm cihazlar ona bağlanır. [Tüm sürümler ve SHA-256](https://github.com/SimLinkX/SimLinkX-App/releases) · [EXE hakkında](docs/tr/windows.md#exe)
 
@@ -59,6 +60,18 @@ SIM, Android telefonda kalır. Aramaları bilgisayarın mikrofonu ve hoparlörü
 <p align="center"><img src="docs/images/windows-tr.webp" width="720" alt="Windows için SimLinkX"></p>
 
 Bu, Windows için ilk sürümdür. Bir sorun olursa uygulamanın Ayarlar bölümünden bize rapor gönderin. [Windows uygulaması hakkında](docs/tr/windows.md)
+
+<a id="tablet"></a>
+
+## Android tabletler için SimLinkX (Beta)
+
+<p align="center"><img src="docs/images/film/tab-tr.svg" alt="Android tablet, telefonun aramasıyla çalar; arama orada yanıtlanır ve bir mesaj gelir" width="640"></p>
+
+SIM telefonunuzda kalır. Tablet çalar, aramayı orada yanıtlarsınız; mesaj listesi ve konuşma yan yana görünür. SimLinkX, SIM takılı telefona kurulur. Bu uygulama ise SIM kartı olmayan ve yine de çalması gereken cihaz içindir. Tabletin mesajlarına, kişilerine veya arama kaydına erişim istemez.
+
+<p align="center"><img src="docs/images/tablet-tr.webp" width="720" alt="Android tabletler için SimLinkX"></p>
+
+Android 8 ve Android 16 emülatörlerinde test edildi: eşleştirme, mesajlar, iki yönlü sesli aramalar, kilit ekranında çalma ve yeniden başlatma. Gerçek bir tablette henüz test edilmedi: kamera, yankı, Bluetooth kulaklık ve pil kullanımı. Bir sorun olursa uygulamanın Ayarlar bölümünden bize rapor gönderin. [Tablet uygulaması hakkında](docs/tr/tablet.md)
 
 <a id="new"></a>
 

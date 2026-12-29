@@ -2,13 +2,13 @@
 
 <p align="center"><img src="docs/images/icon.svg" width="104" alt="SimLinkX"></p>
 <h1 align="center">SimLinkX</h1>
-<p align="center"><b>سیم‌کارت گوشی اندروید، روی آیفون، اپل واچ و کامپیوتر ویندوز یا لینوکس شما.</b><br>حریم خصوصی، بی‌هیچ هزینه‌ای.</p>
+<p align="center"><b>سیم‌کارت گوشی اندروید، روی آیفون، اپل واچ، تبلت اندرویدی و کامپیوتر ویندوز یا لینوکس شما.</b><br>حریم خصوصی، بی‌هیچ هزینه‌ای.</p>
 
 <p align="center"><a href="README.md"><img src="docs/images/buttons/lang-en.svg" width="112" alt="English"></a> <a href="README.fa.md"><img src="docs/images/buttons/lang-fa-on.svg" width="112" alt="فارسی"></a> <a href="README.tr.md"><img src="docs/images/buttons/lang-tr.svg" width="112" alt="Türkçe"></a></p>
 
 <a id="download"></a>
 
-<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-fa.svg" width="190" alt="اندروید: دانلود APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-fa.svg" width="190" alt="آیفون: دریافت از TestFlight"></a> <a href="docs/fa/watch.md"><img src="docs/images/buttons/watch-fa.svg" width="190" alt="اپل واچ: همراه نسخهٔ آیفون"></a><br><a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-fa.svg" width="190" alt="ویندوز: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe"><img src="docs/images/buttons/exe-fa.svg" width="190" alt="ویندوز EXE: دانلود مستقیم"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx_1.0.1_amd64.deb"><img src="docs/images/buttons/linux-deb-fa.svg" width="190" alt="لینوکس DEB: اوبونتو و دبیان"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx-1.0.1-1.x86_64.rpm"><img src="docs/images/buttons/linux-rpm-fa.svg" width="190" alt="لینوکس RPM: فدورا"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SimLinkX-1.0.1-linux-x86_64.tar.gz"><img src="docs/images/buttons/linux-tar-fa.svg" width="190" alt="لینوکس TAR.GZ: دانلود فایل فشرده"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SHA256SUMS-1.0.1-x86_64.txt"><img src="docs/images/buttons/linux-sums-fa.svg" width="190" alt="SHA-256: بررسی فایل‌ها"></a> <a href="docs/fa/linux.md"><img src="docs/images/buttons/linux-guide-fa.svg" width="190" alt="راهنمای لینوکس: روش نصب"></a></p>
+<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-fa.svg" width="190" alt="اندروید: دانلود APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-fa.svg" width="190" alt="آیفون: دریافت از TestFlight"></a> <a href="docs/fa/watch.md"><img src="docs/images/buttons/watch-fa.svg" width="190" alt="اپل واچ: همراه نسخهٔ آیفون"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk"><img src="docs/images/buttons/tablet-fa.svg" width="190" alt="تبلت اندرویدی: آزمایشی، APK"></a> <a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-fa.svg" width="190" alt="ویندوز: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe"><img src="docs/images/buttons/exe-fa.svg" width="190" alt="ویندوز EXE: دانلود مستقیم"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx_1.0.1_amd64.deb"><img src="docs/images/buttons/linux-deb-fa.svg" width="190" alt="لینوکس DEB: اوبونتو و دبیان"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx-1.0.1-1.x86_64.rpm"><img src="docs/images/buttons/linux-rpm-fa.svg" width="190" alt="لینوکس RPM: فدورا"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SimLinkX-1.0.1-linux-x86_64.tar.gz"><img src="docs/images/buttons/linux-tar-fa.svg" width="190" alt="لینوکس TAR.GZ: دانلود فایل فشرده"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SHA256SUMS-1.0.1-x86_64.txt"><img src="docs/images/buttons/linux-sums-fa.svg" width="190" alt="SHA-256: بررسی فایل‌ها"></a> <a href="docs/fa/linux.md"><img src="docs/images/buttons/linux-guide-fa.svg" width="190" alt="راهنمای لینوکس: روش نصب"></a></p>
 نسخهٔ آزمایشی عمومی. نسخهٔ 1.0.1 روی Ubuntu 24.04 با پردازندهٔ x86-64 نصب شد؛ نسخهٔ قبلی روی 22.04 نصب شده بود. جفت‌سازی با دوربین و تماس شبیه‌سازی‌شده با اندروید مجازی انجام شد و کاهش اکو در صدای مجازی اندازه‌گیری شد. دوربین فیزیکی و صدای تماس واقعی هنوز باید تست شوند.
 
 <p align="center"><a href="https://simlinkx.app/fa/"><img src="docs/images/buttons/site-fa.svg" width="150" alt="وب‌سایت: simlinkx.app"></a> <a href="https://simlinkx.ir/"><img src="docs/images/buttons/iran-fa.svg" width="150" alt="داخل ایران: simlinkx.ir"></a> <a href="https://t.me/simlinkx"><img src="docs/images/buttons/telegram-fa.svg" width="150" alt="تلگرام: @simlinkx"></a> <a href="https://www.instagram.com/simlinkx_app/"><img src="docs/images/buttons/instagram-fa.svg" width="150" alt="اینستاگرام: @simlinkx_app"></a></p>
@@ -32,6 +32,7 @@
 | **اپل واچ** | [**همراه اپ آیفون می‌آید**](docs/fa/watch.md) | watchOS 10 یا جدیدتر، اختیاری |
 | **کامپیوتر ویندوز** | [**دریافت از Microsoft Store**](https://apps.microsoft.com/detail/9P7BGQHMD401) | ویندوز ۱۰ (2004) یا ۱۱، ۶۴ بیتی |
 | **ویندوز، بدون Store** | [**دانلود فایل نصب EXE**](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe) | همان. امضا ندارد و شاید ویندوز یک بار هشدار بدهد |
+| **تبلت اندرویدی (Beta)** | [**دانلود برای تبلت**](https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk) | اندروید ۸ یا جدیدتر، روی تبلت یا گوشی بدون سیم‌کارت. گوشی دارای سیم‌کارت باید SimLinkX نسخهٔ 1.0.13 یا جدیدتر داشته باشد. |
 
 ‏از گوشی اندروید شروع کنید؛ بقیهٔ دستگاه‌ها به آن وصل می‌شوند. [همهٔ نسخه‌ها و SHA-256](https://github.com/SimLinkX/SimLinkX-App/releases) · [دربارهٔ فایل EXE](docs/fa/windows.md#exe)
 
@@ -65,6 +66,18 @@
 <p align="center"><img src="docs/images/windows-fa.webp" width="720" alt="SimLinkX برای ویندوز"></p>
 
 ‏این اولین نسخهٔ ویندوز است. اگر چیزی درست کار نکرد، از تنظیمات برنامه برای ما گزارش بفرستید. [دربارهٔ اپ ویندوز](docs/fa/windows.md)
+
+<a id="tablet"></a>
+
+## ‏SimLinkX برای تبلت اندرویدی (Beta)
+
+<p align="center"><img src="docs/images/film/tab-fa.svg" alt="تبلت اندرویدی با تماس گوشی زنگ می‌خورد، همان‌جا جواب داده می‌شود و پیامک می‌رسد" width="640"></p>
+
+‏سیم‌کارت در گوشی می‌ماند. تبلت زنگ می‌خورد، روی همان جواب می‌دهید و لیست پیام‌ها و گفتگو کنار هم دیده می‌شوند. SimLinkX روی گوشی‌ای نصب می‌شود که سیم‌کارت دارد. این یکی برای دستگاهی است که سیم‌کارت ندارد و باید آن هم زنگ بخورد. هیچ‌وقت دسترسی به پیامک‌ها، مخاطبین یا تماس‌های خود تبلت را نمی‌خواهد.
+
+<p align="center"><img src="docs/images/tablet-fa.webp" width="720" alt="SimLinkX برای تبلت اندرویدی"></p>
+
+‏روی شبیه‌ساز با اندروید ۸ و ۱۶ آزمایش شده است: جفت‌سازی، پیامک، تماس با صدای دوطرفه، زنگ روی صفحهٔ قفل و روشن و خاموش کردن دستگاه. هنوز روی تبلت واقعی آزمایش نشده است: دوربین، اکو، هدست بلوتوث و مصرف باتری. اگر چیزی درست کار نکرد، از تنظیمات برنامه برای ما گزارش بفرستید. [دربارهٔ اپ تبلت](docs/fa/tablet.md)
 
 <a id="new"></a>
 
