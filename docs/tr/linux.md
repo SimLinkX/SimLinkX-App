@@ -6,7 +6,7 @@ SIM, Android telefonda kalır. Aramaları bilgisayarın mikrofonu ve hoparlörü
 
 Gerekenler: PulseAudio veya PipeWire bulunan 64 bit Linux ve Android telefonda SimLinkX 1.0.13 veya üzeri.
 
-Herkese açık önizleme. Ubuntu 22.04 ve 24.04 x86-64 üzerinde kuruldu. Android emülatörüyle kamera eşleştirmesi ve simüle aramalar, sanal sesle yankı azaltma testi yapıldı. Fiziksel kamera ve gerçek arama sesi henüz test edilmedi.
+Herkese açık önizleme. 1.0.1 sürümü Ubuntu 24.04 x86-64 üzerinde kuruldu; önceki sürüm 22.04 üzerinde kurulmuştu. Android emülatörüyle kamera eşleştirmesi ve simüle aramalar, sanal sesle yankı azaltma testi yapıldı. Fiziksel kamera ve gerçek arama sesi henüz test edilmedi.
 
 <p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx_1.0.1_amd64.deb"><img src="../images/buttons/linux-deb-tr.svg" width="190" alt="Linux DEB: Ubuntu ve Debian"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx-1.0.1-1.x86_64.rpm"><img src="../images/buttons/linux-rpm-tr.svg" width="190" alt="Linux RPM: Fedora"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SimLinkX-1.0.1-linux-x86_64.tar.gz"><img src="../images/buttons/linux-tar-tr.svg" width="190" alt="Linux TAR.GZ: Arşivi indir"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SHA256SUMS-1.0.1-x86_64.txt"><img src="../images/buttons/linux-sums-tr.svg" width="190" alt="SHA-256: Dosyaları doğrula"></a></p>
 

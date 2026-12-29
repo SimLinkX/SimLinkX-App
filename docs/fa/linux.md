@@ -6,7 +6,7 @@
 
 نیاز دارد به: لینوکس ۶۴ بیتی با PulseAudio یا PipeWire، و SimLinkX نسخهٔ 1.0.13 یا جدیدتر روی گوشی اندروید.
 
-نسخهٔ آزمایشی عمومی. روی Ubuntu 22.04 و 24.04 با پردازندهٔ x86-64 نصب شد. جفت‌سازی با دوربین و تماس شبیه‌سازی‌شده با اندروید مجازی انجام شد و کاهش اکو در صدای مجازی اندازه‌گیری شد. دوربین فیزیکی و صدای تماس واقعی هنوز باید تست شوند.
+نسخهٔ آزمایشی عمومی. نسخهٔ 1.0.1 روی Ubuntu 24.04 با پردازندهٔ x86-64 نصب شد؛ نسخهٔ قبلی روی 22.04 نصب شده بود. جفت‌سازی با دوربین و تماس شبیه‌سازی‌شده با اندروید مجازی انجام شد و کاهش اکو در صدای مجازی اندازه‌گیری شد. دوربین فیزیکی و صدای تماس واقعی هنوز باید تست شوند.
 
 <p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx_1.0.1_amd64.deb"><img src="../images/buttons/linux-deb-fa.svg" width="190" alt="لینوکس DEB: اوبونتو و دبیان"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx-1.0.1-1.x86_64.rpm"><img src="../images/buttons/linux-rpm-fa.svg" width="190" alt="لینوکس RPM: فدورا"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SimLinkX-1.0.1-linux-x86_64.tar.gz"><img src="../images/buttons/linux-tar-fa.svg" width="190" alt="لینوکس TAR.GZ: دانلود فایل فشرده"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SHA256SUMS-1.0.1-x86_64.txt"><img src="../images/buttons/linux-sums-fa.svg" width="190" alt="SHA-256: بررسی فایل‌ها"></a></p>
 

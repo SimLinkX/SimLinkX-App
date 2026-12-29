@@ -6,7 +6,7 @@ The SIM stays in the Android phone. Answer calls with the computer's microphone 
 
 Needs: 64-bit Linux with PulseAudio or PipeWire, and SimLinkX 1.0.13 or later on the Android phone.
 
-Public preview. Installed on Ubuntu 22.04 and 24.04 x86-64. Camera pairing and simulated calls passed with an Android emulator; virtual echo reduction was measured. Physical camera and live call audio still need testing.
+Public preview. Version 1.0.1 was installed on Ubuntu 24.04 x86-64; the previous build was installed on 22.04. Camera pairing and simulated calls passed with an Android emulator; virtual echo reduction was measured. Physical camera and live call audio still need testing.
 
 <p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx_1.0.1_amd64.deb"><img src="../images/buttons/linux-deb-en.svg" width="190" alt="Linux DEB: Ubuntu and Debian"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx-1.0.1-1.x86_64.rpm"><img src="../images/buttons/linux-rpm-en.svg" width="190" alt="Linux RPM: Fedora"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SimLinkX-1.0.1-linux-x86_64.tar.gz"><img src="../images/buttons/linux-tar-en.svg" width="190" alt="Linux TAR.GZ: Archive download"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SHA256SUMS-1.0.1-x86_64.txt"><img src="../images/buttons/linux-sums-en.svg" width="190" alt="SHA-256: Verify downloads"></a></p>
 
