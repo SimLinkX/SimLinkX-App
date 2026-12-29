@@ -1,4 +1,4 @@
-## Linux için SimLinkX 1.0.0 · x86-64
+## Linux için SimLinkX 1.0.1 · x86-64
 
 Telefonunuzun aramaları ve mesajları bilgisayarınızda
 
@@ -6,17 +6,17 @@ SIM, Android telefonda kalır. Aramaları bilgisayarın mikrofonu ve hoparlörü
 
 Gerekenler: PulseAudio veya PipeWire bulunan 64 bit Linux ve Android telefonda SimLinkX 1.0.13 veya üzeri.
 
-Herkese açık önizleme. Ubuntu 22.04 x86-64 üzerinde sanal sesle test edildi. Fiziksel kamerayla eşleştirme, gerçek aramalar ve diğer dağıtımlarda kurulum henüz test edilmedi.
+Herkese açık önizleme. Ubuntu 22.04 ve 24.04 x86-64 üzerinde kuruldu. Android emülatörüyle kamera eşleştirmesi ve simüle aramalar, sanal sesle yankı azaltma testi yapıldı. Fiziksel kamera ve gerçek arama sesi henüz test edilmedi.
 
-<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx_1.0.0_amd64.deb"><img src="../images/buttons/linux-deb-tr.svg" width="190" alt="Linux DEB: Ubuntu ve Debian"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/simlinkx-1.0.0-1.x86_64.rpm"><img src="../images/buttons/linux-rpm-tr.svg" width="190" alt="Linux RPM: Fedora"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SimLinkX-1.0.0-linux-x86_64.tar.gz"><img src="../images/buttons/linux-tar-tr.svg" width="190" alt="Linux TAR.GZ: Arşivi indir"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.0/SHA256SUMS-1.0.0-x86_64.txt"><img src="../images/buttons/linux-sums-tr.svg" width="190" alt="SHA-256: Dosyaları doğrula"></a></p>
+<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx_1.0.1_amd64.deb"><img src="../images/buttons/linux-deb-tr.svg" width="190" alt="Linux DEB: Ubuntu ve Debian"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx-1.0.1-1.x86_64.rpm"><img src="../images/buttons/linux-rpm-tr.svg" width="190" alt="Linux RPM: Fedora"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SimLinkX-1.0.1-linux-x86_64.tar.gz"><img src="../images/buttons/linux-tar-tr.svg" width="190" alt="Linux TAR.GZ: Arşivi indir"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SHA256SUMS-1.0.1-x86_64.txt"><img src="../images/buttons/linux-sums-tr.svg" width="190" alt="SHA-256: Dosyaları doğrula"></a></p>
 
 Kurulum kılavuzu
 
-`sudo apt install ./simlinkx_1.0.0_amd64.deb`
+`sudo apt install ./simlinkx_1.0.1_amd64.deb`
 
-`sudo dnf install ./simlinkx-1.0.0-1.x86_64.rpm`
+`sudo dnf install ./simlinkx-1.0.1-1.x86_64.rpm`
 
-`tar -xzf SimLinkX-1.0.0-linux-x86_64.tar.gz && cd SimLinkX-1.0.0-linux-x86_64 && ./install.sh`
+`tar -xzf SimLinkX-1.0.1-linux-x86_64.tar.gz && cd SimLinkX-1.0.1-linux-x86_64 && ./install.sh`
 
 Bağlantı: ikisini aynı Wi-Fi’ye bağlayın, telefonda Eşleştir’e dokunun, kodu kameraya gösterin veya ekran görüntüsünü yapıştırın.
 
@@ -26,4 +26,4 @@ GNOME’da saatin yanında simge yoktur. Pencere kapanınca SimLinkX çalışmay
 
 Yeni sürüm için yeniden indirip bunun üzerine kurun.
 
-Bu, Linux için ilk sürümdür. Bir sorun olursa uygulamanın Ayarlar bölümünden bize rapor gönderin.
+1.0.1 sürümü, kamerayla kod tarandıktan sonra eşleştirmenin tamamlanmaması sorununu giderir. Bir sorun olursa uygulamanın Ayarlar bölümünden bize rapor gönderin.
