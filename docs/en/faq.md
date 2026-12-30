@@ -200,6 +200,32 @@ Files travel only over Wi-Fi, never over Bluetooth.
 
 > Guest networks and some public Wi-Fi keep devices apart; the hotspot works there.
 
+## Windows
+
+<a id="winjvm"></a>
+
+### Windows shows “Failed to launch JVM”, or nothing opens
+
+This was a fault in version 1.0.1 and earlier. It happened on computers with Java Access Bridge switched on, or with a Windows user name in Persian, Turkish or other non-English letters. Version 1.0.2 fixes both.
+
+1. Download the installer of version 1.0.2 or later from simlinkx.app, simlinkx.ir or our GitHub page.
+2. Install it over the old version. Your pairing and settings stay.
+3. Open SimLinkX again. If the error is still there, send us a message on the site with your Windows version.
+
+> The Microsoft Store version gets the update after Microsoft's review.
+
+<a id="wincamera"></a>
+
+### The computer's camera reads the code, but pairing does not go on
+
+This was a fault in the Windows app 1.0.1.
+
+1. Install version 1.0.2 or later over the old one.
+2. On Android make a new code and show it to the camera again.
+3. Without a camera: copy the pairing code as text, or open a picture of it.
+
+> Keep the phone and the computer on one Wi-Fi and turn off a VPN if they do not find each other.
+
 ## Privacy and support
 
 <a id="private"></a>
