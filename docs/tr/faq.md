@@ -200,6 +200,32 @@ Dosyalar yalnızca Wi-Fi üzerinden gider, Bluetooth'tan değil.
 
 > Misafir ağları ve bazı herkese açık Wi-Fi'lar cihazları ayırır; orada hotspot kullanın.
 
+## Windows
+
+<a id="winjvm"></a>
+
+### Windows “Failed to launch JVM” hatası veriyor veya hiçbir şey açılmıyor
+
+Bu, 1.0.1 ve önceki sürümlerdeki bir hataydı. Java Access Bridge açık olan veya Windows kullanıcı adında Türkçe, Farsça ya da İngilizce dışı harfler bulunan bilgisayarlarda oluyordu. 1.0.2 sürümü ikisini de düzeltir.
+
+1. 1.0.2 veya sonraki sürümün kurulum dosyasını simlinkx.app, simlinkx.ir veya GitHub sayfamızdan indirin.
+2. Eski sürümün üzerine kurun. Eşleştirmeniz ve ayarlarınız kalır.
+3. SimLinkX'i yeniden açın. Hata sürüyorsa siteden bize yazın ve Windows sürümünüzü belirtin.
+
+> Microsoft Store sürümü, Microsoft'un incelemesinden sonra güncellenir.
+
+<a id="wincamera"></a>
+
+### Bilgisayarın kamerası kodu okuyor ama eşleştirme ilerlemiyor
+
+Bu, Windows uygulaması 1.0.1'deki bir hataydı.
+
+1. 1.0.2 veya sonraki sürümü eskisinin üzerine kurun.
+2. Android'de yeni bir kod oluşturup kameraya yeniden gösterin.
+3. Kamera yoksa: eşleştirme kodunu metin olarak kopyalayın veya resmini açın.
+
+> Telefon ve bilgisayar aynı Wi-Fi'de olsun; birbirini bulamazlarsa VPN'i kapatın.
+
 ## Gizlilik ve destek
 
 <a id="private"></a>

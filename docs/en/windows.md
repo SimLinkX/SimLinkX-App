@@ -11,7 +11,7 @@ Windows 10 (version 2004) or Windows 11, 64-bit
 ## Two ways to install
 
 - **Microsoft Store (Recommended).** Checked and signed by Microsoft. Updates arrive by themselves. [Get it from Microsoft Store](https://apps.microsoft.com/detail/9P7BGQHMD401)
-- **Direct download (EXE).** The same program, without the Store. No administrator rights needed. For a newer version, download it again and install it over this one. [Download the EXE (36 MB)](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.1/SimLinkX-Setup-1.0.1.exe)
+- **Direct download (EXE).** The same program, without the Store. No administrator rights needed. For a newer version, download it again and install it over this one. [Download the EXE (36 MB)](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.2/SimLinkX-Setup-1.0.2.exe)
 
 Install only one of the two. Each keeps its own pairing.
 
@@ -24,7 +24,7 @@ The EXE has no paid signing certificate, so SmartScreen does not know it yet. Ch
 SHA-256 of the EXE:
 
 ```
-680be2b8fe740d15121615cf153db0ca6ed7d93c5b1e9b40f2a8cfdfe5d1f471
+d7587a5a26c4eee8a0ef8f5713eb2fc144e36d62c6032e966f85b8eaaa239a2c
 ```
 
 ## Connect it to your phone
