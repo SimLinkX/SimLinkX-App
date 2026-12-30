@@ -23,6 +23,8 @@
 4. **Arama sesini açın.** Bir kez, Wi-Fi'dayken. Başlat'a dokunun: Geliştirici seçenekleri açılır ve SimLinkX bir bildirim gösterir. Kablosuz hata ayıklamayı açın, Eşleştirme kodu ile cihazı eşleştir'e dokunun ve 6 haneli kodu SimLinkX'ın bildirimine yazın. Geliştirici seçenekleri yok mu? Ayarlar › Telefon hakkında › Yazılım bilgileri: Yapı numarasına 7 kez dokunun.
 5. **iPhone'unuzu eşleştirin.** Burada bir kod gösterin ve iPhone'un kamerasıyla tarayın.
 
+**2. adımda “App was denied access” mı çıktı?** [Çözümü](faq.md#denied). Tüm sorular: [Sorular ve yanıtlar](faq.md).
+
 ## iPhone'da
 
 1. Kodu kamerayla tarayın ve SimLinkX'i açın.

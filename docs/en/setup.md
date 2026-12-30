@@ -23,6 +23,8 @@
 4. **Turn on call audio.** Once, on Wi-Fi. Tap Start: Developer options opens and SimLinkX shows a notification. Turn on Wireless debugging, tap Pair device with pairing code, and type the 6-digit code into SimLinkX's notification. No Developer options? Settings › About phone › Software information: tap Build number 7 times.
 5. **Pair your iPhone.** Show a code here and scan it with the iPhone's camera.
 
+**“App was denied access” at step 2?** [How to fix it](faq.md#denied). All questions: [Questions and answers](faq.md).
+
 ## On the iPhone
 
 1. Scan the code with the camera and open SimLinkX.

@@ -1,31 +1,219 @@
 [English](../en/faq.md) · [فارسی](../fa/faq.md) · [Türkçe](../tr/faq.md)
 
-# Questions
+# Questions and answers
 
-**Does it work when the phones are far apart?**
+Common problems with SimLinkX and how to fix them, step by step.
 
-No. The two phones must be near each other or on the same Wi-Fi.
+## Setting up
 
-**Do calls or texts go through your servers?**
+<a id="denied"></a>
 
-No. They go straight between your two phones, encrypted. A small notification that wakes the iPhone for a call passes through our server; its caller details are locked with a key only your devices hold. Details: [transparency](https://simlinkx.app/transparency/).
+### “App was denied access” when I make SimLinkX the default phone app
 
-**Is root needed?**
+Newer Android versions block this for apps installed from a website instead of a store. You can allow it once, for SimLinkX only.
 
-No.
+1. In SimLinkX tap the button that makes it the default phone app. When Android shows “App was denied access”, close the message. Android offers the next step only after this has happened once.
+2. Open the phone's Settings › Apps › SimLinkX (the App info page).
+3. Tap the ⋮ menu at the top corner and choose “Allow restricted settings”. Confirm with your PIN or fingerprint if Android asks.
+4. Go back to SimLinkX and tap the same button again. Now choose SimLinkX as the phone app.
 
-**Does the Android screen stay off during a call?**
+> No “Allow restricted settings” in the menu? Repeat step 1 and open the App info page again right after it. Names differ a little between phone makers. Do this only for apps you trust, and install SimLinkX only from its official sites.
 
-Yes, when you answer on the iPhone.
+<a id="restricted"></a>
 
-**The sound is bad or missing**
+### Android says “Restricted setting”
 
-Join the Android phone's hotspot or the same Wi-Fi, then send a log from the Android app: Settings › Help us improve › Send logs. Names, numbers and messages are removed first.
+It is the same protection as above, for example when you turn on Notification access.
 
-**After restarting the Android phone there is no sound**
+1. Open Settings › Apps › SimLinkX.
+2. Tap ⋮ at the top and choose “Allow restricted settings”.
+3. Turn the setting on again.
 
-Open SimLinkX on the Android phone while it is on Wi-Fi and follow the call audio step again if it asks.
+<a id="whydefault"></a>
 
-**Is it free?**
+### Why must SimLinkX be the default phone app?
 
-Yes. No ads and no trackers.
+Android lets only the default phone app control calls. With it, you can answer and end calls on the iPhone while the Android phone stays dark and silent. Your SIM, number and texting app do not change, and you can choose your old phone app again at any time in Settings › Apps › Default apps.
+
+<a id="wireless"></a>
+
+### Wireless debugging: where is it and how do I pair it?
+
+SimLinkX uses it once to start call audio. No computer is needed.
+
+1. Connect the Android phone to Wi-Fi.
+2. No Developer options? In Settings › About phone tap Build number 7 times (on Samsung: About phone › Software information).
+3. In SimLinkX tap Start in the call audio step. Turn on Wireless debugging, then tap “Pair device with pairing code”.
+4. Keep that window open, pull down the notifications and type the 6-digit code into SimLinkX's notification.
+
+> The code changes every time the window closes, so do not leave it before you type the code.
+
+<a id="wirelessfail"></a>
+
+### Wireless debugging does not pair
+
+1. Turn off any VPN on the Android phone while you pair. You can turn it on again afterwards.
+2. Make sure Wi-Fi is on and connected; mobile data alone is not enough.
+3. Turn Wireless debugging off and on, ask for a new code and type it at once.
+4. Still nothing? Restart the phone and try again.
+
+> On Android 8 to 10 there is no Wireless debugging: use Settings › Help and diagnostics › TCP debugging in SimLinkX. It needs a computer with a USB cable, again after every restart of the phone.
+
+<a id="install"></a>
+
+### Android does not let me install the APK
+
+Android asks for permission the first time a browser installs an app.
+
+1. Open the downloaded file. When Android asks, tap Settings and allow your browser to install apps, then go back.
+2. If Play Protect asks, check that the file came from simlinkx.app or simlinkx.ir before you continue.
+3. On Samsung, Auto Blocker (Settings › Security and privacy) stops every app from outside the stores. You decide whether to turn it off for the installation; turn it on again afterwards.
+
+> SimLinkX needs Android 8 or later.
+
+## Connection
+
+<a id="pair"></a>
+
+### The iPhone does not pair with the Android phone
+
+1. Turn on Bluetooth on both phones and keep them close together.
+2. On Android open Pair iPhone and show the code. It works once and for five minutes; make a new one if it has expired.
+3. Scan it with the iPhone's Camera or inside SimLinkX.
+4. On the iPhone allow Bluetooth and Local Network. If you refused them: iPhone Settings › Apps › SimLinkX (on older iOS: Settings › SimLinkX).
+
+<a id="noconnect"></a>
+
+### It was paired, but it no longer connects
+
+1. Open SimLinkX once on both phones.
+2. Check that Bluetooth is on and that both phones are on the same Wi-Fi, or the iPhone is on the Android phone's hotspot.
+3. On Android check the battery setting of SimLinkX: Unrestricted.
+4. On the iPhone run Settings › Health check in SimLinkX; it shows what is missing.
+5. Last resort: Settings › Pair again, with a new code.
+
+> After an update of the Android app it can take a while until the iPhone comes back; opening SimLinkX on the iPhone connects it at once.
+
+<a id="drops"></a>
+
+### The connection drops again and again
+
+Most often the Android phone stops the app to save battery, or the phones move between networks.
+
+1. Android: set SimLinkX's battery use to Unrestricted. On Samsung keep it out of Sleeping apps; on Xiaomi, Honor and others allow auto-start.
+2. Turn off Battery Saver for a test.
+3. Keep the phones in the same room for a test.
+4. Turn a VPN off for a test, on both phones.
+
+> Still dropping? Send a report from both phones, so we can see both sides.
+
+<a id="far"></a>
+
+### Does it work when the phones are far apart?
+
+No. The phones talk directly to each other over Bluetooth, a shared Wi-Fi or the Android phone's hotspot, so they must be near each other. For the best sound use Wi-Fi or the hotspot.
+
+## Calls and sound
+
+<a id="noring"></a>
+
+### The iPhone does not ring
+
+1. Check that SimLinkX is the default phone app on Android and that the iPhone shows Connected.
+2. On the iPhone allow notifications for SimLinkX, and check Focus and silent mode.
+3. Do not swipe SimLinkX away in the iPhone's app switcher: iOS then limits what it may do in the background.
+4. Give the iPhone an internet connection: it helps to wake it for a call.
+
+<a id="nosound"></a>
+
+### The call connects, but there is no sound
+
+1. On Android open SimLinkX: every row under Call audio must be green. If something is stopped, tap the button shown there.
+2. Put both phones on the same Wi-Fi, or the iPhone on the Android phone's hotspot.
+3. No ringing tone and no voice at all? Close SimLinkX on the iPhone (swipe it away), open it again and repeat the call.
+4. Try a call without a Bluetooth headset.
+5. On the iPhone run the sound test in Settings › Calls & audio.
+
+> You can always continue the call on the Android phone itself.
+
+<a id="oneway"></a>
+
+### I hear the other side, but they do not hear me
+
+1. On the iPhone allow the microphone for SimLinkX.
+2. In the call check that Mute is off.
+3. On Android open Settings › Call audio and leave the way your voice is sent on Automatic.
+4. Run the sound test on the iPhone (Settings › Calls & audio).
+
+> Some Android models do not let an app send sound into a phone call. Then you can answer and hear on the iPhone, but must speak on the Android phone. The supported phones page shows what was reported for each model.
+
+<a id="restart"></a>
+
+### Call audio stops after the phone restarts
+
+A restart ends the part of SimLinkX that carries the call's sound.
+
+1. Turn on SimLinkX › Settings › Restart call audio after a reboot.
+2. Connect the phone to Wi-Fi for a few seconds after a restart; SimLinkX then starts it by itself.
+3. Or turn on Wireless debugging once and open SimLinkX.
+
+> If Android has forgotten the pairing, SimLinkX asks you to pair Wireless debugging again.
+
+<a id="choppy"></a>
+
+### The sound is choppy, late or echoes
+
+1. Use Wi-Fi or the Android phone's hotspot instead of Bluetooth.
+2. Keep the phones near each other and near the router.
+3. For echo, keep the Android phone away from you, or use a headset with the iPhone.
+
+## Texts, contacts and files
+
+<a id="latetext"></a>
+
+### Texts reach the iPhone late
+
+The Android phone wakes the iPhone for each text. That needs the link or an internet connection.
+
+1. Do not swipe SimLinkX away in the iPhone's app switcher.
+2. Allow notifications for SimLinkX on the iPhone and keep it online.
+3. On Android set SimLinkX's battery use to Unrestricted.
+4. Opening SimLinkX on the iPhone brings every waiting text at once.
+
+<a id="names"></a>
+
+### Contact names or photos are missing
+
+1. On Android allow Contacts for SimLinkX.
+2. On the iPhone open Settings › Contacts, calls & SMS and tap Sync everything again.
+3. For photos open Settings › Contact photos and allow access to the iPhone's contacts.
+
+<a id="files"></a>
+
+### Photos or files are not transferred
+
+Files travel only over Wi-Fi, never over Bluetooth.
+
+1. Put both phones on the same Wi-Fi, or the iPhone on the Android phone's hotspot.
+2. Allow Local Network for SimLinkX on the iPhone.
+3. On the receiving phone open Photos & files in SimLinkX.
+
+> Guest networks and some public Wi-Fi keep devices apart; the hotspot works there.
+
+## Privacy and support
+
+<a id="private"></a>
+
+### Can SimLinkX read my calls and texts?
+
+No. Call sound, texts and contacts go encrypted and directly between your own devices. Only a locked notice that wakes the iPhone passes through our server, and we cannot open it. There is no account, no advertising and no tracker.
+
+<a id="report"></a>
+
+### My problem is not here. How do I get help?
+
+1. Run the Health check in SimLinkX on the phone with the problem.
+2. Repeat the problem, then send a report at once: iPhone: Settings › Send logs to improve SimLinkX. Android: Settings › Help us improve.
+3. Write in a sentence what you did, what happened and at what time.
+
+> Reports hold no phone numbers, names, message text or keys.
