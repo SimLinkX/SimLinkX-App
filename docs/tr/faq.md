@@ -8,7 +8,7 @@ SimLinkX'te sık görülen sorunlar ve adım adım çözümleri.
 
 <a id="denied"></a>
 
-### SimLinkX'i varsayılan telefon uygulaması yaparken “App was denied access” hatası çıkıyor
+### SimLinkX'i varsayılan telefon uygulaması yaparken “App was denied access” hatası çıkıyor veya SimLinkX gri görünüyor
 
 Yeni Android sürümleri, mağaza yerine web sitesinden yüklenen uygulamalarda bunu engeller. Yalnızca SimLinkX için bir kez izin verebilirsiniz.
 

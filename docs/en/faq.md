@@ -8,7 +8,7 @@ Common problems with SimLinkX and how to fix them, step by step.
 
 <a id="denied"></a>
 
-### “App was denied access” when I make SimLinkX the default phone app
+### “App was denied access”, or SimLinkX is grey, when I make it the default phone app
 
 Newer Android versions block this for apps installed from a website instead of a store. You can allow it once, for SimLinkX only.
 
