@@ -4,9 +4,16 @@
 
 ## English
 
-### 1.0.14
+### 1.0.15
 
-**Steadier calls, clearer help.** Android 1.0.14 is on the site now. The iPhone and Apple Watch side of it comes through TestFlight next; until then 1.0.13 on the iPhone keeps working with it.
+**Ready for days without international internet.** Android 1.0.15 is on the site now. It works with the version you already have on the iPhone, Apple Watch and computer.
+
+- **Updates that still arrive.** When the international internet is cut, the app now downloads its update straight from simlinkx.ir. Before, the download could stay at 0%.
+- **The address that answers.** If simlinkx.app does not answer, the app asks simlinkx.ir first for the next minutes, so checking for updates takes less waiting. Links to our site open on the address that works.
+- **What works without internet?** A new question in the app's help says what keeps working in such a cut, what does not, and how to prepare for it.
+- **The sound part stays running.** On rare occasions the part that carries call sound could stop as a call ended and had to start again. We found the cause and fixed it.
+
+### 1.0.14 (2026-12-31)
 
 - **A dropped call has longer to come back.** If the phones lose each other in a call, the Android phone now waits 20 seconds for the iPhone in place of 12. If it does not return, the call goes on at the Android phone.
 - **Call sound that starts again by itself.** If the call's sound does not start or gets stuck, the Android phone notices it and tries again once. If you still cannot be heard, the call screen tells you.
@@ -122,9 +129,16 @@
 
 <div dir="rtl">
 
-### ‏1.0.14
+### ‏1.0.15
 
-**‏تماس پایدارتر، راهنمای روشن‌تر.** اندروید 1.0.14 همین حالا روی سایت است. نسخهٔ آیفون و اپل واچ بعد از آن از راه TestFlight می‌آید؛ تا آن موقع 1.0.13 روی آیفون با آن کار می‌کند.
+**‏آماده برای روزهای قطع اینترنت بین‌الملل.** اندروید 1.0.15 همین حالا روی سایت است و با همان نسخه‌ای که روی آیفون، اپل واچ و کامپیوتر دارید کار می‌کند.
+
+- **‏آپدیتی که باز هم می‌رسد.** وقتی اینترنت بین‌الملل قطع است، اپ آپدیتش را مستقیم از simlinkx.ir می‌گیرد. قبلاً ممکن بود دانلود روی ۰٪ بماند.
+- **‏همان آدرسی که جواب می‌دهد.** اگر simlinkx.app جواب ندهد، اپ تا چند دقیقه اول سراغ simlinkx.ir می‌رود تا بررسی آپدیت کمتر معطل شود. لینک‌های سایت هم روی همان آدرسی باز می‌شوند که کار می‌کند.
+- **‏بدون اینترنت چه چیزی کار می‌کند؟** یک پرسش تازه در راهنمای اپ می‌گوید در زمان قطع چه چیزی کار می‌کند، چه چیزی نه، و چطور از قبل آماده باشید.
+- **‏بخش صدا روشن می‌ماند.** گاهی خیلی کم پیش می‌آمد که بخش صدای تماس هنگام پایان تماس بسته شود و دوباره راه بیفتد. علتش را پیدا و درست کردیم.
+
+### ‏1.0.14 (2026-12-31)
 
 - **‏فرصت بیشتر برای برگشت تماس.** اگر دو گوشی وسط تماس همدیگر را گم کنند، اندروید به‌جای ۱۲ ثانیه، ۲۰ ثانیه منتظر آیفون می‌ماند. اگر برنگشت، تماس روی خود اندروید ادامه پیدا می‌کند.
 - **‏صدایی که خودش دوباره راه می‌افتد.** اگر صدای تماس شروع نشود یا گیر کند، گوشی اندروید متوجه می‌شود و یک بار دیگر امتحان می‌کند. اگر باز هم صدایتان نرسد، صفحهٔ تماس به شما می‌گوید.
@@ -240,9 +254,16 @@
 
 ## Türkçe
 
-### 1.0.14
+### 1.0.15
 
-**Daha kararlı aramalar, daha açık yardım.** Android 1.0.14 şimdi sitede. iPhone ve Apple Watch sürümü sırada, TestFlight ile gelecek; o zamana kadar iPhone'daki 1.0.13 onunla çalışmaya devam eder.
+**Uluslararası internetin kesildiği günlere hazır.** Android 1.0.15 şimdi sitede. iPhone, Apple Watch ve bilgisayarınızdaki mevcut sürümle çalışır.
+
+- **Yine de gelen güncellemeler.** Uluslararası internet kesildiğinde uygulama güncellemesini doğrudan simlinkx.ir'den indirir. Önceden indirme %0'da kalabiliyordu.
+- **Yanıt veren adres.** simlinkx.app yanıt vermezse uygulama sonraki dakikalarda önce simlinkx.ir'e sorar; böylece güncelleme denetimi daha az bekletir. Site bağlantıları da çalışan adreste açılır.
+- **İnternetsiz ne çalışır?** Uygulamanın yardımındaki yeni soru, böyle bir kesintide neyin çalıştığını, neyin çalışmadığını ve nasıl hazırlanacağınızı anlatır.
+- **Ses bölümü açık kalır.** Arama sesini taşıyan bölüm nadiren arama biterken durup yeniden başlıyordu. Nedenini bulduk ve düzelttik.
+
+### 1.0.14 (2026-12-31)
 
 - **Kopan aramanın dönmek için daha çok zamanı var.** Telefonlar arama sırasında birbirini kaybederse Android telefon iPhone'u artık 12 yerine 20 saniye bekler. Dönmezse arama Android telefonda sürer.
 - **Kendiliğinden yeniden başlayan arama sesi.** Aramanın sesi başlamazsa veya takılırsa Android telefon bunu fark eder ve bir kez daha dener. Sesiniz yine gitmiyorsa arama ekranı size söyler.

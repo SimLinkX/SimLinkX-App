@@ -8,7 +8,7 @@
 
 <a id="download"></a>
 
-<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.14/SimLinkX-1.0.14.apk"><img src="docs/images/buttons/android-fa.svg" width="190" alt="اندروید: دانلود APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-fa.svg" width="190" alt="آیفون: دریافت از TestFlight"></a> <a href="docs/fa/watch.md"><img src="docs/images/buttons/watch-fa.svg" width="190" alt="اپل واچ: همراه نسخهٔ آیفون"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk"><img src="docs/images/buttons/tablet-fa.svg" width="190" alt="تبلت اندرویدی: آزمایشی، APK"></a> <a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-fa.svg" width="190" alt="ویندوز: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.2/SimLinkX-Setup-1.0.2.exe"><img src="docs/images/buttons/exe-fa.svg" width="190" alt="ویندوز EXE: دانلود مستقیم"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/simlinkx_1.0.2_amd64.deb"><img src="docs/images/buttons/linux-deb-fa.svg" width="190" alt="لینوکس DEB: اوبونتو و دبیان"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/simlinkx-1.0.2-1.x86_64.rpm"><img src="docs/images/buttons/linux-rpm-fa.svg" width="190" alt="لینوکس RPM: فدورا"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/SimLinkX-1.0.2-linux-x86_64.tar.gz"><img src="docs/images/buttons/linux-tar-fa.svg" width="190" alt="لینوکس TAR.GZ: دانلود فایل فشرده"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/SHA256SUMS-1.0.2-x86_64.txt"><img src="docs/images/buttons/linux-sums-fa.svg" width="190" alt="SHA-256: بررسی فایل‌ها"></a> <a href="docs/fa/linux.md"><img src="docs/images/buttons/linux-guide-fa.svg" width="190" alt="راهنمای لینوکس: روش نصب"></a></p>
+<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.15/SimLinkX-1.0.15.apk"><img src="docs/images/buttons/android-fa.svg" width="190" alt="اندروید: دانلود APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-fa.svg" width="190" alt="آیفون: دریافت از TestFlight"></a> <a href="docs/fa/watch.md"><img src="docs/images/buttons/watch-fa.svg" width="190" alt="اپل واچ: همراه نسخهٔ آیفون"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk"><img src="docs/images/buttons/tablet-fa.svg" width="190" alt="تبلت اندرویدی: آزمایشی، APK"></a> <a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-fa.svg" width="190" alt="ویندوز: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.2/SimLinkX-Setup-1.0.2.exe"><img src="docs/images/buttons/exe-fa.svg" width="190" alt="ویندوز EXE: دانلود مستقیم"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/simlinkx_1.0.2_amd64.deb"><img src="docs/images/buttons/linux-deb-fa.svg" width="190" alt="لینوکس DEB: اوبونتو و دبیان"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/simlinkx-1.0.2-1.x86_64.rpm"><img src="docs/images/buttons/linux-rpm-fa.svg" width="190" alt="لینوکس RPM: فدورا"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/SimLinkX-1.0.2-linux-x86_64.tar.gz"><img src="docs/images/buttons/linux-tar-fa.svg" width="190" alt="لینوکس TAR.GZ: دانلود فایل فشرده"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/SHA256SUMS-1.0.2-x86_64.txt"><img src="docs/images/buttons/linux-sums-fa.svg" width="190" alt="SHA-256: بررسی فایل‌ها"></a> <a href="docs/fa/linux.md"><img src="docs/images/buttons/linux-guide-fa.svg" width="190" alt="راهنمای لینوکس: روش نصب"></a></p>
 نسخهٔ آزمایشی عمومی. نسخهٔ 1.0.2 روی Ubuntu 24.04 با پردازندهٔ x86-64 نصب شد؛ نسخه‌ای قدیمی‌تر روی 22.04 نصب شده بود. نمایش زندهٔ دوربین MJPEG، جفت‌سازی با دوربین و تماس شبیه‌سازی‌شده با اندروید مجازی انجام شد و کاهش اکو در صدای مجازی اندازه‌گیری شد. دوربین فیزیکی و صدای تماس واقعی هنوز باید تست شوند.
 
 <p align="center"><a href="https://simlinkx.app/fa/"><img src="docs/images/buttons/site-fa.svg" width="150" alt="وب‌سایت: simlinkx.app"></a> <a href="https://simlinkx.ir/"><img src="docs/images/buttons/iran-fa.svg" width="150" alt="داخل ایران: simlinkx.ir"></a> <a href="https://t.me/simlinkx"><img src="docs/images/buttons/telegram-fa.svg" width="150" alt="تلگرام: @simlinkx"></a> <a href="https://www.instagram.com/simlinkx_app/"><img src="docs/images/buttons/instagram-fa.svg" width="150" alt="اینستاگرام: @simlinkx_app"></a></p>
@@ -27,7 +27,7 @@
 
 | روی این دستگاه | برنامه | پیش‌نیاز |
 | --- | --- | --- |
-| **گوشی اندروید دارای سیم‌کارت** | [**دانلود APK**](https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.14/SimLinkX-1.0.14.apk) | اندروید ۸ یا جدیدتر. صدای تماس اندروید ۱۱ به بالا می‌خواهد و به مدل گوشی بستگی دارد؛ همهٔ امکانات از اندروید ۱۲ |
+| **گوشی اندروید دارای سیم‌کارت** | [**دانلود APK**](https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.15/SimLinkX-1.0.15.apk) | اندروید ۸ یا جدیدتر. صدای تماس اندروید ۱۱ به بالا می‌خواهد و به مدل گوشی بستگی دارد؛ همهٔ امکانات از اندروید ۱۲ |
 | **آیفون** | [**دریافت از TestFlight**](https://testflight.apple.com/join/TDsTpPAN) | iOS 16 یا جدیدتر |
 | **اپل واچ** | [**همراه اپ آیفون می‌آید**](docs/fa/watch.md) | watchOS 10 یا جدیدتر، اختیاری |
 | **کامپیوتر ویندوز** | [**دریافت از Microsoft Store**](https://apps.microsoft.com/detail/9P7BGQHMD401) | ویندوز ۱۰ (2004) یا ۱۱، ۶۴ بیتی |
@@ -81,57 +81,33 @@
 
 <a id="new"></a>
 
-## ‏تازه‌های 1.0.14
+## ‏تازه‌های 1.0.15
 
-**‏تماس پایدارتر، راهنمای روشن‌تر**
+**‏آماده برای روزهای قطع اینترنت بین‌الملل**
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/back-fa.svg" alt="بلوتوث دور است و آیفون از راه وای‌فای به گوشی اندروید می‌رسد" width="100%">
-<h3>فرصت بیشتر برای برگشت تماس</h3>
-‏اگر دو گوشی وسط تماس همدیگر را گم کنند، اندروید به‌جای ۱۲ ثانیه، ۲۰ ثانیه منتظر آیفون می‌ماند. اگر برنگشت، تماس روی خود اندروید ادامه پیدا می‌کند.
+<img src="docs/images/film/getand-fa.svg" alt="اپ از simlinkx.app به گوشی اندروید می‌رسد، دانلود و نصب می‌شود" width="100%">
+<h3>آپدیتی که باز هم می‌رسد</h3>
+‏وقتی اینترنت بین‌الملل قطع است، اپ آپدیتش را مستقیم از simlinkx.ir می‌گیرد. قبلاً ممکن بود دانلود روی ۰٪ بماند.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/sound-fa.svg" alt="آیفون دو عدد می‌گوید، طرف مقابل آن‌ها را می‌زند و آیفون رسیدن صدا را تأیید می‌کند" width="100%">
-<h3>صدایی که خودش دوباره راه می‌افتد</h3>
-‏اگر صدای تماس شروع نشود یا گیر کند، گوشی اندروید متوجه می‌شود و یک بار دیگر امتحان می‌کند. اگر باز هم صدایتان نرسد، صفحهٔ تماس به شما می‌گوید.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="docs/images/film/steady-fa.svg" alt="وای‌فای ساکت می‌شود و بلوتوث تماس را ادامه می‌دهد" width="100%">
-<h3>قطعی کمتر وقتی وای‌فای مکث می‌کند</h3>
-‏وقتی وای‌فای لحظه‌ای ساکت می‌شود، صدا تا برگشتنش از بلوتوث هم می‌رود. این بخش به نسخهٔ تازهٔ آیفون هم نیاز دارد و هنوز در حال آزمایش است.
-</td>
-<td width="50%" valign="top">
-<img src="docs/images/film/codes-fa.svg" alt="گرفتن کد ستاره ۱۲۳ مربع منوی اپراتور را روی آیفون باز می‌کند" width="100%">
-<h3>پیگیری پیامک‌های دیررس</h3>
-‏اگر آیفون رسیدن پیامک را تأیید نکند، اندروید دوباره بیدارش می‌کند تا پیامک منتظر باز کردن اپ نماند.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="docs/images/film/readall-fa.svg" alt="پیامکی روی آیفون باز می‌شود و اعلانش از گوشی اندروید پاک می‌شود" width="100%">
-<h3>یادآوری تماس بی‌پاسخ</h3>
-‏روی گوشی اندروید بخواهید ۱۵ دقیقه، یک ساعت یا دیرتر یادآوری کند. اگر خودتان زنگ بزنید، یادآوری خودش پاک می‌شود.
-</td>
-<td width="50%" valign="top">
-<img src="docs/images/film/wkeep-fa.svg" alt="تماسی که با اپل واچ جواب داده شده، زمان و دکمهٔ قرمز قطع را روی ساعت نگه می‌دارد" width="100%">
-<h3>ساعت زودتر از جواب شما باخبر می‌شود</h3>
-‏بعد از جواب دادن، گوشی اندروید دیگر خبر زنگ دیرهنگام به ساعت نمی‌فرستد. بقیهٔ این اصلاح با نسخهٔ تازهٔ آیفون می‌آید.
+<img src="docs/images/film/feedback-fa.svg" alt="ایدهٔ شما فرستاده و دریافت می‌شود" width="100%">
+<h3>همان آدرسی که جواب می‌دهد</h3>
+‏اگر simlinkx.app جواب ندهد، اپ تا چند دقیقه اول سراغ simlinkx.ir می‌رود تا بررسی آپدیت کمتر معطل شود. لینک‌های سایت هم روی همان آدرسی باز می‌شوند که کار می‌کند.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <img src="docs/images/film/health-fa.svg" alt="بررسی سلامت موارد را یکی‌یکی تأیید می‌کند، یکی با یک لمس درست می‌شود و همه‌چیز آماده است" width="100%">
-<h3>راهنما همان‌جا که لازم است</h3>
-‏زیر تنظیمات یک خط کوتاه می‌گوید هر کدام چه می‌کند. پرسش و پاسخ هم داخل خود اپ است، با راه‌حل خطای «App was denied access» هنگام انتخاب برنامهٔ تلفن.
+<h3>بدون اینترنت چه چیزی کار می‌کند؟</h3>
+‏یک پرسش تازه در راهنمای اپ می‌گوید در زمان قطع چه چیزی کار می‌کند، چه چیزی نه، و چطور از قبل آماده باشید.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/feedback-fa.svg" alt="ایدهٔ شما فرستاده و دریافت می‌شود" width="100%">
-<h3>راه‌اندازی‌ای که می‌گوید مشکل کجاست</h3>
-‏پیام‌های روشن‌تر برای وقتی که اشکال‌زدایی بی‌سیم وصل نمی‌شود، VPN مزاحم است یا بلوتوث خاموش است. گزارش مشکل هم حالا چند روز را پوشش می‌دهد.
+<img src="docs/images/film/sound-fa.svg" alt="آیفون دو عدد می‌گوید، طرف مقابل آن‌ها را می‌زند و آیفون رسیدن صدا را تأیید می‌کند" width="100%">
+<h3>بخش صدا روشن می‌ماند</h3>
+‏گاهی خیلی کم پیش می‌آمد که بخش صدای تماس هنگام پایان تماس بسته شود و دوباره راه بیفتد. علتش را پیدا و درست کردیم.
 </td>
 </tr>
 </table>
