@@ -228,6 +228,19 @@ This was a fault in the Windows app 1.0.1.
 
 ## Privacy and support
 
+<a id="cut"></a>
+
+### What works when the international internet is cut?
+
+Calls, voice and texts go straight between your devices over Bluetooth or your Wi-Fi, so they need no internet.
+
+1. Leave Bluetooth on, and both phones on the same Wi-Fi or hotspot, also when it has no internet.
+2. Do not swipe SimLinkX away in the iPhone's app switcher. Without Apple's servers only your Android phone can wake it.
+3. For downloads, this help and problem reports use simlinkx.ir. It is in Iran and works without simlinkx.app.
+4. If an update in the Android app stays at 0%, download the file from simlinkx.ir and install it over the present version.
+
+> If Apple's servers are out of reach, a closed iPhone app does not ring, the Apple Watch may stay silent, and the iPhone app cannot be installed or updated.
+
 <a id="private"></a>
 
 ### Can SimLinkX read my calls and texts?

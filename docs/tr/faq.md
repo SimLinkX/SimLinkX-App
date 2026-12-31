@@ -228,6 +228,19 @@ Bu, Windows uygulaması 1.0.1'deki bir hataydı.
 
 ## Gizlilik ve destek
 
+<a id="cut"></a>
+
+### Uluslararası internet kesilince ne çalışır?
+
+Aramalar, ses ve mesajlar Bluetooth veya Wi-Fi ile doğrudan cihazlarınız arasında gider; internet gerekmez.
+
+1. Bluetooth'u açık, iki telefonu da aynı Wi-Fi veya erişim noktasında tutun; internet olmasa da olur.
+2. SimLinkX'i iPhone'da yukarı kaydırarak kapatmayın. Apple sunucuları olmadan onu yalnızca Android telefonunuz uyandırabilir.
+3. İndirme, bu yardım ve sorun bildirimi için simlinkx.ir'i kullanın. Sunucusu İran'dadır ve simlinkx.app olmadan çalışır.
+4. Android uygulamasında güncelleme %0'da kalırsa dosyayı simlinkx.ir'den indirip mevcut sürümün üzerine kurun.
+
+> Apple sunucularına ulaşılamıyorsa kapalı iPhone uygulaması çalmaz, Apple Watch sessiz kalabilir ve iPhone uygulaması yüklenemez veya güncellenemez.
+
 <a id="private"></a>
 
 ### SimLinkX aramalarımı ve mesajlarımı okuyabilir mi?
