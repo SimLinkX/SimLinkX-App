@@ -6,7 +6,7 @@
 
 <a id="download"></a>
 
-<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-en.svg" width="190" alt="Android: Download APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-en.svg" width="190" alt="iPhone: Get on TestFlight"></a> <a href="docs/en/watch.md"><img src="docs/images/buttons/watch-en.svg" width="190" alt="Apple Watch: Comes with iPhone"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk"><img src="docs/images/buttons/tablet-en.svg" width="190" alt="Android tablet: Beta, APK"></a> <a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-en.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.2/SimLinkX-Setup-1.0.2.exe"><img src="docs/images/buttons/exe-en.svg" width="190" alt="Windows EXE: Direct download"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx_1.0.1_amd64.deb"><img src="docs/images/buttons/linux-deb-en.svg" width="190" alt="Linux DEB: Ubuntu and Debian"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx-1.0.1-1.x86_64.rpm"><img src="docs/images/buttons/linux-rpm-en.svg" width="190" alt="Linux RPM: Fedora"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SimLinkX-1.0.1-linux-x86_64.tar.gz"><img src="docs/images/buttons/linux-tar-en.svg" width="190" alt="Linux TAR.GZ: Archive download"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SHA256SUMS-1.0.1-x86_64.txt"><img src="docs/images/buttons/linux-sums-en.svg" width="190" alt="SHA-256: Verify downloads"></a> <a href="docs/en/linux.md"><img src="docs/images/buttons/linux-guide-en.svg" width="190" alt="Linux guide: Installation"></a></p>
+<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.14/SimLinkX-1.0.14.apk"><img src="docs/images/buttons/android-en.svg" width="190" alt="Android: Download APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-en.svg" width="190" alt="iPhone: Get on TestFlight"></a> <a href="docs/en/watch.md"><img src="docs/images/buttons/watch-en.svg" width="190" alt="Apple Watch: Comes with iPhone"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk"><img src="docs/images/buttons/tablet-en.svg" width="190" alt="Android tablet: Beta, APK"></a> <a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-en.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.2/SimLinkX-Setup-1.0.2.exe"><img src="docs/images/buttons/exe-en.svg" width="190" alt="Windows EXE: Direct download"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx_1.0.1_amd64.deb"><img src="docs/images/buttons/linux-deb-en.svg" width="190" alt="Linux DEB: Ubuntu and Debian"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx-1.0.1-1.x86_64.rpm"><img src="docs/images/buttons/linux-rpm-en.svg" width="190" alt="Linux RPM: Fedora"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SimLinkX-1.0.1-linux-x86_64.tar.gz"><img src="docs/images/buttons/linux-tar-en.svg" width="190" alt="Linux TAR.GZ: Archive download"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SHA256SUMS-1.0.1-x86_64.txt"><img src="docs/images/buttons/linux-sums-en.svg" width="190" alt="SHA-256: Verify downloads"></a> <a href="docs/en/linux.md"><img src="docs/images/buttons/linux-guide-en.svg" width="190" alt="Linux guide: Installation"></a></p>
 Public preview. Version 1.0.1 was installed on Ubuntu 24.04 x86-64; the previous build was installed on 22.04. Camera pairing and simulated calls passed with an Android emulator; virtual echo reduction was measured. Physical camera and live call audio still need testing.
 
 <p align="center"><a href="https://simlinkx.app/"><img src="docs/images/buttons/site-en.svg" width="150" alt="Website: simlinkx.app"></a> <a href="https://simlinkx.ir/?en"><img src="docs/images/buttons/iran-en.svg" width="150" alt="Inside Iran: simlinkx.ir"></a> <a href="https://t.me/simlinkx"><img src="docs/images/buttons/telegram-en.svg" width="150" alt="Telegram: @simlinkx"></a> <a href="https://www.instagram.com/simlinkx_app/"><img src="docs/images/buttons/instagram-en.svg" width="150" alt="Instagram: @simlinkx_app"></a></p>
@@ -21,7 +21,7 @@ Calls and texts of the SIM in your Android phone ring and arrive on your other d
 
 | Install it on | App | Needs |
 | --- | --- | --- |
-| **Android phone with the SIM** | [**Download the APK**](https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk) | Android 8 or later. Call sound needs Android 11 or later and depends on the model; 12 or later has every feature |
+| **Android phone with the SIM** | [**Download the APK**](https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.14/SimLinkX-1.0.14.apk) | Android 8 or later. Call sound needs Android 11 or later and depends on the model; 12 or later has every feature |
 | **iPhone** | [**Get it on TestFlight**](https://testflight.apple.com/join/TDsTpPAN) | iOS 16 or later |
 | **Apple Watch** | [**Comes with the iPhone app**](docs/en/watch.md) | watchOS 10 or later, optional |
 | **Windows computer** | [**Get it from Microsoft Store**](https://apps.microsoft.com/detail/9P7BGQHMD401) | Windows 10 (2004) or 11, 64-bit |
@@ -75,57 +75,57 @@ Tested on emulators with Android 8 and Android 16: pairing, texts, calls with so
 
 <a id="new"></a>
 
-## New in 1.0.13
+## New in 1.0.14
 
-**Our biggest update so far**
+**Steadier calls, clearer help**
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/poster-en.svg" alt="A caller's picture opens to the full screen behind the name and the call buttons" width="100%">
-<h3>A call with a face</h3>
-Choose a photo and a call background for a contact. The picture fills the call screen, and the name and buttons stay clear in front of it.
+<img src="docs/images/film/back-en.svg" alt="Bluetooth is out of range and the iPhone reaches the Android phone over Wi-Fi" width="100%">
+<h3>A dropped call has longer to come back</h3>
+If the phones lose each other in a call, the Android phone now waits 20 seconds for the iPhone in place of 12. If it does not return, the call goes on at the Android phone.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/simoff-en.svg" alt="The second SIM is switched off and on again while the first stays in service" width="100%">
-<h3>Switch one SIM off from the iPhone</h3>
-Take one line out of service for a while and leave the other one on. The app asks first and tells you what will not arrive. This part is still being tested.
+<img src="docs/images/film/sound-en.svg" alt="The iPhone says two numbers, the other person presses them, and the iPhone confirms the voice arrives" width="100%">
+<h3>Call sound that starts again by itself</h3>
+If the call's sound does not start or gets stuck, the Android phone notices it and tries again once. If you still cannot be heard, the call screen tells you.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/people-en.svg" alt="A finger slides over the letters and the contact list jumps along" width="100%">
-<h3>Your iPhone's contact photos</h3>
-With your permission, the photos from the iPhone's Contacts appear in calls, texts, contacts and favourites. One button copies them to the Android phone, and photos already there stay as they are.
+<img src="docs/images/film/steady-en.svg" alt="Wi-Fi goes silent and Bluetooth carries the call on" width="100%">
+<h3>Fewer gaps when Wi-Fi pauses</h3>
+When Wi-Fi goes quiet for a moment, the voice also travels over Bluetooth until it is back. This needs the new version on the iPhone too and is still being tested.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/quick-en.svg" alt="Answer is tapped on the iPhone and the caller's voice arrives right away" width="100%">
-<h3>Your voice goes out at once</h3>
-When the other person answers, your voice no longer waits for a late message between the phones. If Wi-Fi stalls, Bluetooth takes over sooner and stays until the call ends.
+<img src="docs/images/film/codes-en.svg" alt="Dialing *123# opens the carrier's menu on the iPhone" width="100%">
+<h3>Late texts are followed up</h3>
+If the iPhone does not confirm a text, the Android phone wakes it again, so the text does not wait until you open the app.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <img src="docs/images/film/readall-en.svg" alt="A text is opened on the iPhone and its notification leaves the Android phone" width="100%">
-<h3>Seen here, seen there</h3>
-Texts from short service numbers now leave the Android phone's notifications too. A missed call you return from the iPhone goes from the Android phone as well.
+<h3>Remind me about a missed call</h3>
+Ask for a reminder on the Android phone in 15 minutes, an hour or later. It goes away by itself when you call back.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/dial-en.svg" alt="The Android call screen switches between the keypad and recent calls sorted by day" width="100%">
-<h3>A shorter page for each person</h3>
-The last three calls stand on top and the rest have a page of their own. Company, birthday, address, website and note can be edited.
+<img src="docs/images/film/wkeep-en.svg" alt="A call answered on the Apple Watch keeps its time and a red End button on the watch" width="100%">
+<h3>The watch hears about your answer sooner</h3>
+After you answer, the Android phone no longer sends a late ring to the watch. The rest of this fix comes with the new iPhone version.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/island-en.svg" alt="The Dynamic Island opens and shows both SIMs and the Android battery" width="100%">
-<h3>The Dynamic Island comes back</h3>
-Each time you open the app it is shown anew, so it does not run out unnoticed. Its battery no longer turns pale while the phones are connected.
+<img src="docs/images/film/health-en.svg" alt="The health check ticks off each part, one is fixed with a tap, and everything is ready" width="100%">
+<h3>Help where you need it</h3>
+A short line under the settings says what each one does. Questions and answers are inside the app, with the way out of "App was denied access" when you choose the phone app.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/fav-en.svg" alt="Favourites sit on top of Calls as large cards, and one tap calls" width="100%">
-<h3>Small things put right</h3>
-Removing one favourite takes away only that one, with Undo. Hold a typed number to copy it. A new contact is shown as saved only when the Android phone has it.
+<img src="docs/images/film/feedback-en.svg" alt="Your idea is sent and received" width="100%">
+<h3>Setup that tells you what is wrong</h3>
+Clearer messages when Wireless debugging does not connect, when a VPN is in the way and when Bluetooth is off. Problem reports now cover several days.
 </td>
 </tr>
 </table>
@@ -243,6 +243,7 @@ def push(b):
 Every internet address in the SimLinkX apps (Android and iPhone):
 
   https://simlinkx.app/api/push       ring the iPhone and Apple Watch (sealed, see above)
+                                      or wake the iPhone app silently when Bluetooth cannot reach it (empty, from 1.0.14)
   https://simlinkx.app/api/ring       answer, decline and end of a call for the Apple Watch (sealed, while it rings)
   https://simlinkx.app/api/logs       a problem report, only when you tap Send
   https://simlinkx.app/api/feedback   your feedback, only when you tap Send

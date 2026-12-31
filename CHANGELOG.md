@@ -4,9 +4,20 @@
 
 ## English
 
-### 1.0.13
+### 1.0.14
 
-**Our biggest update so far.** Android 1.0.13 is on the site now. On iPhone and Apple Watch it is open to everyone through TestFlight.
+**Steadier calls, clearer help.** Android 1.0.14 is on the site now. The iPhone and Apple Watch side of it comes through TestFlight next; until then 1.0.13 on the iPhone keeps working with it.
+
+- **A dropped call has longer to come back.** If the phones lose each other in a call, the Android phone now waits 20 seconds for the iPhone in place of 12. If it does not return, the call goes on at the Android phone.
+- **Call sound that starts again by itself.** If the call's sound does not start or gets stuck, the Android phone notices it and tries again once. If you still cannot be heard, the call screen tells you.
+- **Fewer gaps when Wi-Fi pauses.** When Wi-Fi goes quiet for a moment, the voice also travels over Bluetooth until it is back. This needs the new version on the iPhone too and is still being tested.
+- **Late texts are followed up.** If the iPhone does not confirm a text, the Android phone wakes it again, so the text does not wait until you open the app.
+- **Remind me about a missed call.** Ask for a reminder on the Android phone in 15 minutes, an hour or later. It goes away by itself when you call back.
+- **The watch hears about your answer sooner.** After you answer, the Android phone no longer sends a late ring to the watch. The rest of this fix comes with the new iPhone version.
+- **Help where you need it.** A short line under the settings says what each one does. Questions and answers are inside the app, with the way out of "App was denied access" when you choose the phone app.
+- **Setup that tells you what is wrong.** Clearer messages when Wireless debugging does not connect, when a VPN is in the way and when Bluetooth is off. Problem reports now cover several days.
+
+### 1.0.13 (2026-12-26)
 
 - **A call with a face.** Choose a photo and a call background for a contact. The picture fills the call screen, and the name and buttons stay clear in front of it.
 - **Switch one SIM off from the iPhone.** Take one line out of service for a while and leave the other one on. The app asks first and tells you what will not arrive. This part is still being tested.
@@ -111,9 +122,20 @@
 
 <div dir="rtl">
 
-### ‏1.0.13
+### ‏1.0.14
 
-**‏بزرگ‌ترین آپدیت SimLinkX تا امروز.** اندروید 1.0.13 همین حالا روی سایت است. نسخهٔ آیفون و اپل واچ هم از راه TestFlight برای همه باز است.
+**‏تماس پایدارتر، راهنمای روشن‌تر.** اندروید 1.0.14 همین حالا روی سایت است. نسخهٔ آیفون و اپل واچ بعد از آن از راه TestFlight می‌آید؛ تا آن موقع 1.0.13 روی آیفون با آن کار می‌کند.
+
+- **‏فرصت بیشتر برای برگشت تماس.** اگر دو گوشی وسط تماس همدیگر را گم کنند، اندروید به‌جای ۱۲ ثانیه، ۲۰ ثانیه منتظر آیفون می‌ماند. اگر برنگشت، تماس روی خود اندروید ادامه پیدا می‌کند.
+- **‏صدایی که خودش دوباره راه می‌افتد.** اگر صدای تماس شروع نشود یا گیر کند، گوشی اندروید متوجه می‌شود و یک بار دیگر امتحان می‌کند. اگر باز هم صدایتان نرسد، صفحهٔ تماس به شما می‌گوید.
+- **‏قطعی کمتر وقتی وای‌فای مکث می‌کند.** وقتی وای‌فای لحظه‌ای ساکت می‌شود، صدا تا برگشتنش از بلوتوث هم می‌رود. این بخش به نسخهٔ تازهٔ آیفون هم نیاز دارد و هنوز در حال آزمایش است.
+- **‏پیگیری پیامک‌های دیررس.** اگر آیفون رسیدن پیامک را تأیید نکند، اندروید دوباره بیدارش می‌کند تا پیامک منتظر باز کردن اپ نماند.
+- **‏یادآوری تماس بی‌پاسخ.** روی گوشی اندروید بخواهید ۱۵ دقیقه، یک ساعت یا دیرتر یادآوری کند. اگر خودتان زنگ بزنید، یادآوری خودش پاک می‌شود.
+- **‏ساعت زودتر از جواب شما باخبر می‌شود.** بعد از جواب دادن، گوشی اندروید دیگر خبر زنگ دیرهنگام به ساعت نمی‌فرستد. بقیهٔ این اصلاح با نسخهٔ تازهٔ آیفون می‌آید.
+- **‏راهنما همان‌جا که لازم است.** زیر تنظیمات یک خط کوتاه می‌گوید هر کدام چه می‌کند. پرسش و پاسخ هم داخل خود اپ است، با راه‌حل خطای «App was denied access» هنگام انتخاب برنامهٔ تلفن.
+- **‏راه‌اندازی‌ای که می‌گوید مشکل کجاست.** پیام‌های روشن‌تر برای وقتی که اشکال‌زدایی بی‌سیم وصل نمی‌شود، VPN مزاحم است یا بلوتوث خاموش است. گزارش مشکل هم حالا چند روز را پوشش می‌دهد.
+
+### ‏1.0.13 (2026-12-26)
 
 - **‏تماس با عکس تمام‌صفحه.** برای هر مخاطب عکس و پس‌زمینهٔ تماس انتخاب کنید. عکس همهٔ صفحهٔ تماس را می‌گیرد و نام و دکمه‌ها جلوی آن خوانا می‌مانند.
 - **‏خاموش کردن یک سیم‌کارت از آیفون.** یک خط را مدتی از سرویس خارج کنید و خط دیگر روشن بماند. اپ اول می‌پرسد و می‌گوید چه چیزی نمی‌رسد. این بخش هنوز در حال آزمایش است.
@@ -218,9 +240,20 @@
 
 ## Türkçe
 
-### 1.0.13
+### 1.0.14
 
-**Bugüne kadarki en büyük güncellememiz.** Android 1.0.13 şimdi sitede. iPhone ve Apple Watch sürümü de TestFlight ile herkese açık.
+**Daha kararlı aramalar, daha açık yardım.** Android 1.0.14 şimdi sitede. iPhone ve Apple Watch sürümü sırada, TestFlight ile gelecek; o zamana kadar iPhone'daki 1.0.13 onunla çalışmaya devam eder.
+
+- **Kopan aramanın dönmek için daha çok zamanı var.** Telefonlar arama sırasında birbirini kaybederse Android telefon iPhone'u artık 12 yerine 20 saniye bekler. Dönmezse arama Android telefonda sürer.
+- **Kendiliğinden yeniden başlayan arama sesi.** Aramanın sesi başlamazsa veya takılırsa Android telefon bunu fark eder ve bir kez daha dener. Sesiniz yine gitmiyorsa arama ekranı size söyler.
+- **Wi-Fi duraksadığında daha az kesinti.** Wi-Fi bir an sustuğunda ses, geri gelene kadar Bluetooth'tan da gider. Bunun için iPhone'da da yeni sürüm gerekir; bu bölüm hâlâ test ediliyor.
+- **Geciken mesajların peşine düşülür.** iPhone bir mesajı onaylamazsa Android telefon onu yeniden uyandırır; mesaj, uygulamayı açmanızı beklemez.
+- **Cevapsız aramayı hatırlat.** Android telefonda 15 dakika, bir saat veya daha sonrası için hatırlatma isteyin. Geri ararsanız hatırlatma kendiliğinden kalkar.
+- **Saat, yanıtınızı daha erken öğrenir.** Siz yanıtladıktan sonra Android telefon saate artık geç kalmış bir çalma göndermez. Bu düzeltmenin kalanı yeni iPhone sürümüyle gelir.
+- **Yardım, tam gereken yerde.** Ayarların altındaki kısa satır her birinin ne yaptığını söyler. Soru ve cevaplar uygulamanın içindedir; telefon uygulamasını seçerken çıkan "App was denied access" hatasının çözümü de oradadır.
+- **Sorunun nerede olduğunu söyleyen kurulum.** Kablosuz hata ayıklama bağlanmadığında, VPN engel olduğunda ve Bluetooth kapalıyken daha açık mesajlar. Sorun raporları artık birkaç günü kapsar.
+
+### 1.0.13 (2026-12-26)
 
 - **Yüzü olan bir arama.** Bir kişi için fotoğraf ve arama arka planı seçin. Resim arama ekranını doldurur, ad ve düğmeler önünde okunaklı kalır.
 - **Bir SIM'i iPhone'dan kapatın.** Bir hattı bir süre kapatın, diğeri açık kalsın. Uygulama önce sorar ve nelerin gelmeyeceğini söyler. Bu bölüm hâlâ test ediliyor.

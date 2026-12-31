@@ -245,6 +245,16 @@
   "tr": "Gerekli"
  },
  {
+  "en": "The iPhone has no sound in this call",
+  "fa": "آیفون در این تماس صدا ندارد",
+  "tr": "iPhone'da bu aramanın sesi yok"
+ },
+ {
+  "en": "Close SimLinkX on the iPhone and open it again, or continue the call on this phone.",
+  "fa": "SimLinkX را در آیفون ببندید و دوباره باز کنید، یا تماس را روی همین گوشی ادامه دهید.",
+  "tr": "iPhone'da SimLinkX'i kapatıp yeniden açın ya da aramaya bu telefonda devam edin."
+ },
+ {
   "en": "No call audio: turn on Wi-Fi on this phone for a moment",
   "fa": "صدای تماس نیست: وای‌فای این گوشی را چند لحظه روشن کنید",
   "tr": "Arama sesi yok: bu telefonda Wi-Fi'ı kısa bir süre açın"
@@ -2008,5 +2018,145 @@
   "en": "SimLinkX on Instagram",
   "fa": "SimLinkX در اینستاگرام",
   "tr": "Instagram'da SimLinkX"
+ },
+ {
+  "en": "Wireless debugging is switched off on this phone, so call audio can't start. Switch it on in Developer options, on Wi-Fi.",
+  "fa": "اشکال‌زدایی بی‌سیم در این گوشی خاموش است و صدای تماس نمی‌تواند شروع شود. روی وای‌فای، آن را در گزینه‌های برنامه‌نویس روشن کنید.",
+  "tr": "Bu telefonda kablosuz hata ayıklama kapalı, bu yüzden arama sesi başlayamıyor. Wi-Fi'dayken Geliştirici seçenekleri'nden açın."
+ },
+ {
+  "en": "SimLinkX is not paired with Wireless debugging on this phone yet. It takes one code, once.",
+  "fa": "SimLinkX هنوز با اشکال‌زدایی بی‌سیم این گوشی جفت نشده است. فقط یک بار و با یک کد انجام می‌شود.",
+  "tr": "SimLinkX bu telefonda henüz kablosuz hata ayıklama ile eşleştirilmedi. Bir kez, tek bir kodla yapılır."
+ },
+ {
+  "en": "A VPN is on, and it can hide this phone's own debugging port. Turn the VPN off for a minute, then try again; you can turn it on again afterwards.",
+  "fa": "وی‌پی‌ان روشن است و می‌تواند جلوی پیدا شدن درگاه اشکال‌زدایی همین گوشی را بگیرد. یک دقیقه خاموشش کنید و دوباره امتحان کنید؛ بعد می‌توانید دوباره روشنش کنید.",
+  "tr": "Bir VPN açık ve bu telefonun kendi hata ayıklama bağlantı noktasını gizleyebilir. VPN'i bir dakikalığına kapatıp yeniden deneyin; sonra tekrar açabilirsiniz."
+ },
+ {
+  "en": "Next step: open SimLinkX here and pair your iPhone.",
+  "fa": "قدم بعدی: SimLinkX را همین‌جا باز کنید و آیفون را جفت کنید.",
+  "tr": "Sonraki adım: burada SimLinkX'i açın ve iPhone'unuzu eşleştirin."
+ },
+ {
+  "en": "Remind me",
+  "fa": "یادآوری کن",
+  "tr": "Bana hatırlat"
+ },
+ {
+  "en": "When should SimLinkX remind you?",
+  "fa": "چه وقت یادآوری کنم؟",
+  "tr": "Ne zaman hatırlatılsın?"
+ },
+ {
+  "en": "In 15 minutes",
+  "fa": "۱۵ دقیقهٔ دیگر",
+  "tr": "15 dakika sonra"
+ },
+ {
+  "en": "In 1 hour",
+  "fa": "۱ ساعت دیگر",
+  "tr": "1 saat sonra"
+ },
+ {
+  "en": "In 3 hours",
+  "fa": "۳ ساعت دیگر",
+  "tr": "3 saat sonra"
+ },
+ {
+  "en": "Tomorrow at 9:00",
+  "fa": "فردا ساعت ۹",
+  "tr": "Yarın 9:00'da"
+ },
+ {
+  "en": "Reminder set. It goes away once you call back.",
+  "fa": "یادآوری تنظیم شد. اگر زودتر تماس بگیرید، خودش پاک می‌شود.",
+  "tr": "Hatırlatıcı kuruldu. Geri aradığınızda kaybolur."
+ },
+ {
+  "en": "Call back",
+  "fa": "یادآوری تماس",
+  "tr": "Geri aramayı unutmayın"
+ },
+ {
+  "en": "Questions and answers",
+  "fa": "پرسش و پاسخ",
+  "tr": "Sorular ve yanıtlar"
+ },
+ {
+  "en": "Common problems and how to fix them",
+  "fa": "مشکلات رایج و راه حل هر کدام",
+  "tr": "Sık görülen sorunlar ve çözümleri"
+ },
+ {
+  "en": "All questions on the website",
+  "fa": "همهٔ پرسش‌ها در سایت",
+  "tr": "Web sitesindeki tüm sorular"
+ },
+ {
+  "en": "On the website",
+  "fa": "دیدن در سایت",
+  "tr": "Web sitesinde"
+ },
+ {
+  "en": "“App was denied access”, or SimLinkX is grey? See the fix",
+  "fa": "خطای «App was denied access» یا خاکستری بودن SimLinkX؟ راه حل",
+  "tr": "“App was denied access” mi, SimLinkX gri mi? Çözümü gör"
+ },
+ {
+  "en": "The app's language, light or dark",
+  "fa": "زبان برنامه، روشن یا تیره",
+  "tr": "Uygulama dili, açık veya koyu"
+ },
+ {
+  "en": "Look for a new version and install it",
+  "fa": "دیدن و نصب نسخهٔ تازه",
+  "tr": "Yeni sürümü ara ve yükle"
+ },
+ {
+  "en": "Call screen, notifications and reading status",
+  "fa": "صفحهٔ تماس، اعلان‌ها و خوانده‌شدن پیامک",
+  "tr": "Arama ekranı, bildirimler ve okundu durumu"
+ },
+ {
+  "en": "How the sound of a call reaches the iPhone and back",
+  "fa": "رفت‌وبرگشت صدای تماس بین این گوشی و آیفون",
+  "tr": "Arama sesinin iPhone'a gidişi ve dönüşü"
+ },
+ {
+  "en": "Add an iPhone or another device, or remove one",
+  "fa": "اضافه یا حذف کردن آیفون و دستگاه‌های دیگر",
+  "tr": "iPhone veya başka cihaz ekleyin ya da kaldırın"
+ },
+ {
+  "en": "Send to the iPhone and receive from it",
+  "fa": "فرستادن به آیفون و گرفتن از آن",
+  "tr": "iPhone'a gönderin, iPhone'dan alın"
+ },
+ {
+  "en": "Let the iPhone use this phone's VPN",
+  "fa": "آیفون از VPN همین گوشی استفاده کند",
+  "tr": "iPhone bu telefonun VPN'ini kullansın"
+ },
+ {
+  "en": "Send a report, a suggestion, or follow our news",
+  "fa": "ارسال گزارش و پیشنهاد، و خبرهای ما",
+  "tr": "Rapor veya öneri gönderin, haberleri izleyin"
+ },
+ {
+  "en": "Shows what is missing and how to fix it",
+  "fa": "نشان می‌دهد چه چیزی کم است و چطور درست می‌شود",
+  "tr": "Eksik olanı ve çözümünü gösterir"
+ },
+ {
+  "en": "Technical state and tests, for support",
+  "fa": "وضعیت فنی و آزمون‌ها، برای پشتیبانی",
+  "tr": "Teknik durum ve testler, destek için"
+ },
+ {
+  "en": "What stays on your phones, and the terms",
+  "fa": "چه چیزی در گوشی‌هایتان می‌ماند، و شرایط استفاده",
+  "tr": "Telefonlarınızda ne kalır ve koşullar"
  }
 ]

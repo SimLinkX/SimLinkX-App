@@ -6,7 +6,7 @@
 
 <a id="download"></a>
 
-<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk"><img src="docs/images/buttons/android-tr.svg" width="190" alt="Android: APK indir"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-tr.svg" width="190" alt="iPhone: TestFlight&#x27;tan al"></a> <a href="docs/tr/watch.md"><img src="docs/images/buttons/watch-tr.svg" width="190" alt="Apple Watch: iPhone ile gelir"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk"><img src="docs/images/buttons/tablet-tr.svg" width="190" alt="Android tablet: Beta, APK"></a> <a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-tr.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.2/SimLinkX-Setup-1.0.2.exe"><img src="docs/images/buttons/exe-tr.svg" width="190" alt="Windows EXE: Doğrudan indirme"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx_1.0.1_amd64.deb"><img src="docs/images/buttons/linux-deb-tr.svg" width="190" alt="Linux DEB: Ubuntu ve Debian"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx-1.0.1-1.x86_64.rpm"><img src="docs/images/buttons/linux-rpm-tr.svg" width="190" alt="Linux RPM: Fedora"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SimLinkX-1.0.1-linux-x86_64.tar.gz"><img src="docs/images/buttons/linux-tar-tr.svg" width="190" alt="Linux TAR.GZ: Arşivi indir"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SHA256SUMS-1.0.1-x86_64.txt"><img src="docs/images/buttons/linux-sums-tr.svg" width="190" alt="SHA-256: Dosyaları doğrula"></a> <a href="docs/tr/linux.md"><img src="docs/images/buttons/linux-guide-tr.svg" width="190" alt="Linux kılavuzu: Kurulum"></a></p>
+<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.14/SimLinkX-1.0.14.apk"><img src="docs/images/buttons/android-tr.svg" width="190" alt="Android: APK indir"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-tr.svg" width="190" alt="iPhone: TestFlight&#x27;tan al"></a> <a href="docs/tr/watch.md"><img src="docs/images/buttons/watch-tr.svg" width="190" alt="Apple Watch: iPhone ile gelir"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk"><img src="docs/images/buttons/tablet-tr.svg" width="190" alt="Android tablet: Beta, APK"></a> <a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-tr.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.2/SimLinkX-Setup-1.0.2.exe"><img src="docs/images/buttons/exe-tr.svg" width="190" alt="Windows EXE: Doğrudan indirme"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx_1.0.1_amd64.deb"><img src="docs/images/buttons/linux-deb-tr.svg" width="190" alt="Linux DEB: Ubuntu ve Debian"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/simlinkx-1.0.1-1.x86_64.rpm"><img src="docs/images/buttons/linux-rpm-tr.svg" width="190" alt="Linux RPM: Fedora"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SimLinkX-1.0.1-linux-x86_64.tar.gz"><img src="docs/images/buttons/linux-tar-tr.svg" width="190" alt="Linux TAR.GZ: Arşivi indir"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.1/SHA256SUMS-1.0.1-x86_64.txt"><img src="docs/images/buttons/linux-sums-tr.svg" width="190" alt="SHA-256: Dosyaları doğrula"></a> <a href="docs/tr/linux.md"><img src="docs/images/buttons/linux-guide-tr.svg" width="190" alt="Linux kılavuzu: Kurulum"></a></p>
 Herkese açık önizleme. 1.0.1 sürümü Ubuntu 24.04 x86-64 üzerinde kuruldu; önceki sürüm 22.04 üzerinde kurulmuştu. Android emülatörüyle kamera eşleştirmesi ve simüle aramalar, sanal sesle yankı azaltma testi yapıldı. Fiziksel kamera ve gerçek arama sesi henüz test edilmedi.
 
 <p align="center"><a href="https://simlinkx.app/tr/"><img src="docs/images/buttons/site-tr.svg" width="150" alt="Web sitesi: simlinkx.app"></a> <a href="https://simlinkx.ir/tr/"><img src="docs/images/buttons/iran-tr.svg" width="150" alt="İran içinde: simlinkx.ir"></a> <a href="https://t.me/simlinkx"><img src="docs/images/buttons/telegram-tr.svg" width="150" alt="Telegram: @simlinkx"></a> <a href="https://www.instagram.com/simlinkx_app/"><img src="docs/images/buttons/instagram-tr.svg" width="150" alt="Instagram: @simlinkx_app"></a></p>
@@ -21,7 +21,7 @@ Android telefonunuzdaki SIM'in aramaları ve mesajları diğer cihazlarınızda 
 
 | Şuna yükleyin | Uygulama | Gereken |
 | --- | --- | --- |
-| **SIM takılı Android telefon** | [**APK'yı indirin**](https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.13/SimLinkX-1.0.13.apk) | Android 8 veya üzeri. Arama sesi Android 11 veya üzeri ister ve modele bağlıdır; tüm özellikler Android 12 ile |
+| **SIM takılı Android telefon** | [**APK'yı indirin**](https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.14/SimLinkX-1.0.14.apk) | Android 8 veya üzeri. Arama sesi Android 11 veya üzeri ister ve modele bağlıdır; tüm özellikler Android 12 ile |
 | **iPhone** | [**TestFlight'tan alın**](https://testflight.apple.com/join/TDsTpPAN) | iOS 16 veya üzeri |
 | **Apple Watch** | [**iPhone uygulamasıyla gelir**](docs/tr/watch.md) | watchOS 10 veya üzeri, isteğe bağlı |
 | **Windows bilgisayar** | [**Microsoft Store'dan edinin**](https://apps.microsoft.com/detail/9P7BGQHMD401) | Windows 10 (2004) veya 11, 64 bit |
@@ -75,57 +75,57 @@ Android 8 ve Android 16 emülatörlerinde test edildi: eşleştirme, mesajlar, i
 
 <a id="new"></a>
 
-## Yeni: 1.0.13
+## Yeni: 1.0.14
 
-**Bugüne kadarki en büyük güncellememiz**
+**Daha kararlı aramalar, daha açık yardım**
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/poster-tr.svg" alt="Arayanın fotoğrafı, adın ve arama düğmelerinin arkasında tam ekran olur" width="100%">
-<h3>Yüzü olan bir arama</h3>
-Bir kişi için fotoğraf ve arama arka planı seçin. Resim arama ekranını doldurur, ad ve düğmeler önünde okunaklı kalır.
+<img src="docs/images/film/back-tr.svg" alt="Bluetooth menzil dışında, iPhone Android telefona Wi-Fi üzerinden ulaşır" width="100%">
+<h3>Kopan aramanın dönmek için daha çok zamanı var</h3>
+Telefonlar arama sırasında birbirini kaybederse Android telefon iPhone'u artık 12 yerine 20 saniye bekler. Dönmezse arama Android telefonda sürer.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/simoff-tr.svg" alt="İkinci SIM kapatılıp yeniden açılır, birincisi hizmette kalır" width="100%">
-<h3>Bir SIM'i iPhone'dan kapatın</h3>
-Bir hattı bir süre kapatın, diğeri açık kalsın. Uygulama önce sorar ve nelerin gelmeyeceğini söyler. Bu bölüm hâlâ test ediliyor.
+<img src="docs/images/film/sound-tr.svg" alt="iPhone iki sayı söyler, karşıdaki tuşlar ve iPhone sesin ulaştığını onaylar" width="100%">
+<h3>Kendiliğinden yeniden başlayan arama sesi</h3>
+Aramanın sesi başlamazsa veya takılırsa Android telefon bunu fark eder ve bir kez daha dener. Sesiniz yine gitmiyorsa arama ekranı size söyler.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/people-tr.svg" alt="Parmak harflerin üzerinde kayar, kişi listesi de onunla atlar" width="100%">
-<h3>iPhone'unuzdaki kişi fotoğrafları</h3>
-İzninizle iPhone Kişiler'deki fotoğraflar aramalarda, mesajlarda, kişilerde ve favorilerde görünür. Tek düğme bunları Android telefona kopyalar; oradaki fotoğraflar olduğu gibi kalır.
+<img src="docs/images/film/steady-tr.svg" alt="Wi-Fi sessizleşir, aramayı Bluetooth sürdürür" width="100%">
+<h3>Wi-Fi duraksadığında daha az kesinti</h3>
+Wi-Fi bir an sustuğunda ses, geri gelene kadar Bluetooth'tan da gider. Bunun için iPhone'da da yeni sürüm gerekir; bu bölüm hâlâ test ediliyor.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/quick-tr.svg" alt="iPhone'da Yanıtla'ya dokunulur ve arayanın sesi hemen gelir" width="100%">
-<h3>Sesiniz hemen gider</h3>
-Karşı taraf yanıtladığında sesiniz artık telefonlar arasındaki geç bir mesajı beklemez. Wi-Fi takılırsa Bluetooth daha erken devralır ve arama bitene kadar kalır.
+<img src="docs/images/film/codes-tr.svg" alt="*123# aramak operatör menüsünü iPhone'da açar" width="100%">
+<h3>Geciken mesajların peşine düşülür</h3>
+iPhone bir mesajı onaylamazsa Android telefon onu yeniden uyandırır; mesaj, uygulamayı açmanızı beklemez.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <img src="docs/images/film/readall-tr.svg" alt="Mesaj iPhone'da açılır, bildirimi Android telefondan kalkar" width="100%">
-<h3>Burada görüldü, orada da</h3>
-Kısa servis numaralarından gelen mesajların bildirimi artık Android telefondan da gider. iPhone'dan geri aradığınız cevapsız arama Android'den de kalkar.
+<h3>Cevapsız aramayı hatırlat</h3>
+Android telefonda 15 dakika, bir saat veya daha sonrası için hatırlatma isteyin. Geri ararsanız hatırlatma kendiliğinden kalkar.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/dial-tr.svg" alt="Android arama ekranı tuş takımı ile güne göre sıralı son aramalar arasında geçiş yapar" width="100%">
-<h3>Her kişi için daha kısa sayfa</h3>
-Son üç arama üstte, diğerleri kendi sayfasında. Şirket, doğum günü, adres, web sitesi ve not düzenlenebilir.
+<img src="docs/images/film/wkeep-tr.svg" alt="Apple Watch'ta yanıtlanan arama, süreyi ve kırmızı Bitir düğmesini saatte tutar" width="100%">
+<h3>Saat, yanıtınızı daha erken öğrenir</h3>
+Siz yanıtladıktan sonra Android telefon saate artık geç kalmış bir çalma göndermez. Bu düzeltmenin kalanı yeni iPhone sürümüyle gelir.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/island-tr.svg" alt="Dynamic Island açılır, iki SIM'i ve Android pilini gösterir" width="100%">
-<h3>Dynamic Island geri gelir</h3>
-Uygulamayı her açtığınızda yeniden gösterilir, fark edilmeden sona ermez. Telefonlar bağlıyken pili artık solmaz.
+<img src="docs/images/film/health-tr.svg" alt="Sağlık kontrolü her maddeyi onaylar, biri tek dokunuşla düzelir ve her şey hazırdır" width="100%">
+<h3>Yardım, tam gereken yerde</h3>
+Ayarların altındaki kısa satır her birinin ne yaptığını söyler. Soru ve cevaplar uygulamanın içindedir; telefon uygulamasını seçerken çıkan "App was denied access" hatasının çözümü de oradadır.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/fav-tr.svg" alt="Favoriler Aramalar'ın üstünde büyük kartlar halinde durur, tek dokunuş arar" width="100%">
-<h3>Düzeltilen küçük şeyler</h3>
-Bir favoriyi kaldırmak yalnızca onu kaldırır, geri alınabilir. Yazılan numarayı kopyalamak için basılı tutun. Yeni kişi, ancak Android telefonda gerçekten varsa kaydedildi olarak görünür.
+<img src="docs/images/film/feedback-tr.svg" alt="Fikriniz gönderilir ve alınır" width="100%">
+<h3>Sorunun nerede olduğunu söyleyen kurulum</h3>
+Kablosuz hata ayıklama bağlanmadığında, VPN engel olduğunda ve Bluetooth kapalıyken daha açık mesajlar. Sorun raporları artık birkaç günü kapsar.
 </td>
 </tr>
 </table>
@@ -243,6 +243,7 @@ def push(b):
 Every internet address in the SimLinkX apps (Android and iPhone):
 
   https://simlinkx.app/api/push       ring the iPhone and Apple Watch (sealed, see above)
+                                      or wake the iPhone app silently when Bluetooth cannot reach it (empty, from 1.0.14)
   https://simlinkx.app/api/ring       answer, decline and end of a call for the Apple Watch (sealed, while it rings)
   https://simlinkx.app/api/logs       a problem report, only when you tap Send
   https://simlinkx.app/api/feedback   your feedback, only when you tap Send
