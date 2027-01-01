@@ -83,12 +83,12 @@ Tested on emulators with Android 8 and Android 16: pairing, texts, calls with so
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/codes-en.svg" alt="Dialing *123# opens the carrier's menu on the iPhone" width="100%">
+<img src="docs/images/film/readall-en.svg" alt="A text is opened on the iPhone and its notification leaves the Android phone" width="100%">
 <h3>A computer no longer keeps the iPhone asleep</h3>
 With only a computer or tablet linked, the Android phone did not wake a sleeping iPhone for a new text. Now it does, whatever else is linked.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/island-en.svg" alt="The Dynamic Island opens and shows both SIMs and the Android battery" width="100%">
+<img src="docs/images/film/back-en.svg" alt="Bluetooth is out of range and the iPhone reaches the Android phone over Wi-Fi" width="100%">
 <h3>Bluetooth that gets stuck</h3>
 If Bluetooth to the iPhone stops moving while a call is ringing, the Android phone ends that connection after a few seconds so that the iPhone can connect again.
 </td>

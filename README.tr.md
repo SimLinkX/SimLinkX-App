@@ -83,12 +83,12 @@ Android 8 ve Android 16 emülatörlerinde test edildi: eşleştirme, mesajlar, i
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/codes-tr.svg" alt="*123# aramak operatör menüsünü iPhone'da açar" width="100%">
+<img src="docs/images/film/readall-tr.svg" alt="Mesaj iPhone'da açılır, bildirimi Android telefondan kalkar" width="100%">
 <h3>Bilgisayar artık iPhone'u uykuda tutmuyor</h3>
 Yalnızca bir bilgisayar veya tablet bağlıyken Android telefon, uyuyan iPhone'u yeni mesaj için uyandırmıyordu. Artık başka ne bağlı olursa olsun uyandırıyor.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/island-tr.svg" alt="Dynamic Island açılır, iki SIM'i ve Android pilini gösterir" width="100%">
+<img src="docs/images/film/back-tr.svg" alt="Bluetooth menzil dışında, iPhone Android telefona Wi-Fi üzerinden ulaşır" width="100%">
 <h3>Bluetooth takıldığında</h3>
 Telefon çalarken iPhone'a giden Bluetooth durursa Android telefon birkaç saniye sonra o bağlantıyı kapatır; böylece iPhone yeniden bağlanabilir.
 </td>
