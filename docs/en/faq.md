@@ -136,6 +136,17 @@ No. The phones talk directly to each other over Bluetooth, a shared Wi-Fi or the
 
 > You can always continue the call on the Android phone itself.
 
+<a id="soundstays"></a>
+
+### The app says call sound stays on this phone. Why?
+
+Some phones, mostly with Android 11 or 12, do not allow an app to take the sound of a phone call. SimLinkX tries every way it knows first. If all are refused, it gives the call back to the Android phone, so that you do not lose the conversation.
+
+1. Answer and talk on the Android phone. Ringing, texts, contacts and the call list still work on the iPhone.
+2. If the maker offers a software update for the phone, install it. SimLinkX tries again after an update.
+
+> Send us the phone's log from Settings › Help us improve. It shows which way was refused.
+
 <a id="oneway"></a>
 
 ### I hear the other side, but they do not hear me

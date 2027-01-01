@@ -6,7 +6,7 @@
 
 <a id="download"></a>
 
-<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.15/SimLinkX-1.0.15.apk"><img src="docs/images/buttons/android-en.svg" width="190" alt="Android: Download APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-en.svg" width="190" alt="iPhone: Get on TestFlight"></a> <a href="docs/en/watch.md"><img src="docs/images/buttons/watch-en.svg" width="190" alt="Apple Watch: Comes with iPhone"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk"><img src="docs/images/buttons/tablet-en.svg" width="190" alt="Android tablet: Beta, APK"></a> <a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-en.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.2/SimLinkX-Setup-1.0.2.exe"><img src="docs/images/buttons/exe-en.svg" width="190" alt="Windows EXE: Direct download"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/mac-1.0.0/SimLinkX-1.0.0-mac-Apple-silicon.dmg"><img src="docs/images/buttons/mac-en.svg" width="190" alt="Mac: Beta, DMG"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/simlinkx_1.0.2_amd64.deb"><img src="docs/images/buttons/linux-deb-en.svg" width="190" alt="Linux DEB: Ubuntu and Debian"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/simlinkx-1.0.2-1.x86_64.rpm"><img src="docs/images/buttons/linux-rpm-en.svg" width="190" alt="Linux RPM: Fedora"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/SimLinkX-1.0.2-linux-x86_64.tar.gz"><img src="docs/images/buttons/linux-tar-en.svg" width="190" alt="Linux TAR.GZ: Archive download"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/SHA256SUMS-1.0.2-x86_64.txt"><img src="docs/images/buttons/linux-sums-en.svg" width="190" alt="SHA-256: Verify downloads"></a> <a href="docs/en/linux.md"><img src="docs/images/buttons/linux-guide-en.svg" width="190" alt="Linux guide: Installation"></a></p>
+<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.16/SimLinkX-1.0.16.apk"><img src="docs/images/buttons/android-en.svg" width="190" alt="Android: Download APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-en.svg" width="190" alt="iPhone: Get on TestFlight"></a> <a href="docs/en/watch.md"><img src="docs/images/buttons/watch-en.svg" width="190" alt="Apple Watch: Comes with iPhone"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk"><img src="docs/images/buttons/tablet-en.svg" width="190" alt="Android tablet: Beta, APK"></a> <a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-en.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.2/SimLinkX-Setup-1.0.2.exe"><img src="docs/images/buttons/exe-en.svg" width="190" alt="Windows EXE: Direct download"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/mac-1.0.0/SimLinkX-1.0.0-mac-Apple-silicon.dmg"><img src="docs/images/buttons/mac-en.svg" width="190" alt="Mac: Beta, DMG"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/simlinkx_1.0.2_amd64.deb"><img src="docs/images/buttons/linux-deb-en.svg" width="190" alt="Linux DEB: Ubuntu and Debian"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/simlinkx-1.0.2-1.x86_64.rpm"><img src="docs/images/buttons/linux-rpm-en.svg" width="190" alt="Linux RPM: Fedora"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/SimLinkX-1.0.2-linux-x86_64.tar.gz"><img src="docs/images/buttons/linux-tar-en.svg" width="190" alt="Linux TAR.GZ: Archive download"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/SHA256SUMS-1.0.2-x86_64.txt"><img src="docs/images/buttons/linux-sums-en.svg" width="190" alt="SHA-256: Verify downloads"></a> <a href="docs/en/linux.md"><img src="docs/images/buttons/linux-guide-en.svg" width="190" alt="Linux guide: Installation"></a></p>
 Public preview. Version 1.0.2 was installed on Ubuntu 24.04 x86-64; an earlier build was installed on 22.04. MJPEG camera preview, camera pairing and simulated calls passed with an Android emulator; virtual echo reduction was measured. Physical camera and live call audio still need testing.
 
 <p align="center"><a href="https://simlinkx.app/"><img src="docs/images/buttons/site-en.svg" width="150" alt="Website: simlinkx.app"></a> <a href="https://simlinkx.ir/?en"><img src="docs/images/buttons/iran-en.svg" width="150" alt="Inside Iran: simlinkx.ir"></a> <a href="https://t.me/simlinkx"><img src="docs/images/buttons/telegram-en.svg" width="150" alt="Telegram: @simlinkx"></a> <a href="https://www.instagram.com/simlinkx_app/"><img src="docs/images/buttons/instagram-en.svg" width="150" alt="Instagram: @simlinkx_app"></a></p>
@@ -21,7 +21,7 @@ Calls and texts of the SIM in your Android phone ring and arrive on your other d
 
 | Install it on | App | Needs |
 | --- | --- | --- |
-| **Android phone with the SIM** | [**Download the APK**](https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.15/SimLinkX-1.0.15.apk) | Android 8 or later. Call sound needs Android 11 or later and depends on the model; 12 or later has every feature |
+| **Android phone with the SIM** | [**Download the APK**](https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.16/SimLinkX-1.0.16.apk) | Android 8 or later. Call sound needs Android 11 or later and depends on the model; 12 or later has every feature |
 | **iPhone** | [**Get it on TestFlight**](https://testflight.apple.com/join/TDsTpPAN) | iOS 16 or later |
 | **Apple Watch** | [**Comes with the iPhone app**](docs/en/watch.md) | watchOS 10 or later, optional |
 | **Windows computer** | [**Get it from Microsoft Store**](https://apps.microsoft.com/detail/9P7BGQHMD401) | Windows 10 (2004) or 11, 64-bit |
@@ -76,33 +76,33 @@ Tested on emulators with Android 8 and Android 16: pairing, texts, calls with so
 
 <a id="new"></a>
 
-## New in 1.0.15
+## New in 1.0.16
 
-**Ready for days without international internet**
+**The iPhone wakes up when it should**
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/getand-en.svg" alt="The app leaves simlinkx.app, downloads to the Android phone and is installed" width="100%">
-<h3>Updates that still arrive</h3>
-When the international internet is cut, the app now downloads its update straight from simlinkx.ir. Before, the download could stay at 0%.
+<img src="docs/images/film/codes-en.svg" alt="Dialing *123# opens the carrier's menu on the iPhone" width="100%">
+<h3>A computer no longer keeps the iPhone asleep</h3>
+With only a computer or tablet linked, the Android phone did not wake a sleeping iPhone for a new text. Now it does, whatever else is linked.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/feedback-en.svg" alt="Your idea is sent and received" width="100%">
-<h3>The address that answers</h3>
-If simlinkx.app does not answer, the app asks simlinkx.ir first for the next minutes, so checking for updates takes less waiting. Links to our site open on the address that works.
+<img src="docs/images/film/island-en.svg" alt="The Dynamic Island opens and shows both SIMs and the Android battery" width="100%">
+<h3>Bluetooth that gets stuck</h3>
+If Bluetooth to the iPhone stops moving while a call is ringing, the Android phone ends that connection after a few seconds so that the iPhone can connect again.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/health-en.svg" alt="The health check ticks off each part, one is fixed with a tap, and everything is ready" width="100%">
-<h3>What works without internet?</h3>
-A new question in the app's help says what keeps working in such a cut, what does not, and how to prepare for it.
+<img src="docs/images/film/sound-en.svg" alt="The iPhone says two numbers, the other person presses them, and the iPhone confirms the voice arrives" width="100%">
+<h3>One more try for call sound</h3>
+On Android 11 and 12, if the phone refuses to hand over a call's sound, the app now tries again in other formats. We cannot promise it helps on every phone.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/sound-en.svg" alt="The iPhone says two numbers, the other person presses them, and the iPhone confirms the voice arrives" width="100%">
-<h3>The sound part stays running</h3>
-On rare occasions the part that carries call sound could stop as a call ended and had to start again. We found the cause and fixed it.
+<img src="docs/images/film/health-en.svg" alt="The health check ticks off each part, one is fixed with a tap, and everything is ready" width="100%">
+<h3>A clear word when the phone refuses</h3>
+If call sound cannot leave the Android phone, the app says so and explains what still works on the iPhone.
 </td>
 </tr>
 </table>

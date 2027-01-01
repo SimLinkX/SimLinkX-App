@@ -136,6 +136,17 @@ Hayır. Telefonlar Bluetooth, ortak Wi-Fi veya Android'in hotspot'u üzerinden d
 
 > Aramayı her zaman Android telefonda sürdürebilirsiniz.
 
+<a id="soundstays"></a>
+
+### Uygulama arama sesinin bu telefonda kaldığını söylüyor. Neden?
+
+Çoğu Android 11 veya 12 kullanan bazı telefonlar, hiçbir uygulamanın arama sesini almasına izin vermez. SimLinkX önce bildiği bütün yolları dener. Hepsi reddedilirse konuşmayı kaybetmemeniz için aramayı Android telefona geri verir.
+
+1. Android telefondan yanıtlayın ve konuşun. Çalma, mesajlar, kişiler ve arama listesi iPhone'da çalışmaya devam eder.
+2. Üretici telefon için yazılım güncellemesi sunuyorsa yükleyin. SimLinkX güncellemeden sonra yeniden dener.
+
+> Telefonun günlüğünü Ayarlar › Geliştirmemize yardım edin bölümünden bize gönderin. Hangi yolun reddedildiği orada görünür.
+
 <a id="oneway"></a>
 
 ### Karşı tarafı duyuyorum ama o beni duymuyor

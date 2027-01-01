@@ -255,6 +255,16 @@
   "tr": "iPhone'da SimLinkX'i kapatıp yeniden açın ya da aramaya bu telefonda devam edin."
  },
  {
+  "en": "Call sound stays on this phone",
+  "fa": "صدای تماس روی همین گوشی می‌ماند",
+  "tr": "Arama sesi bu telefonda kalıyor"
+ },
+ {
+  "en": "This phone does not allow SimLinkX to pass on a call's sound. Talk on this phone. Ringing and texts still reach the iPhone.",
+  "fa": "این گوشی به SimLinkX اجازه نمی‌دهد صدای تماس را منتقل کند. با همین گوشی صحبت کنید. زنگ و پیامک همچنان به آیفون می‌رسد.",
+  "tr": "Bu telefon, SimLinkX'in arama sesini aktarmasına izin vermiyor. Bu telefonda konuşun. Çalma ve mesajlar iPhone'a gelmeye devam eder."
+ },
+ {
   "en": "No call audio: turn on Wi-Fi on this phone for a moment",
   "fa": "صدای تماس نیست: وای‌فای این گوشی را چند لحظه روشن کنید",
   "tr": "Arama sesi yok: bu telefonda Wi-Fi'ı kısa bir süre açın"

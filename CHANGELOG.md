@@ -4,9 +4,16 @@
 
 ## English
 
-### 1.0.15
+### 1.0.16
 
-**Ready for days without international internet.** Android 1.0.15 is on the site now. It works with the version you already have on the iPhone, Apple Watch and computer.
+**The iPhone wakes up when it should.** Android 1.0.16 is on the site now. It works with the version you already have on the iPhone, Apple Watch and computer.
+
+- **A computer no longer keeps the iPhone asleep.** With only a computer or tablet linked, the Android phone did not wake a sleeping iPhone for a new text. Now it does, whatever else is linked.
+- **Bluetooth that gets stuck.** If Bluetooth to the iPhone stops moving while a call is ringing, the Android phone ends that connection after a few seconds so that the iPhone can connect again.
+- **One more try for call sound.** On Android 11 and 12, if the phone refuses to hand over a call's sound, the app now tries again in other formats. We cannot promise it helps on every phone.
+- **A clear word when the phone refuses.** If call sound cannot leave the Android phone, the app says so and explains what still works on the iPhone.
+
+### 1.0.15 (2027-01-01)
 
 - **Updates that still arrive.** When the international internet is cut, the app now downloads its update straight from simlinkx.ir. Before, the download could stay at 0%.
 - **The address that answers.** If simlinkx.app does not answer, the app asks simlinkx.ir first for the next minutes, so checking for updates takes less waiting. Links to our site open on the address that works.
@@ -129,9 +136,16 @@
 
 <div dir="rtl">
 
-### ‏1.0.15
+### ‏1.0.16
 
-**‏آماده برای روزهای قطع اینترنت بین‌الملل.** اندروید 1.0.15 همین حالا روی سایت است و با همان نسخه‌ای که روی آیفون، اپل واچ و کامپیوتر دارید کار می‌کند.
+**‏آیفون همان وقتی که باید بیدار می‌شود.** اندروید 1.0.16 همین حالا روی سایت است و با همان نسخه‌ای که روی آیفون، اپل واچ و کامپیوتر دارید کار می‌کند.
+
+- **‏کامپیوتر دیگر آیفون را خواب نگه نمی‌دارد.** وقتی فقط کامپیوتر یا تبلت وصل بود، اندروید آیفونِ خوابیده را برای پیامک تازه بیدار نمی‌کرد. حالا هر دستگاه دیگری هم وصل باشد، بیدارش می‌کند.
+- **‏وقتی بلوتوث گیر می‌کند.** اگر هنگام زنگ خوردن، بلوتوث آیفون از حرکت بایستد، اندروید بعد از چند ثانیه آن اتصال را می‌بندد تا آیفون دوباره وصل شود.
+- **‏یک تلاش دیگر برای صدای تماس.** در اندروید ۱۱ و ۱۲، اگر گوشی صدای تماس را ندهد، اپ حالا با قالب‌های دیگر هم امتحان می‌کند. قول نمی‌دهیم روی همهٔ گوشی‌ها جواب بدهد.
+- **‏پیام روشن وقتی گوشی اجازه نمی‌دهد.** اگر صدای تماس نتواند از گوشی اندروید بیرون بیاید، اپ این را می‌گوید و توضیح می‌دهد چه چیزهایی همچنان روی آیفون کار می‌کند.
+
+### ‏1.0.15 (2027-01-01)
 
 - **‏آپدیتی که باز هم می‌رسد.** وقتی اینترنت بین‌الملل قطع است، اپ آپدیتش را مستقیم از simlinkx.ir می‌گیرد. قبلاً ممکن بود دانلود روی ۰٪ بماند.
 - **‏همان آدرسی که جواب می‌دهد.** اگر simlinkx.app جواب ندهد، اپ تا چند دقیقه اول سراغ simlinkx.ir می‌رود تا بررسی آپدیت کمتر معطل شود. لینک‌های سایت هم روی همان آدرسی باز می‌شوند که کار می‌کند.
@@ -254,9 +268,16 @@
 
 ## Türkçe
 
-### 1.0.15
+### 1.0.16
 
-**Uluslararası internetin kesildiği günlere hazır.** Android 1.0.15 şimdi sitede. iPhone, Apple Watch ve bilgisayarınızdaki mevcut sürümle çalışır.
+**iPhone gerektiği anda uyanır.** Android 1.0.16 şimdi sitede. iPhone, Apple Watch ve bilgisayarınızdaki mevcut sürümle çalışır.
+
+- **Bilgisayar artık iPhone'u uykuda tutmuyor.** Yalnızca bir bilgisayar veya tablet bağlıyken Android telefon, uyuyan iPhone'u yeni mesaj için uyandırmıyordu. Artık başka ne bağlı olursa olsun uyandırıyor.
+- **Bluetooth takıldığında.** Telefon çalarken iPhone'a giden Bluetooth durursa Android telefon birkaç saniye sonra o bağlantıyı kapatır; böylece iPhone yeniden bağlanabilir.
+- **Arama sesi için bir deneme daha.** Android 11 ve 12'de telefon arama sesini vermezse uygulama artık başka biçimlerle de dener. Her telefonda işe yarayacağına söz veremeyiz.
+- **Telefon izin vermediğinde açık bir mesaj.** Arama sesi Android telefondan çıkamıyorsa uygulama bunu söyler ve iPhone'da nelerin çalışmaya devam ettiğini anlatır.
+
+### 1.0.15 (2027-01-01)
 
 - **Yine de gelen güncellemeler.** Uluslararası internet kesildiğinde uygulama güncellemesini doğrudan simlinkx.ir'den indirir. Önceden indirme %0'da kalabiliyordu.
 - **Yanıt veren adres.** simlinkx.app yanıt vermezse uygulama sonraki dakikalarda önce simlinkx.ir'e sorar; böylece güncelleme denetimi daha az bekletir. Site bağlantıları da çalışan adreste açılır.
