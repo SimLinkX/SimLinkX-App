@@ -226,6 +226,32 @@ Bu, Windows uygulaması 1.0.1'deki bir hataydı.
 
 > Telefon ve bilgisayar aynı Wi-Fi'de olsun; birbirini bulamazlarsa VPN'i kapatın.
 
+## Mac
+
+<a id="macwhich"></a>
+
+### SimLinkX hangi Mac’lerde çalışır?
+
+Apple silicon işlemcili (M1 veya üzeri) ve macOS 13 veya üzeri Mac’lerde. Intel Mac’ler henüz desteklenmiyor.
+
+1. Apple menüsünden Bu Mac Hakkında’yı açın.
+2. Çip satırında Apple M1 veya üzeri yazmalı, macOS 13 veya üzeri olmalı.
+
+> Mac uygulaması betadır. Eşleştirme, aramalar, mesajlar ve bildirimler Mac’te henüz gerçek bir telefonla denenmedi.
+
+<a id="macfind"></a>
+
+### Mac telefonumu bulmuyor veya kimse beni duymuyor
+
+macOS yerel ağ ve mikrofon iznini bir kez sorar. İzin vermediyseniz uygulama bunları kullanamaz.
+
+1. Sistem Ayarları › Gizlilik ve Güvenlik’i açın.
+2. Mikrofon bölümünde, varsa (macOS 15 veya üzeri) Yerel Ağ bölümünde de SimLinkX’i açın.
+3. SimLinkX’ten ⌘Q ile çıkıp yeniden açın.
+4. Mac ile telefonu aynı Wi-Fi’de veya telefonun erişim noktasında tutun, VPN’i bir süreliğine kapatın.
+
+> Kodu taramak için SimLinkX Kamera bölümünde de açık olmalı. Kodun ekran görüntüsünü de yapıştırabilirsiniz.
+
 ## Gizlilik ve destek
 
 <a id="cut"></a>

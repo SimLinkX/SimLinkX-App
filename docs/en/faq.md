@@ -226,6 +226,32 @@ This was a fault in the Windows app 1.0.1.
 
 > Keep the phone and the computer on one Wi-Fi and turn off a VPN if they do not find each other.
 
+## Mac
+
+<a id="macwhich"></a>
+
+### Which Macs can run SimLinkX?
+
+Macs with Apple silicon (M1 or later) and macOS 13 or later. Intel Macs are not supported yet.
+
+1. Open the Apple menu and choose About This Mac.
+2. Chip must say Apple M1 or later, and macOS must be 13 or later.
+
+> The Mac app is a beta. Pairing, calls, texts and notifications have not been tried with a real phone on a Mac yet.
+
+<a id="macfind"></a>
+
+### The Mac does not find my phone, or nobody hears me
+
+macOS asks for the local network and the microphone once. If you chose Don't Allow, the app cannot use them.
+
+1. Open System Settings › Privacy & Security.
+2. Turn on SimLinkX under Microphone, and under Local Network if that page is there (macOS 15 or later).
+3. Quit SimLinkX with ⌘Q and open it again.
+4. Keep the Mac and the phone on one Wi-Fi or on the phone's hotspot, and turn off a VPN for a moment.
+
+> For scanning the code, SimLinkX must be on under Camera too. You can also paste a screenshot of the code.
+
 ## Privacy and support
 
 <a id="cut"></a>
