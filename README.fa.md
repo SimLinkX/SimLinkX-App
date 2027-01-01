@@ -8,8 +8,8 @@
 
 <a id="download"></a>
 
-<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.16/SimLinkX-1.0.16.apk"><img src="docs/images/buttons/android-fa.svg" width="190" alt="اندروید: دانلود APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-fa.svg" width="190" alt="آیفون: دریافت از TestFlight"></a> <a href="docs/fa/watch.md"><img src="docs/images/buttons/watch-fa.svg" width="190" alt="اپل واچ: همراه نسخهٔ آیفون"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk"><img src="docs/images/buttons/tablet-fa.svg" width="190" alt="تبلت اندرویدی: آزمایشی، APK"></a> <a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-fa.svg" width="190" alt="ویندوز: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.2/SimLinkX-Setup-1.0.2.exe"><img src="docs/images/buttons/exe-fa.svg" width="190" alt="ویندوز EXE: دانلود مستقیم"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/mac-1.0.0/SimLinkX-1.0.0-mac-Apple-silicon.dmg"><img src="docs/images/buttons/mac-fa.svg" width="190" alt="مک: آزمایشی، DMG"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/simlinkx_1.0.2_amd64.deb"><img src="docs/images/buttons/linux-deb-fa.svg" width="190" alt="لینوکس DEB: اوبونتو و دبیان"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/simlinkx-1.0.2-1.x86_64.rpm"><img src="docs/images/buttons/linux-rpm-fa.svg" width="190" alt="لینوکس RPM: فدورا"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/SimLinkX-1.0.2-linux-x86_64.tar.gz"><img src="docs/images/buttons/linux-tar-fa.svg" width="190" alt="لینوکس TAR.GZ: دانلود فایل فشرده"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/SHA256SUMS-1.0.2-x86_64.txt"><img src="docs/images/buttons/linux-sums-fa.svg" width="190" alt="SHA-256: بررسی فایل‌ها"></a> <a href="docs/fa/linux.md"><img src="docs/images/buttons/linux-guide-fa.svg" width="190" alt="راهنمای لینوکس: روش نصب"></a></p>
-نسخهٔ آزمایشی عمومی. نسخهٔ 1.0.2 روی Ubuntu 24.04 با پردازندهٔ x86-64 نصب شد؛ نسخه‌ای قدیمی‌تر روی 22.04 نصب شده بود. نمایش زندهٔ دوربین MJPEG، جفت‌سازی با دوربین و تماس شبیه‌سازی‌شده با اندروید مجازی انجام شد و کاهش اکو در صدای مجازی اندازه‌گیری شد. دوربین فیزیکی و صدای تماس واقعی هنوز باید تست شوند.
+<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.17/SimLinkX-1.0.17.apk"><img src="docs/images/buttons/android-fa.svg" width="190" alt="اندروید: دانلود APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-fa.svg" width="190" alt="آیفون: دریافت از TestFlight"></a> <a href="docs/fa/watch.md"><img src="docs/images/buttons/watch-fa.svg" width="190" alt="اپل واچ: همراه نسخهٔ آیفون"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk"><img src="docs/images/buttons/tablet-fa.svg" width="190" alt="تبلت اندرویدی: آزمایشی، APK"></a> <a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-fa.svg" width="190" alt="ویندوز: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.3/SimLinkX-Setup-1.0.3.exe"><img src="docs/images/buttons/exe-fa.svg" width="190" alt="ویندوز EXE: دانلود مستقیم"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/mac-1.0.0/SimLinkX-1.0.0-mac-Apple-silicon.dmg"><img src="docs/images/buttons/mac-fa.svg" width="190" alt="مک: آزمایشی، DMG"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.3/simlinkx_1.0.3_amd64.deb"><img src="docs/images/buttons/linux-deb-fa.svg" width="190" alt="لینوکس DEB: اوبونتو و دبیان"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.3/simlinkx-1.0.3-1.x86_64.rpm"><img src="docs/images/buttons/linux-rpm-fa.svg" width="190" alt="لینوکس RPM: فدورا"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.3/SimLinkX-1.0.3-linux-x86_64.tar.gz"><img src="docs/images/buttons/linux-tar-fa.svg" width="190" alt="لینوکس TAR.GZ: دانلود فایل فشرده"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.3/SHA256SUMS-1.0.3-x86_64.txt"><img src="docs/images/buttons/linux-sums-fa.svg" width="190" alt="SHA-256: بررسی فایل‌ها"></a> <a href="docs/fa/linux.md"><img src="docs/images/buttons/linux-guide-fa.svg" width="190" alt="راهنمای لینوکس: روش نصب"></a></p>
+نسخهٔ آزمایشی عمومی. نسخهٔ 1.0.3 در Ubuntu 24.04 با پردازندهٔ x86-64 روی 1.0.2 نصب شد. در نسخهٔ 1.0.2 نمایش زندهٔ دوربین MJPEG، جفت‌سازی با دوربین و تماس شبیه‌سازی‌شده با اندروید مجازی انجام شد و کاهش اکو در صدای مجازی اندازه‌گیری شد. دوربین فیزیکی و صدای تماس واقعی هنوز باید تست شوند.
 
 <p align="center"><a href="https://simlinkx.app/fa/"><img src="docs/images/buttons/site-fa.svg" width="150" alt="وب‌سایت: simlinkx.app"></a> <a href="https://simlinkx.ir/"><img src="docs/images/buttons/iran-fa.svg" width="150" alt="داخل ایران: simlinkx.ir"></a> <a href="https://t.me/simlinkx"><img src="docs/images/buttons/telegram-fa.svg" width="150" alt="تلگرام: @simlinkx"></a> <a href="https://www.instagram.com/simlinkx_app/"><img src="docs/images/buttons/instagram-fa.svg" width="150" alt="اینستاگرام: @simlinkx_app"></a></p>
 
@@ -27,11 +27,11 @@
 
 | روی این دستگاه | برنامه | پیش‌نیاز |
 | --- | --- | --- |
-| **گوشی اندروید دارای سیم‌کارت** | [**دانلود APK**](https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.16/SimLinkX-1.0.16.apk) | اندروید ۸ یا جدیدتر. صدای تماس اندروید ۱۱ به بالا می‌خواهد و به مدل گوشی بستگی دارد؛ همهٔ امکانات از اندروید ۱۲ |
+| **گوشی اندروید دارای سیم‌کارت** | [**دانلود APK**](https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.17/SimLinkX-1.0.17.apk) | اندروید ۸ یا جدیدتر. صدای تماس اندروید ۱۱ به بالا می‌خواهد و به مدل گوشی بستگی دارد؛ همهٔ امکانات از اندروید ۱۲ |
 | **آیفون** | [**دریافت از TestFlight**](https://testflight.apple.com/join/TDsTpPAN) | iOS 16 یا جدیدتر |
 | **اپل واچ** | [**همراه اپ آیفون می‌آید**](docs/fa/watch.md) | watchOS 10 یا جدیدتر، اختیاری |
 | **کامپیوتر ویندوز** | [**دریافت از Microsoft Store**](https://apps.microsoft.com/detail/9P7BGQHMD401) | ویندوز ۱۰ (2004) یا ۱۱، ۶۴ بیتی |
-| **ویندوز، بدون Store** | [**دانلود فایل نصب EXE**](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.2/SimLinkX-Setup-1.0.2.exe) | همان. امضا ندارد و شاید ویندوز یک بار هشدار بدهد |
+| **ویندوز، بدون Store** | [**دانلود فایل نصب EXE**](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.3/SimLinkX-Setup-1.0.3.exe) | همان. امضا ندارد و شاید ویندوز یک بار هشدار بدهد |
 | **تبلت اندرویدی (Beta)** | [**دانلود برای تبلت**](https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk) | اندروید ۸ یا جدیدتر، روی تبلت یا گوشی بدون سیم‌کارت. گوشی دارای سیم‌کارت باید SimLinkX نسخهٔ 1.0.13 یا جدیدتر داشته باشد. |
 | **Mac (Beta)** | [**دانلود برای مک**](https://github.com/SimLinkX/SimLinkX-App/releases/download/mac-1.0.0/SimLinkX-1.0.0-mac-Apple-silicon.dmg), [دربارهٔ اپ مک](docs/fa/mac.md) | مک با پردازندهٔ اپل (M1 یا جدیدتر)، macOS 13 یا جدیدتر، و SimLinkX نسخهٔ 1.0.13 یا جدیدتر روی گوشی اندروید. مک‌های اینتل فعلاً پشتیبانی نمی‌شوند. |
 
@@ -82,33 +82,31 @@
 
 <a id="new"></a>
 
-## ‏تازه‌های 1.0.16
-
-**‏آیفون همان وقتی که باید بیدار می‌شود**
+## ‏تازه‌های 1.0.17
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/readall-fa.svg" alt="پیامکی روی آیفون باز می‌شود و اعلانش از گوشی اندروید پاک می‌شود" width="100%">
-<h3>کامپیوتر دیگر آیفون را خواب نگه نمی‌دارد</h3>
-‏وقتی فقط کامپیوتر یا تبلت وصل بود، اندروید آیفونِ خوابیده را برای پیامک تازه بیدار نمی‌کرد. حالا هر دستگاه دیگری هم وصل باشد، بیدارش می‌کند.
+<img src="docs/images/film/getios-fa.svg" alt="دعوت به تست روی آیفون پذیرفته می‌شود، اپ نصب می‌شود و بعد به اپل واچ می‌رسد" width="100%">
+<h3>قفل برنامه، دسته‌بندی پیام‌ها و سنجاق</h3>
+‏تازه در آیفون: SimLinkX را با Face ID، Touch ID یا رمز عبور باز کنید، پیام‌ها را در دسته‌های شخصی، کدها، بانکی و تبلیغات ببینید و گفتگوهای مهم را بالا سنجاق کنید. هر کدام روشن باشد، با خود شماست.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/back-fa.svg" alt="بلوتوث دور است و آیفون از راه وای‌فای به گوشی اندروید می‌رسد" width="100%">
-<h3>وقتی بلوتوث گیر می‌کند</h3>
-‏اگر هنگام زنگ خوردن، بلوتوث آیفون از حرکت بایستد، اندروید بعد از چند ثانیه آن اتصال را می‌بندد تا آیفون دوباره وصل شود.
+<img src="docs/images/film/lost-fa.svg" alt="دو گوشی که دنبال هم می‌گردند" width="100%">
+<h3>گوشی اندروید جا مانده؟</h3>
+‏اگر اتصال گوشی اندروید ۵، ۱۰ یا ۳۰ دقیقه قطع بماند، آیفون و اپل واچ خبر می‌دهند. تا روشنش نکنید، خاموش است.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/sound-fa.svg" alt="آیفون دو عدد می‌گوید، طرف مقابل آن‌ها را می‌زند و آیفون رسیدن صدا را تأیید می‌کند" width="100%">
-<h3>یک تلاش دیگر برای صدای تماس</h3>
-‏در اندروید ۱۱ و ۱۲، اگر گوشی صدای تماس را ندهد، اپ حالا با قالب‌های دیگر هم امتحان می‌کند. قول نمی‌دهیم روی همهٔ گوشی‌ها جواب بدهد.
+<img src="docs/images/film/pair-fa.svg" alt="آیفون کد روی گوشی اندروید را اسکن می‌کند و دو گوشی جفت می‌شوند" width="100%">
+<h3>عکس کد جفت‌سازی بهتر خوانده می‌شود</h3>
+‏روی کامپیوتر، چند عکس واضح از کد جفت‌سازی شناخته نمی‌شد. حالا اپ آن‌ها را به روش دومی هم می‌خواند و چسباندن عکس کد جواب می‌دهد.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/health-fa.svg" alt="بررسی سلامت موارد را یکی‌یکی تأیید می‌کند، یکی با یک لمس درست می‌شود و همه‌چیز آماده است" width="100%">
-<h3>پیام روشن وقتی گوشی اجازه نمی‌دهد</h3>
-‏اگر صدای تماس نتواند از گوشی اندروید بیرون بیاید، اپ این را می‌گوید و توضیح می‌دهد چه چیزهایی همچنان روی آیفون کار می‌کند.
+<img src="docs/images/film/getand-fa.svg" alt="اپ از simlinkx.app به گوشی اندروید می‌رسد، دانلود و نصب می‌شود" width="100%">
+<h3>کارت سازنده</h3>
+‏در آخر تنظیمات، کارتی با اسم سازندهٔ SimLinkX هست. رویش بزنید تا سایت شخصی او باز شود.
 </td>
 </tr>
 </table>

@@ -4,9 +4,16 @@
 
 ## English
 
-### 1.0.16
+### 1.0.17
 
-**The iPhone wakes up when it should.** Android 1.0.16 is on the site now. It works with the version you already have on the iPhone, Apple Watch and computer.
+iPhone 1.0.14 (TestFlight), Android 1.0.17 and Windows and Linux 1.0.3 are out. The App Store version of the iPhone app gets its part later.
+
+- **A lock, sorted texts and pins.** New on the iPhone: open SimLinkX with Face ID, Touch ID or the passcode, see texts sorted into personal, codes, banking and advertising, and pin conversations on top. You decide what is on.
+- **Left the Android phone behind?** The iPhone and the Apple Watch can tell you when the connection to the Android phone has been gone for 5, 10 or 30 minutes. Off until you turn it on.
+- **Pairing pictures read better.** On a computer, a few sharp pictures of the pairing code were not recognised. Now the app reads them in a second way too, so pasting a screenshot of the code works.
+- **A card of the maker.** At the end of Settings there is a card with the name of the person who makes SimLinkX. Tap it to open his own website.
+
+### 1.0.16 (2027-01-02)
 
 - **A computer no longer keeps the iPhone asleep.** With only a computer or tablet linked, the Android phone did not wake a sleeping iPhone for a new text. Now it does, whatever else is linked.
 - **Bluetooth that gets stuck.** If Bluetooth to the iPhone stops moving while a call is ringing, the Android phone ends that connection after a few seconds so that the iPhone can connect again.
@@ -136,9 +143,16 @@
 
 <div dir="rtl">
 
-### ‏1.0.16
+### ‏1.0.17
 
-**‏آیفون همان وقتی که باید بیدار می‌شود.** اندروید 1.0.16 همین حالا روی سایت است و با همان نسخه‌ای که روی آیفون، اپل واچ و کامپیوتر دارید کار می‌کند.
+‏آیفون 1.0.14 (TestFlight)، اندروید 1.0.17 و ویندوز و لینوکس 1.0.3 منتشر شدند. نسخهٔ اپ استور آیفون سهم خودش را بعداً می‌گیرد.
+
+- **‏قفل برنامه، دسته‌بندی پیام‌ها و سنجاق.** تازه در آیفون: SimLinkX را با Face ID، Touch ID یا رمز عبور باز کنید، پیام‌ها را در دسته‌های شخصی، کدها، بانکی و تبلیغات ببینید و گفتگوهای مهم را بالا سنجاق کنید. هر کدام روشن باشد، با خود شماست.
+- **‏گوشی اندروید جا مانده؟** اگر اتصال گوشی اندروید ۵، ۱۰ یا ۳۰ دقیقه قطع بماند، آیفون و اپل واچ خبر می‌دهند. تا روشنش نکنید، خاموش است.
+- **‏عکس کد جفت‌سازی بهتر خوانده می‌شود.** روی کامپیوتر، چند عکس واضح از کد جفت‌سازی شناخته نمی‌شد. حالا اپ آن‌ها را به روش دومی هم می‌خواند و چسباندن عکس کد جواب می‌دهد.
+- **‏کارت سازنده.** در آخر تنظیمات، کارتی با اسم سازندهٔ SimLinkX هست. رویش بزنید تا سایت شخصی او باز شود.
+
+### ‏1.0.16 (2027-01-02)
 
 - **‏کامپیوتر دیگر آیفون را خواب نگه نمی‌دارد.** وقتی فقط کامپیوتر یا تبلت وصل بود، اندروید آیفونِ خوابیده را برای پیامک تازه بیدار نمی‌کرد. حالا هر دستگاه دیگری هم وصل باشد، بیدارش می‌کند.
 - **‏وقتی بلوتوث گیر می‌کند.** اگر هنگام زنگ خوردن، بلوتوث آیفون از حرکت بایستد، اندروید بعد از چند ثانیه آن اتصال را می‌بندد تا آیفون دوباره وصل شود.
@@ -268,9 +282,16 @@
 
 ## Türkçe
 
-### 1.0.16
+### 1.0.17
 
-**iPhone gerektiği anda uyanır.** Android 1.0.16 şimdi sitede. iPhone, Apple Watch ve bilgisayarınızdaki mevcut sürümle çalışır.
+iPhone 1.0.14 (TestFlight), Android 1.0.17, Windows ve Linux 1.0.3 çıktı. iPhone uygulamasının App Store sürümü kendi payını daha sonra alır.
+
+- **Kilit, ayrılmış mesajlar ve sabitleme.** iPhone'da yeni: SimLinkX'i Face ID, Touch ID veya parolayla açın, mesajları kişisel, kodlar, banka ve reklam olarak ayrılmış görün, önemli konuşmaları üste sabitleyin. Neyin açık olacağına siz karar verirsiniz.
+- **Android telefonu geride mi bıraktınız?** Android telefonla bağlantı 5, 10 veya 30 dakika kesik kalırsa iPhone ve Apple Watch haber verir. Siz açana kadar kapalıdır.
+- **Eşleştirme resmi daha iyi okunur.** Bilgisayarda eşleştirme kodunun bazı net resimleri tanınmıyordu. Uygulama artık onları ikinci bir yolla da okur; kodun ekran görüntüsünü yapıştırmak işe yarar.
+- **Yapımcının kartı.** Ayarların sonunda SimLinkX'i yapan kişinin adını taşıyan bir kart var. Dokununca kendi web sitesi açılır.
+
+### 1.0.16 (2027-01-02)
 
 - **Bilgisayar artık iPhone'u uykuda tutmuyor.** Yalnızca bir bilgisayar veya tablet bağlıyken Android telefon, uyuyan iPhone'u yeni mesaj için uyandırmıyordu. Artık başka ne bağlı olursa olsun uyandırıyor.
 - **Bluetooth takıldığında.** Telefon çalarken iPhone'a giden Bluetooth durursa Android telefon birkaç saniye sonra o bağlantıyı kapatır; böylece iPhone yeniden bağlanabilir.

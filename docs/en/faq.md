@@ -113,6 +113,14 @@ Most often the Android phone stops the app to save battery, or the phones move b
 
 No. The phones talk directly to each other over Bluetooth, a shared Wi-Fi or the Android phone's hotspot, so they must be near each other. For the best sound use Wi-Fi or the hotspot.
 
+<a id="leftbehind"></a>
+
+### Can my iPhone tell me when I leave the Android phone behind?
+
+Yes: Settings › Phone left behind, off at first. If the connection breaks and is not back after 5, 10 or 30 minutes, the iPhone and the Apple Watch tell you. A phone that is switched off looks the same. SimLinkX does not use your location.
+
+> Needs SimLinkX 1.0.14 or later on the iPhone. For now that is the TestFlight version; the App Store version gets it later.
+
 ## Calls and sound
 
 <a id="noring"></a>
@@ -190,6 +198,22 @@ The Android phone wakes the iPhone for each text. That needs the link or an inte
 2. Allow notifications for SimLinkX on the iPhone and keep it online.
 3. On Android set SimLinkX's battery use to Unrestricted.
 4. Opening SimLinkX on the iPhone brings every waiting text at once.
+
+<a id="sorting"></a>
+
+### How are texts sorted into Personal, Codes, Banking and Advertising?
+
+On your iPhone, by the sender and the words; nothing is sent anywhere. Every text stays under All. Wrong category? Hold the conversation and choose Move to. In Settings › Text categories you choose the buttons and which kinds come without a sound; at first none do.
+
+> Needs SimLinkX 1.0.14 or later on the iPhone. For now that is the TestFlight version; the App Store version gets it later.
+
+<a id="pinned"></a>
+
+### Can I keep a conversation on top of Messages?
+
+Yes: hold it or swipe it to the side and tap Pin. The Apple Watch shows the same order.
+
+> Needs SimLinkX 1.0.14 or later on the iPhone. For now that is the TestFlight version; the App Store version gets it later.
 
 <a id="names"></a>
 
@@ -283,6 +307,14 @@ Calls, voice and texts go straight between your devices over Bluetooth or your W
 ### Can SimLinkX read my calls and texts?
 
 No. Call sound, texts and contacts go encrypted and directly between your own devices. Only a locked notice that wakes the iPhone passes through our server, and we cannot open it. There is no account, no advertising and no tracker.
+
+<a id="lock"></a>
+
+### Can I lock SimLinkX with Face ID?
+
+Yes: Settings › App lock. SimLinkX then asks for Face ID, Touch ID or the iPhone's passcode at once, after 1 or after 5 minutes away. Calls, notifications and the watch go on without it. While the lock is on, notifications show who wrote but not the text; you can turn that off. SimLinkX never sees your face or finger: iOS only answers yes or no.
+
+> Needs SimLinkX 1.0.14 or later on the iPhone. For now that is the TestFlight version; the App Store version gets it later.
 
 <a id="report"></a>
 

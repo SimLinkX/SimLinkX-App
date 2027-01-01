@@ -13,7 +13,7 @@
 ## ‏دو راه برای نصب
 
 - **‏Microsoft Store (پیشنهاد ما).** بررسی و امضاشده توسط مایکروسافت. به‌روزرسانی‌ها خودکار می‌رسند. [دریافت از Microsoft Store](https://apps.microsoft.com/detail/9P7BGQHMD401)
-- **‏دانلود مستقیم (EXE).** همان برنامه، بدون Store. به دسترسی مدیر نیاز ندارد. برای نسخهٔ جدیدتر، دوباره دانلود کنید و روی همین نصب کنید. [دانلود فایل EXE (36 MB)](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.2/SimLinkX-Setup-1.0.2.exe)
+- **‏دانلود مستقیم (EXE).** همان برنامه، بدون Store. به دسترسی مدیر نیاز ندارد. برای نسخهٔ جدیدتر، دوباره دانلود کنید و روی همین نصب کنید. [دانلود فایل EXE (36 MB)](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.3/SimLinkX-Setup-1.0.3.exe)
 
 ‏فقط یکی از این دو را نصب کنید. هر کدام جفت‌سازی جداگانه دارد.
 
@@ -26,7 +26,7 @@
 ‏SHA-256 فایل EXE:
 
 ```
-‏d7587a5a26c4eee8a0ef8f5713eb2fc144e36d62c6032e966f85b8eaaa239a2c
+‏d4d527af2a609772ab03c2d087610164c6a38a4d6e29ced96f48423deb0e2e2b
 ```
 
 ## ‏اتصال به گوشی

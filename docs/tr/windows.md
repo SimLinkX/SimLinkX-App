@@ -11,7 +11,7 @@ Windows 10 (sürüm 2004) veya Windows 11, 64 bit
 ## Yüklemenin iki yolu
 
 - **Microsoft Store (Önerilen).** Microsoft tarafından denetlenir ve imzalanır. Güncellemeler kendiliğinden gelir. [Microsoft Store’dan edinin](https://apps.microsoft.com/detail/9P7BGQHMD401)
-- **Doğrudan indirme (EXE).** Aynı program, Store olmadan. Yönetici izni gerekmez. Yeni sürüm için yeniden indirip bunun üzerine kurun. [EXE dosyasını indir (36 MB)](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.2/SimLinkX-Setup-1.0.2.exe)
+- **Doğrudan indirme (EXE).** Aynı program, Store olmadan. Yönetici izni gerekmez. Yeni sürüm için yeniden indirip bunun üzerine kurun. [EXE dosyasını indir (36 MB)](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.3/SimLinkX-Setup-1.0.3.exe)
 
 İkisinden yalnızca birini kurun. Her biri kendi eşleştirmesini tutar.
 
@@ -24,7 +24,7 @@ EXE dosyasının ücretli imza sertifikası yok; bu yüzden SmartScreen onu hen�
 EXE dosyasının SHA-256 değeri:
 
 ```
-d7587a5a26c4eee8a0ef8f5713eb2fc144e36d62c6032e966f85b8eaaa239a2c
+d4d527af2a609772ab03c2d087610164c6a38a4d6e29ced96f48423deb0e2e2b
 ```
 
 ## Telefonunuza bağlayın

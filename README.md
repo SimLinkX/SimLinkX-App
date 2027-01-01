@@ -6,8 +6,8 @@
 
 <a id="download"></a>
 
-<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.16/SimLinkX-1.0.16.apk"><img src="docs/images/buttons/android-en.svg" width="190" alt="Android: Download APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-en.svg" width="190" alt="iPhone: Get on TestFlight"></a> <a href="docs/en/watch.md"><img src="docs/images/buttons/watch-en.svg" width="190" alt="Apple Watch: Comes with iPhone"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk"><img src="docs/images/buttons/tablet-en.svg" width="190" alt="Android tablet: Beta, APK"></a> <a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-en.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.2/SimLinkX-Setup-1.0.2.exe"><img src="docs/images/buttons/exe-en.svg" width="190" alt="Windows EXE: Direct download"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/mac-1.0.0/SimLinkX-1.0.0-mac-Apple-silicon.dmg"><img src="docs/images/buttons/mac-en.svg" width="190" alt="Mac: Beta, DMG"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/simlinkx_1.0.2_amd64.deb"><img src="docs/images/buttons/linux-deb-en.svg" width="190" alt="Linux DEB: Ubuntu and Debian"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/simlinkx-1.0.2-1.x86_64.rpm"><img src="docs/images/buttons/linux-rpm-en.svg" width="190" alt="Linux RPM: Fedora"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/SimLinkX-1.0.2-linux-x86_64.tar.gz"><img src="docs/images/buttons/linux-tar-en.svg" width="190" alt="Linux TAR.GZ: Archive download"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.2/SHA256SUMS-1.0.2-x86_64.txt"><img src="docs/images/buttons/linux-sums-en.svg" width="190" alt="SHA-256: Verify downloads"></a> <a href="docs/en/linux.md"><img src="docs/images/buttons/linux-guide-en.svg" width="190" alt="Linux guide: Installation"></a></p>
-Public preview. Version 1.0.2 was installed on Ubuntu 24.04 x86-64; an earlier build was installed on 22.04. MJPEG camera preview, camera pairing and simulated calls passed with an Android emulator; virtual echo reduction was measured. Physical camera and live call audio still need testing.
+<p align="center"><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.17/SimLinkX-1.0.17.apk"><img src="docs/images/buttons/android-en.svg" width="190" alt="Android: Download APK"></a> <a href="https://testflight.apple.com/join/TDsTpPAN"><img src="docs/images/buttons/iphone-en.svg" width="190" alt="iPhone: Get on TestFlight"></a> <a href="docs/en/watch.md"><img src="docs/images/buttons/watch-en.svg" width="190" alt="Apple Watch: Comes with iPhone"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk"><img src="docs/images/buttons/tablet-en.svg" width="190" alt="Android tablet: Beta, APK"></a> <a href="https://apps.microsoft.com/detail/9P7BGQHMD401"><img src="docs/images/buttons/windows-en.svg" width="190" alt="Windows: Microsoft Store"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.3/SimLinkX-Setup-1.0.3.exe"><img src="docs/images/buttons/exe-en.svg" width="190" alt="Windows EXE: Direct download"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/mac-1.0.0/SimLinkX-1.0.0-mac-Apple-silicon.dmg"><img src="docs/images/buttons/mac-en.svg" width="190" alt="Mac: Beta, DMG"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.3/simlinkx_1.0.3_amd64.deb"><img src="docs/images/buttons/linux-deb-en.svg" width="190" alt="Linux DEB: Ubuntu and Debian"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.3/simlinkx-1.0.3-1.x86_64.rpm"><img src="docs/images/buttons/linux-rpm-en.svg" width="190" alt="Linux RPM: Fedora"></a> <a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.3/SimLinkX-1.0.3-linux-x86_64.tar.gz"><img src="docs/images/buttons/linux-tar-en.svg" width="190" alt="Linux TAR.GZ: Archive download"></a><br><a href="https://github.com/SimLinkX/SimLinkX-App/releases/download/linux-1.0.3/SHA256SUMS-1.0.3-x86_64.txt"><img src="docs/images/buttons/linux-sums-en.svg" width="190" alt="SHA-256: Verify downloads"></a> <a href="docs/en/linux.md"><img src="docs/images/buttons/linux-guide-en.svg" width="190" alt="Linux guide: Installation"></a></p>
+Public preview. Version 1.0.3 was installed over 1.0.2 on Ubuntu 24.04 x86-64. With 1.0.2, MJPEG camera preview, camera pairing and simulated calls passed with an Android emulator, and virtual echo reduction was measured. Physical camera and live call audio still need testing.
 
 <p align="center"><a href="https://simlinkx.app/"><img src="docs/images/buttons/site-en.svg" width="150" alt="Website: simlinkx.app"></a> <a href="https://simlinkx.ir/?en"><img src="docs/images/buttons/iran-en.svg" width="150" alt="Inside Iran: simlinkx.ir"></a> <a href="https://t.me/simlinkx"><img src="docs/images/buttons/telegram-en.svg" width="150" alt="Telegram: @simlinkx"></a> <a href="https://www.instagram.com/simlinkx_app/"><img src="docs/images/buttons/instagram-en.svg" width="150" alt="Instagram: @simlinkx_app"></a></p>
 
@@ -21,11 +21,11 @@ Calls and texts of the SIM in your Android phone ring and arrive on your other d
 
 | Install it on | App | Needs |
 | --- | --- | --- |
-| **Android phone with the SIM** | [**Download the APK**](https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.16/SimLinkX-1.0.16.apk) | Android 8 or later. Call sound needs Android 11 or later and depends on the model; 12 or later has every feature |
+| **Android phone with the SIM** | [**Download the APK**](https://github.com/SimLinkX/SimLinkX-App/releases/download/v1.0.17/SimLinkX-1.0.17.apk) | Android 8 or later. Call sound needs Android 11 or later and depends on the model; 12 or later has every feature |
 | **iPhone** | [**Get it on TestFlight**](https://testflight.apple.com/join/TDsTpPAN) | iOS 16 or later |
 | **Apple Watch** | [**Comes with the iPhone app**](docs/en/watch.md) | watchOS 10 or later, optional |
 | **Windows computer** | [**Get it from Microsoft Store**](https://apps.microsoft.com/detail/9P7BGQHMD401) | Windows 10 (2004) or 11, 64-bit |
-| **Windows, without the Store** | [**Download the EXE installer**](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.2/SimLinkX-Setup-1.0.2.exe) | The same. Not signed, so Windows may warn once |
+| **Windows, without the Store** | [**Download the EXE installer**](https://github.com/SimLinkX/SimLinkX-App/releases/download/windows-1.0.3/SimLinkX-Setup-1.0.3.exe) | The same. Not signed, so Windows may warn once |
 | **Android tablet (Beta)** | [**Download for tablet**](https://github.com/SimLinkX/SimLinkX-App/releases/download/tablet-1.0.0/SimLinkX-Tablet-1.0.0.apk) | Android 8 or later, on a tablet or on a phone without a SIM. The phone with the SIM needs SimLinkX 1.0.13 or later. |
 | **Mac (Beta)** | [**Download for Mac**](https://github.com/SimLinkX/SimLinkX-App/releases/download/mac-1.0.0/SimLinkX-1.0.0-mac-Apple-silicon.dmg), [About the Mac app](docs/en/mac.md) | A Mac with Apple silicon (M1 or later), macOS 13 or later, and SimLinkX 1.0.13 or later on the Android phone. Intel Macs are not supported yet. |
 
@@ -76,33 +76,31 @@ Tested on emulators with Android 8 and Android 16: pairing, texts, calls with so
 
 <a id="new"></a>
 
-## New in 1.0.16
-
-**The iPhone wakes up when it should**
+## New in 1.0.17
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/readall-en.svg" alt="A text is opened on the iPhone and its notification leaves the Android phone" width="100%">
-<h3>A computer no longer keeps the iPhone asleep</h3>
-With only a computer or tablet linked, the Android phone did not wake a sleeping iPhone for a new text. Now it does, whatever else is linked.
+<img src="docs/images/film/getios-en.svg" alt="The test invitation is accepted on the iPhone, the app is installed, and then reaches the Apple Watch" width="100%">
+<h3>A lock, sorted texts and pins</h3>
+New on the iPhone: open SimLinkX with Face ID, Touch ID or the passcode, see texts sorted into personal, codes, banking and advertising, and pin conversations on top. You decide what is on.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/back-en.svg" alt="Bluetooth is out of range and the iPhone reaches the Android phone over Wi-Fi" width="100%">
-<h3>Bluetooth that gets stuck</h3>
-If Bluetooth to the iPhone stops moving while a call is ringing, the Android phone ends that connection after a few seconds so that the iPhone can connect again.
+<img src="docs/images/film/lost-en.svg" alt="Two phones looking for each other" width="100%">
+<h3>Left the Android phone behind?</h3>
+The iPhone and the Apple Watch can tell you when the connection to the Android phone has been gone for 5, 10 or 30 minutes. Off until you turn it on.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/film/sound-en.svg" alt="The iPhone says two numbers, the other person presses them, and the iPhone confirms the voice arrives" width="100%">
-<h3>One more try for call sound</h3>
-On Android 11 and 12, if the phone refuses to hand over a call's sound, the app now tries again in other formats. We cannot promise it helps on every phone.
+<img src="docs/images/film/pair-en.svg" alt="The iPhone scans the code on the Android phone and the two are paired" width="100%">
+<h3>Pairing pictures read better</h3>
+On a computer, a few sharp pictures of the pairing code were not recognised. Now the app reads them in a second way too, so pasting a screenshot of the code works.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/film/health-en.svg" alt="The health check ticks off each part, one is fixed with a tap, and everything is ready" width="100%">
-<h3>A clear word when the phone refuses</h3>
-If call sound cannot leave the Android phone, the app says so and explains what still works on the iPhone.
+<img src="docs/images/film/getand-en.svg" alt="The app leaves simlinkx.app, downloads to the Android phone and is installed" width="100%">
+<h3>A card of the maker</h3>
+At the end of Settings there is a card with the name of the person who makes SimLinkX. Tap it to open his own website.
 </td>
 </tr>
 </table>

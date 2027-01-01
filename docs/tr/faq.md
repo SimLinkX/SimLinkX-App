@@ -113,6 +113,14 @@ Android, tarayıcı ilk kez uygulama yüklerken izin ister.
 
 Hayır. Telefonlar Bluetooth, ortak Wi-Fi veya Android'in hotspot'u üzerinden doğrudan konuşur; yakın olmaları gerekir. En iyi ses için Wi-Fi veya hotspot kullanın.
 
+<a id="leftbehind"></a>
+
+### Android telefonu geride bırakırsam iPhone'um haber verir mi?
+
+Evet: Ayarlar › Telefon geride kaldı; başlangıçta kapalıdır. Bağlantı kesilir ve 5, 10 veya 30 dakika sonra geri gelmezse iPhone ve Apple Watch haber verir. Kapalı bir telefon da aynı görünür. SimLinkX konumunuzu kullanmaz.
+
+> iPhone'da SimLinkX 1.0.14 veya üzeri gerekir. Şimdilik bu TestFlight sürümüdür; App Store sürümü daha sonra alır.
+
 ## Aramalar ve ses
 
 <a id="noring"></a>
@@ -190,6 +198,22 @@ Android telefon her mesaj için iPhone'u uyandırır. Bunun için bağlantı vey
 2. iPhone'da SimLinkX bildirimlerine izin verin ve çevrimiçi tutun.
 3. Android'de SimLinkX pil kullanımını Kısıtlamasız yapın.
 4. iPhone'da SimLinkX'i açmak bekleyen mesajları getirir.
+
+<a id="sorting"></a>
+
+### Mesajlar Kişisel, Kodlar, Banka ve Reklam olarak nasıl ayrılıyor?
+
+iPhone'unuzda, gönderene ve kelimelere göre; hiçbir yere bir şey gönderilmez. Her mesaj Tümü altında kalır. Kategori yanlış mı? Konuşmaya basılı tutup Taşı'yı seçin. Ayarlar › Mesaj kategorileri'nde düğmeleri ve sessiz gelecek türleri seçersiniz; başlangıçta hiçbiri sessiz değildir.
+
+> iPhone'da SimLinkX 1.0.14 veya üzeri gerekir. Şimdilik bu TestFlight sürümüdür; App Store sürümü daha sonra alır.
+
+<a id="pinned"></a>
+
+### Bir konuşmayı Mesajlar'ın üstünde tutabilir miyim?
+
+Evet: basılı tutun veya yana kaydırın ve Sabitle'ye dokunun. Apple Watch aynı sırayı gösterir.
+
+> iPhone'da SimLinkX 1.0.14 veya üzeri gerekir. Şimdilik bu TestFlight sürümüdür; App Store sürümü daha sonra alır.
 
 <a id="names"></a>
 
@@ -283,6 +307,14 @@ Aramalar, ses ve mesajlar Bluetooth veya Wi-Fi ile doğrudan cihazlarınız aras
 ### SimLinkX aramalarımı ve mesajlarımı okuyabilir mi?
 
 Hayır. Arama sesi, mesajlar ve kişiler şifreli olarak doğrudan kendi cihazlarınız arasında gider. Sunucumuzdan yalnızca iPhone'u uyandıran kilitli bir bildirim geçer ve onu açamayız. Hesap, reklam ve izleyici yoktur.
+
+<a id="lock"></a>
+
+### SimLinkX'i Face ID ile kilitleyebilir miyim?
+
+Evet: Ayarlar › Uygulama kilidi. SimLinkX hemen, 1 veya 5 dakika uzak kaldıktan sonra Face ID, Touch ID veya iPhone'un parolasını ister. Aramalar, bildirimler ve saat kilitsiz çalışır. Kilit açıkken bildirimler kimin yazdığını gösterir, metni göstermez; bunu kapatabilirsiniz. SimLinkX yüzünüzü veya parmağınızı hiçbir zaman görmez: iOS yalnızca evet veya hayır der.
+
+> iPhone'da SimLinkX 1.0.14 veya üzeri gerekir. Şimdilik bu TestFlight sürümüdür; App Store sürümü daha sonra alır.
 
 <a id="report"></a>
 
